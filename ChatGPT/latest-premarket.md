@@ -1,68 +1,60 @@
-# 美股每日市场报告｜2026-11-18（周三）盘后版
+# 2026-11-30 美股盘前＋午盘更新
 
-> 更新：2026-11-18 18:10 PT / 21:10 ET。美股常规交易已收盘。本文采用**11月18日收盘数据**；部分期货、商品及ETF报价来自16:00 ET附近或结算价，不能视为21:10 ET实时盘后报价。本文件更新到惯用的 premarket 路径，但**内容是盘后报告**。
+> 编制时间：11:16 PT / 14:16 ET。尚未收盘。以下行情为不同时间的公开快照，非实时同步报价。
 
-## 一、今日核心结论
-**事实：** 美股收盘分化：标普500连续第五个交易日下跌，道指跌逾1%，纳指与罗素2000小幅上涨。NVIDIA公布超预期季度业绩并上调下一季收入预期，但股价先涨后跌，收盘约-2.9%。10月Fed会议纪要显示部分官员倾向进一步收紧政策，压制市场情绪。能源板块走弱，WTI原油显著下跌。
+## 市场主线
+11月最后一个交易日，科技、半导体延续上周反弹。MarketWatch午盘报道纳指涨逾1%。但长端利率及美元仍偏强，需警惕月底再平衡和反弹失败。
 
-**判断：** 当前不能把“NVDA业绩超预期”直接等同于“AI交易恢复上升趋势”。高预期、高估值、利率风险与管理层不确定性可能使利好兑现为卖盘。纳指上涨但标普走弱，表明市场并非普涨。
-
-## 二、主要指数：11月18日正式收盘
-| 指数 | 收盘点位 | 涨跌点 | 涨跌幅 |
-|---|---:|---:|---:|
-| S&P 500 (SPX) | 7,323.63 | -16.90 | -0.23% |
-| Nasdaq Composite | 24,429.88 | +101.50 | +0.42% |
-| Dow Jones | 50,198.17 | -561.25 | -1.11% |
-| Russell 2000 | 2,714.31 | +12.44 | +0.46% |
-
-数据：Associated Press，2026-11-18收盘。**Nasdaq Composite不是Nasdaq-100/NDX，也不是NQ期货。**
-
-本周迄今：道指约-4.1%、标普500约-3.1%、纳指约-2.8%、Russell 2000约-2.7%（AP）。
-
-## 三、期货、利率、波动率与商品
-| 品种 | 参考值 | 口径 |
+## 行情
+|指标|参考值|口径|
 |---|---:|---|
-| ES | 7,340.25 | TheTradeSignal 16:00 ET附近期货快照；需核对合约月份 |
-| NQ | 27,191.50 | 同上 |
-| YM | 50,269 | 同上 |
-| VIX | 24.46 | TheTradeSignal 16:00 ET快照 |
-| 美国2Y国债收益率 | 约4.80% | 市场日终参考 |
-| 美国10Y国债收益率 | 约5.07% | 日终参考 |
-| 美国30Y国债收益率 | 约5.41% | 日终参考 |
-| DXY | 约103.78 | 收盘附近参考 |
-| WTI原油 | 约$81.89/桶 | 近月期货结算参考 |
-| 黄金 | 约$3,727.80/盎司 | 近月期货结算参考 |
+|SPX|7329 (+0.44%)|今日早盘|
+|Nasdaq Composite|24327 (+0.82%)|今日早盘|
+|Dow|50911 (+0.27%)|今日早盘|
+|Russell 2000|2750 (+0.02%)|今日早盘|
+|ES 12月|7355.25|昨夜22:40 ET|
+|NQ 12月|26997|昨夜22:40 ET|
+|YM 12月|50975|昨夜22:40 ET|
+|VIX|23.81|11/27收盘|
+|2Y|4.76%|今日早盘|
+|10Y|4.968%|今日早盘|
+|30Y|5.345%|今日早盘|
+|DXY|104.44|今日早盘|
+|WTI|84.03美元|今日早盘|
+|Brent|89.02美元|今日早盘|
+|黄金|3678.50美元|今日早盘|
 
-来源：TheTradeSignal、Strong Tower Advisors、World Money Roadmap。**不同供应商及合约口径存在细微差异，不能将期货报价与指数收盘价混用。** Brent未取得可交叉核实的同步收盘报价，不填写。
+## 上周收盘及表现
+11/27 SPX 7297.49，Nasdaq Composite 24129.50，Dow 50774.94，Russell 2000 2750.30，QQQ 650.99。上周SPX涨5.60%，Nasdaq涨6.68%，Dow涨5.46%。截至上周五，SPX较10月底仍跌约3.73%，NDX跌约5.84%。反弹并不等于完全收复跌幅。
 
-## 四、重要消息与宏观
-1. **Fed 10月会议纪要：** 反映部分决策者倾向进一步加息，市场重新评估利率路径；纪要本身不代表已决定下一次加息。
-2. **NVDA业绩：** 季度利润超过市场预期，下一季度营收指引亦高于预期，但股价收跌约2.9%。关注数据中心需求、毛利率、资本开支及管理层持续性。
-3. **Anthropic IPO：** 市场关注即将确定的IPO发行定价，可能影响AI板块估值比较。
-4. **零售：** TJX业绩与全年销售展望带动股价上涨；LOW、TGT等零售企业业绩呈现消费板块分化。
-5. **11月19日关注：** 美国每周初请失业金、费城联储制造业指数；WMT、BABA等财报。发布时间以官方日历为准。
+## 宏观及事件
+- Chicago PMI 57.4，预期55.0，前值55.3（早盘市场报道，未独立核实官方数据）。
+- 黑色星期五消费数据偏强，关注Cyber Monday后零售商指引；媒体对具体销售额统计有差异。
+- 12/4 非农就业报告，12/9 FOMC决议；市场倾向预期25bp加息，并非已决定。
+- NVDA本周国会听证与华盛顿活动，关注出口管制及监管消息。
+- 本周科技和零售财报较多，具体公司披露时间未独立核实，不列猜测日期。
 
-## 五、科技、AI与半导体
-- **NVDA：** 收盘约$150.96、-2.89%（媒体汇总）。财报“beat and raise”未阻止卖盘，短期需要观察能否停止连续下跌、重新站上关键均线。
-- **AMD / AVGO / MU / SMH：** 观察相对NVDA和QQQ的强弱。如果NQ上涨而半导体指数持续弱势，科技反弹的可靠性降低。
-- **AMZN / GOOGL：** 11月18日分别约+3.82%和+0.80%（第三方收盘快照），帮助纳指抵消部分NVDA跌幅。
-- **AI基础设施：** 融资成本、资本开支回报率、客户集中度是比短期新闻更持久的风险变量。
-- **PANW：** 盘后财报反应积极，需核对最新公司公告与次日开盘表现。
+## 科技与半导体
+- SNDK、WDC盘前分别涨约7%和6%以上（Investopedia），存储需求及超跌修复是关注点。
+- NVDA盘前跌约2%，MarketWatch午盘报道转为约+0.5%，体现盘中反转，非当前报价。
+- AMD、MU、AVGO、SMH：观察是否持续跑赢QQQ。
+- MSFT、GOOGL、META、AMZN：关注云业务增长和资本开支回报，不把芯片上涨等同于所有AI股票转强。
+- TSLA与SpaceX合并讨论属于媒体报道，尚不能视为已达成协议。
 
-## 六、ES / NQ / QQQ：11月19日条件交易计划
-1. **反弹情景：** NQ与ES同步收复次日开盘区间高点、VWAP与EMA9/30，SMH同步改善且市场广度转正，可考虑小仓位分批参与；不因NVDA财报强劲就预设必涨。
-2. **继续下跌情景：** 若NQ跌破当日VWAP、NVDA/SMH领跌且10Y收益率再次上行，应优先控制杠杆，避免逆势连续补仓。
-3. **震荡情景：** 若NQ强、Dow弱的分化持续，指数围绕VWAP反复波动，减少交易频率与短期期权交易。
-4. **参考价位：** TheTradeSignal给出SPX下一交易日参考Pivot约7,325、阻力7,365、支撑7,283；**这是SPX指数参考，不是ES期货点位**。交易ES必须使用对应主力合约同一RTH时段的H/L/C重新计算。
-5. **风控：** 高VIX环境中短期期权IV与价差可能显著变化。预先设置单笔风险、当日亏损上限和隔夜敞口；不要把16:00 ET快照当作夜盘实时价。
+## ES/NQ/QQQ交易计划
+- 偏多：价格站稳VWAP，突破开盘区间后回踩确认，同时SMH与市场广度改善。
+- 偏空：NQ失守VWAP且芯片转弱、10Y进一步上行，降低杠杆。
+- 震荡：月底资金调整可能扩大尾盘波动，不追无确认突破。
+- Nasdaq Composite 24000为观察位，MA13需按实时日线核实；持续站稳及收复均线才有助于趋势确认。注意不能将该指数点位和NQ期货混用。
+- 未核实同合约上一RTH H/L/C，不编造Pivot。P=(H+L+C)/3，R1=2P-L，S1=2P-H；结合EMA9/30与VWAP。
+- 12月初重点关注反弹是否发展成年底行情；分批、设置风险上限，不预设Santa Rally必然发生。
 
-## 资料来源
-- AP 11/18收盘：https://apnews.com/article/990749d3d269f7ef05b9f6c089713a58
-- Reuters 16:00 ET市场报道：https://www.fidelity.com/news/article/us-markets/202611181600RTRSNEWSCOMBINED_L6N46Z1FJ_1
-- MT Newswires 17:00 ET：https://www.fidelity.com/news/article/us-markets/202611181700MIDNIGHTUSEQUITY_A3756904
-- NYSE 13:45 ET评论：https://e.nyse.com/mac-desk-midday-market-update
-- 期货、VIX、商品及技术参考：https://thetradesignal.com/brief/2026-11-18/close
-- 国债、WTI、黄金参考：https://strongtoweradvisors.net/market-commentary/2026-11-18
-- 2Y/30Y与NVDA参考：https://worldmoneyroadmap.com/en/reports/2026-11-18-evening/
+## 来源
+- https://investrade.com/mid-morning-look-november-30-2026/
+- https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/dow-inches-closer-to-51-000-nasdaq-gains-over-1-at-midday-z3dmUA9bjNpOL6KaIJNH
+- https://www.investopedia.com/5-things-to-know-stock-market-november-30-2026-12279377
+- https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-11-30/
+- https://velocityfinancialbrokers.com/research/daily/2026-11-30-daily-market-report.pdf
+- https://prop.theconcepttrader.com/market-snapshot-november-30th-2026/
 
-*研究用途，不构成投资建议。*
+仅供研究参考。
