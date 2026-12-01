@@ -1187,6 +1187,1009 @@
           "detail": ""
         }
       ]
+    },
+    {
+      "slot": "07:59",
+      "captured_at": "2026-11-30T21:15:30-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "open_day",
+      "market_status": {
+        "is_open": "yes",
+        "label": "US market open",
+        "open": "9:30 AM ET",
+        "close": "4:00 PM ET",
+        "reason": "Regular session 9:30 AM ET-4:00 PM ET"
+      },
+      "active_stocks": {
+        "Most Active": [
+          {
+            "symbol": "FCHL",
+            "name": "Fitness Champs Holdings Limited Common Stock",
+            "lastSalePrice": "$0.0103",
+            "lastSaleChange": "+0.0008",
+            "change": "1,239,379,350.1671",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "CIRC",
+            "name": "Circle8 Group, Inc. Common Stock",
+            "lastSalePrice": "$0.36",
+            "lastSaleChange": "+0.2232",
+            "change": "576,787,250.559104",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC Class A Common Stock",
+            "lastSalePrice": "$106.45",
+            "lastSaleChange": "+14.57",
+            "change": "375,594,520.203318",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "BGL",
+            "name": "Blue Gold Limited Class A Ordinary Shares",
+            "lastSalePrice": "$0.1743",
+            "lastSaleChange": "+0.0864",
+            "change": "354,501,549.534236",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "BFLR",
+            "name": "BlueFlare, Inc. Common Stock",
+            "lastSalePrice": "$0.0162",
+            "lastSaleChange": "+0.0013",
+            "change": "289,759,924.990958",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "SNXX",
+            "name": "Tradr 2X Long SNDK Daily ETF",
+            "lastSalePrice": "$2.11",
+            "lastSaleChange": "+0.21",
+            "change": "282,749,725.531126",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "lastSalePrice": "$152.55",
+            "lastSaleChange": "+2.06",
+            "change": "278,329,044.495111",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "RIG",
+            "name": "Transocean Ltd.",
+            "lastSalePrice": "$5.11",
+            "lastSaleChange": "-0.07",
+            "change": "267,234,556.54167",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "SOXL",
+            "name": "Direxion Daily Semiconductor Bull 3x Shares",
+            "lastSalePrice": "$39.56",
+            "lastSaleChange": "+2.99",
+            "change": "256,587,612.82694",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "VWAV",
+            "name": "VisionWave Holdings, Inc. Common Stock",
+            "lastSalePrice": "$0.0166",
+            "lastSaleChange": "-0.0223",
+            "change": "234,887,499.523041",
+            "deltaIndicator": "down"
+          }
+        ],
+        "Gainers": [
+          {
+            "symbol": "FVNNU",
+            "name": "Future Vision II Acquisition Corporation",
+            "lastSalePrice": "$699.91",
+            "lastSaleChange": "+576.91",
+            "change": "+469.0325%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "IVDAW",
+            "name": "Iveda Solutions, Inc.",
+            "lastSalePrice": "$0.0149",
+            "lastSaleChange": "+0.0107",
+            "change": "+254.7619%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "SLGL",
+            "name": "Sol-Gel Technologies Ltd.",
+            "lastSalePrice": "$193.84",
+            "lastSaleChange": "+139.06",
+            "change": "+253.8518%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "PIIIW",
+            "name": "P3 Health Partners Inc.",
+            "lastSalePrice": "$0.0026",
+            "lastSaleChange": "+0.0018",
+            "change": "+225%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "CIRC",
+            "name": "Circle8 Group, Inc. Common Stock",
+            "lastSalePrice": "$0.36",
+            "lastSaleChange": "+0.2232",
+            "change": "+163.1579%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "RETO",
+            "name": "ReTo Eco-Solutions, Inc.",
+            "lastSalePrice": "$11.85",
+            "lastSaleChange": "+6.37",
+            "change": "+116.2409%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "BGL",
+            "name": "Blue Gold Limited Class A Ordinary Shares",
+            "lastSalePrice": "$0.1743",
+            "lastSaleChange": "+0.0864",
+            "change": "+98.2935%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "DDC",
+            "name": "DDC Enterprise Limited",
+            "lastSalePrice": "$1.36",
+            "lastSaleChange": "+0.6689",
+            "change": "+96.7877%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "WSTNU",
+            "name": "Westin Acquisition Corp Units",
+            "lastSalePrice": "$22",
+            "lastSaleChange": "+10.66",
+            "change": "+94.0035%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "SMMT",
+            "name": "Summit Therapeutics Inc.",
+            "lastSalePrice": "$20.41",
+            "lastSaleChange": "+9.78",
+            "change": "+92.0038%",
+            "deltaIndicator": "up"
+          }
+        ],
+        "Decliners": [
+          {
+            "symbol": "PSIG",
+            "name": "PS International Group Ltd.",
+            "lastSalePrice": "$0.4091",
+            "lastSaleChange": "-3.5009",
+            "change": "-89.5371%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "ZYN",
+            "name": "PTL LTD Class A Ordinary Shares",
+            "lastSalePrice": "$0.4999",
+            "lastSaleChange": "-1.9301",
+            "change": "-79.428%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "DCX",
+            "name": "Digital Currency X Technology Inc. Class A Ordinary Shares",
+            "lastSalePrice": "$0.3472",
+            "lastSaleChange": "-0.8228",
+            "change": "-70.3248%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "CINGW",
+            "name": "Cingulate Inc.",
+            "lastSalePrice": "$0.0015",
+            "lastSaleChange": "-0.0028",
+            "change": "-65.1163%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "CADL",
+            "name": "Candel Therapeutics, Inc.",
+            "lastSalePrice": "$2.39",
+            "lastSaleChange": "-3.61",
+            "change": "-60.1667%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "NMZ",
+            "name": "Nuveen Municipal High Income Opportunity Fund",
+            "lastSalePrice": "$0.0008",
+            "lastSaleChange": "-0.0011",
+            "change": "-57.8947%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "VWAV",
+            "name": "VisionWave Holdings, Inc. Common Stock",
+            "lastSalePrice": "$0.0166",
+            "lastSaleChange": "-0.0223",
+            "change": "-57.3265%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "VEEAW",
+            "name": "Veea Inc.",
+            "lastSalePrice": "$0.0274",
+            "lastSaleChange": "-0.0341",
+            "change": "-55.4472%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "LAFAR",
+            "name": "LaFayette Acquisition Corp. Rights",
+            "lastSalePrice": "$0.0603",
+            "lastSaleChange": "-0.0697",
+            "change": "-53.6154%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "DFDVW",
+            "name": "DeFi Development Corp. Warrant",
+            "lastSalePrice": "$0.08",
+            "lastSaleChange": "-0.09",
+            "change": "-52.9412%",
+            "deltaIndicator": "down"
+          }
+        ],
+        "Nasdaq 100 Movers": [
+          {
+            "symbol": "ADBE",
+            "name": "Adobe Inc. Common Stock",
+            "lastSalePrice": "226.4300",
+            "lastSaleChange": "-8.3600",
+            "change": "-3.56%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "AMD",
+            "name": "Advanced Micro Devices, Inc. Common Stock",
+            "lastSalePrice": "427.7800",
+            "lastSaleChange": "+3.2400",
+            "change": "+0.76%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "ABNB",
+            "name": "Airbnb, Inc. Class A Common Stock",
+            "lastSalePrice": "178.1100",
+            "lastSaleChange": "-1.0500",
+            "change": "-0.59%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "ALNY",
+            "name": "Alnylam Pharmaceuticals, Inc. Common Stock",
+            "lastSalePrice": "162.6300",
+            "lastSaleChange": "-0.0700",
+            "change": "-0.04%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "GOOGL",
+            "name": "Alphabet Inc. Class A Common Stock",
+            "lastSalePrice": "295.1600",
+            "lastSaleChange": "+20.2000",
+            "change": "+7.35%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "GOOG",
+            "name": "Alphabet Inc. Class C Capital Stock",
+            "lastSalePrice": "291.7800",
+            "lastSaleChange": "+19.3400",
+            "change": "+7.10%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "AMZN",
+            "name": "Amazon.com, Inc. Common Stock",
+            "lastSalePrice": "258.7400",
+            "lastSaleChange": "+4.6200",
+            "change": "+1.82%",
+            "deltaIndicator": "up"
+          },
+          {
+            "symbol": "AEP",
+            "name": "American Electric Power Company, Inc. Common Stock",
+            "lastSalePrice": "127.0200",
+            "lastSaleChange": "-0.6500",
+            "change": "-0.51%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "AMGN",
+            "name": "Amgen Inc. Common Stock",
+            "lastSalePrice": "466.5200",
+            "lastSaleChange": "-7.5600",
+            "change": "-1.59%",
+            "deltaIndicator": "down"
+          },
+          {
+            "symbol": "XEL",
+            "name": "Xcel Energy Inc. Common Stock",
+            "lastSalePrice": "80.7800",
+            "lastSaleChange": "-0.6900",
+            "change": "-0.85%",
+            "deltaIndicator": "down"
+          }
+        ]
+      },
+      "active_stocks_as_of": "Data as of Nov 30, 2026 4:15 PM ET",
+      "active_stocks_source": "market_movers",
+      "news": [
+        {
+          "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+          "link": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+          "description": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers \u2014 it has never fallen for the month in three straight years.",
+          "published": "Mon, 30 Nov 2026 22:29:00 GMT",
+          "published_sort": "2026-11-30T22:29:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "7"
+        },
+        {
+          "title": "US Market Week Ahead: Jobs Data, Fed and Earnings - Gotrade",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pVDFkR2dJTDBlNkg5MW1ONWUxODhmbnJyTTUtemhCOFdhU0ZpdkVqSHowYjNHVlQ5bFFMY3NySkhWUW40MF96TGxjekpyOHoyaGJ0aUVFUmZyU3VNeEh5MkRwOElrY0J3NmVKYWFkRHA5S0VJLVhFZTJR?oc=5",
+          "description": "US Market Week Ahead: Jobs Data, Fed and Earnings Gotrade",
+          "published": "Mon, 30 Nov 2026 06:10:00 GMT",
+          "published_sort": "2026-11-30T06:10:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Nvidia Events, Earnings and Jobs Data Put AI Rebound to the Test - www.tokenpost.com",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoRWg1UXN1a0RjSHFycktCaWtHM0JFci16VnNkN2JFQ1c3a3RYLXZ4ZmJtdDA4Q0E2Xy0ya3RjWmFoc2ZzRE5MZHlNTXZkTHFuZ1VjRHNYWVpfdw?oc=5",
+          "description": "Nvidia Events, Earnings and Jobs Data Put AI Rebound to the Test www.tokenpost.com",
+          "published": "Tue, 01 Dec 2026 04:03:00 GMT",
+          "published_sort": "2026-12-01T04:03:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlNhVWJ6cUhZakRqaVBXM3R3MURZWkdyaUxNdWhPX1p4QlpkMnJ0Y2VkRllkbEVJcGVjREdsTEJ3eEsyTi1OZVRLNWhtWU5PTUMzTklROGlCMTItY21yYmVXMlFsSFNsRkQxT0hqRFFZeEpVM3c0WWxvMjFtYVBaajVUOTN2UktVenlnRHZzTlRNTjBIQVhnTlVjZVdTMm1VVFRFenVwOGtJUQ?oc=5",
+          "description": "Asia stocks pause, dollar supported as AI, Fed risks in focus Yahoo Finance",
+          "published": "Tue, 01 Dec 2026 02:03:00 GMT",
+          "published_sort": "2026-12-01T02:03:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Rubrik Stock: Rubrik Earnings, Revenue Top Estimates. Guidance Underwhelms. - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRTItQnc5U09TRWhUUUxiUTJEcV9BSHJTS3Q2d2h3ZEZ2VzZCbXJoNldMLUMzemljRmJDMVd6Vnpwblc1QVNKZjQxVVNJUU10di1Zd2YtV1oxWGhkNUlORnItTms5WGZ3RlNMZ2tpTzhTQUNrWEpvaUdFeWExeTRFMmpEMW1XdVZY?oc=5",
+          "description": "Rubrik Stock: Rubrik Earnings, Revenue Top Estimates. Guidance Underwhelms. Investor's Business Daily",
+          "published": "Mon, 30 Nov 2026 21:34:00 GMT",
+          "published_sort": "2026-11-30T21:34:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve sends strong signal to stock market investors - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUVtdUxhTWFUaTJiOE1MNWZEb3ZEVl9CclZIbEpsVDZFSE5sNnNIWHQtaDhKdkNXVy1KNDRrb21yYlp5LTlUdVZ5NHJOVDU2MklXV1hsTGhGTmx4TWxZTV9wT1VuUUVKZVVfcGlXdmk1M2IwUmc1SWRFUG9Ic0FyeXRRRm94OXpxVEk3ckZMaDFCTTJYb2c?oc=5",
+          "description": "Federal Reserve sends strong signal to stock market investors TheStreet",
+          "published": "Mon, 30 Nov 2026 15:38:26 GMT",
+          "published_sort": "2026-11-30T15:38:26+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Micron: The Market Is Overreacting To Cycle-Top Fears At 3.7x Forward Earnings (NASDAQ:MU) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1EtRGRUc3ZyOFVhbE91NlNzaVFEMzZITVA4NWJBZktaTDR0YnprSHh1ZEVMZjItbEVBNTU1cWVyeDFVb2JVNkxMS0xoNnA1cGVyc1JkQTZId3dkbHowbHB2Q1NaZ3NxN0ltUkxBalJqTUR6MmRKNEJmVnVPdGxubXhSNUlzR0VYR2FjRnliX21XbG1wUEpwRDJMS3k0X1luaDZVYzBSdUliUWY0Q3NZTEpCZjZFbEppYkE?oc=5",
+          "description": "Micron: The Market Is Overreacting To Cycle-Top Fears At 3.7x Forward Earnings (NASDAQ:MU) Seeking Alpha",
+          "published": "Mon, 30 Nov 2026 15:23:12 GMT",
+          "published_sort": "2026-11-30T15:23:12+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Walmart Post-Earnings: Stock Helped By Market Turmoil - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTXNRQmhROU9yY0tzTzVKUlVhWHRWUTNKQzF5cVBhRUUzSjdOSWN2WkI5NllLVU1MWmpoRDZlWnI4MWdGMkZLQ3QwNnBQLXpjQWJNYXp3ODdZaTRjZFZXQ2FnSlFUb2hONm9vZTA5djg3clpQb3ZyN0tvWnV5Vm9oRENsb29HdG5vOU1RRzNjX2VlVDhmbWlvSQ?oc=5",
+          "description": "Walmart Post-Earnings: Stock Helped By Market Turmoil Seeking Alpha",
+          "published": "Mon, 30 Nov 2026 14:50:00 GMT",
+          "published_sort": "2026-11-30T14:50:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGl6TWs1VVE2Rmpmb24wNnVqTmlEM2dGNHRzLXpubldIUUZvMmNfeTEtWkZtZVhjaDBjWXhnZVBCUFg0aHgxTWZKb3dmQ2wzYXdWY1NzSlVaMzlia3BjQWlEMjZYWkVJYmRtdFhGc0xqOUFwalJxTVhvN0JkS3gyUnVFQVRQLWtWTV85R3ZYSzJIWWJWQW95N0F5VzhnenY5MG92UA?oc=5",
+          "description": "Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike 24/7 Wall St.",
+          "published": "Mon, 30 Nov 2026 13:25:00 GMT",
+          "published_sort": "2026-11-30T13:25:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3czd1BNNVFPUklqRHB5d1dfVzVBTnBrQlI5Q2Y5MmttbWdSVWlVRXdnblB2Mk02U2x3ZFM4dHV1V1RyUlVpUllGMGVvRGJrOTd5T2F0OU1pVW9hWGRFYzdLb2JaQTBQb3BHYzJfakJJR1hmU1dRSmM1NFE2MTdhcVB3?oc=5",
+          "description": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil Barron's",
+          "published": "Mon, 30 Nov 2026 10:15:00 GMT",
+          "published_sort": "2026-11-30T10:15:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "These were the worst-performing stocks during a November marked by market mood swings",
+          "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+          "description": "The month also had its share of winners among the S&P 500, led by AppLovin\u2019s 79% gain.",
+          "published": "Mon, 30 Nov 2026 21:56:00 GMT",
+          "published_sort": "2026-11-30T21:56:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "3"
+        },
+        {
+          "title": "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
+          "link": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+          "description": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
+          "published": "Mon, 30 Nov 2026 21:48:00 GMT",
+          "published_sort": "2026-11-30T21:48:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "3"
+        }
+      ],
+      "economic_events": {
+        "today": [
+          {
+            "time": "05:00",
+            "event": "OPEC Meeting",
+            "actual": "",
+            "forecast": "",
+            "previous": "",
+            "country": "United States",
+            "source": "Nasdaq"
+          }
+        ],
+        "tomorrow": [
+          {
+            "time": "09:45",
+            "event": "Chicago PMI",
+            "actual": "57.4",
+            "forecast": "54.2",
+            "previous": "55.3",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "10:30",
+            "event": "Dallas Fed Mfg Business Index",
+            "actual": "6.8",
+            "forecast": "10.2",
+            "previous": "13.4",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "11:30",
+            "event": "3-Month Bill Auction",
+            "actual": "4.220%",
+            "forecast": "4.111%",
+            "previous": "4.180%",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "11:30",
+            "event": "6-Month Bill Auction",
+            "actual": "4.370%",
+            "forecast": "",
+            "previous": "4.340%",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Aluminium speculative net positions",
+            "actual": "-2.3K",
+            "forecast": "",
+            "previous": "-1.8K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Copper speculative net positions",
+            "actual": "9.6K",
+            "forecast": "",
+            "previous": "17.8K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Corn speculative net positions",
+            "actual": "5.3K",
+            "forecast": "",
+            "previous": "79.8K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Crude Oil speculative net positions",
+            "actual": "52.4K",
+            "forecast": "",
+            "previous": "63.1K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Gold speculative net positions",
+            "actual": "157.3K",
+            "forecast": "",
+            "previous": "166.1K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Nasdaq 100 speculative net positions",
+            "actual": "14.4K",
+            "forecast": "",
+            "previous": "4.3K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Natural Gas speculative net positions",
+            "actual": "-257.5K",
+            "forecast": "",
+            "previous": "-263.0K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC S&P 500 speculative net positions",
+            "actual": "-52.2K",
+            "forecast": "",
+            "previous": "-94.0K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Silver speculative net positions",
+            "actual": "15.8K",
+            "forecast": "",
+            "previous": "18.3K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Soybeans speculative net positions",
+            "actual": "155.7K",
+            "forecast": "",
+            "previous": "145.8K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Wheat speculative net positions",
+            "actual": "-64.6K",
+            "forecast": "",
+            "previous": "-59.5K",
+            "country": "United States",
+            "source": "Nasdaq"
+          }
+        ]
+      },
+      "earnings": {
+        "today": [
+          {
+            "lastYearRptDt": "12/04/2025",
+            "lastYearEPS": "($0.30)",
+            "time": "time-after-hours",
+            "symbol": "RBRK",
+            "name": "Rubrik, Inc.",
+            "marketCap": "$23,402,598,400",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "($0.38)",
+            "noOfEsts": "9"
+          },
+          {
+            "lastYearRptDt": "11/28/2025",
+            "lastYearEPS": "$0.29",
+            "time": "time-pre-market",
+            "symbol": "CHA",
+            "name": "Chagee Holdings Limited",
+            "marketCap": "$2,044,982,910",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "$0.33",
+            "noOfEsts": "2"
+          },
+          {
+            "lastYearRptDt": "12/18/2025",
+            "lastYearEPS": "($0.19)",
+            "time": "time-after-hours",
+            "symbol": "NNE",
+            "name": "Nano Nuclear Energy Inc.",
+            "marketCap": "$512,280,320",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "($0.31)",
+            "noOfEsts": "3"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "$0.05",
+            "time": "time-not-supplied",
+            "symbol": "CURR",
+            "name": "Currenc Group Inc.",
+            "marketCap": "$250,388,608",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "N/A"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "$0.35",
+            "time": "time-not-supplied",
+            "symbol": "HTT",
+            "name": "High Templar Tech Limited",
+            "marketCap": "$215,844,064",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "N/A"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "N/A",
+            "time": "time-not-supplied",
+            "symbol": "AIV",
+            "name": "Apartment Investment and Management Company",
+            "marketCap": "$211,513,280",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "9"
+          },
+          {
+            "lastYearRptDt": "11/24/2025",
+            "lastYearEPS": "($0.10)",
+            "time": "time-not-supplied",
+            "symbol": "LOT",
+            "name": "Lotus Technology Inc.",
+            "marketCap": "$172,401,136",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "N/A"
+          },
+          {
+            "lastYearRptDt": "11/24/2025",
+            "lastYearEPS": "$1.32",
+            "time": "time-not-supplied",
+            "symbol": "GDEV",
+            "name": "GDEV Inc.",
+            "marketCap": "$136,128,672",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "$1.33",
+            "noOfEsts": "1"
+          },
+          {
+            "lastYearRptDt": "11/06/2025",
+            "lastYearEPS": "$0.03",
+            "time": "time-pre-market",
+            "symbol": "HMR",
+            "name": "Heidmar Maritime Holdings Corp.",
+            "marketCap": "$86,128,320",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "$0.04",
+            "noOfEsts": "1"
+          },
+          {
+            "lastYearRptDt": "11/10/2025",
+            "lastYearEPS": "$0.03",
+            "time": "time-not-supplied",
+            "symbol": "CBAT",
+            "name": "CBAK Energy Technology Limited",
+            "marketCap": "$78,850,472",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "N/A"
+          },
+          {
+            "lastYearRptDt": "12/01/2025",
+            "lastYearEPS": "$1.90",
+            "time": "time-after-hours",
+            "symbol": "CANG",
+            "name": "Cango Inc.",
+            "marketCap": "$58,661,412",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "($0.35)",
+            "noOfEsts": "1"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "$0.11",
+            "time": "time-after-hours",
+            "symbol": "PXS",
+            "name": "Pyxis Tankers Inc.",
+            "marketCap": "$50,656,436",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "N/A"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "N/A",
+            "time": "time-after-hours",
+            "symbol": "MOB",
+            "name": "Mobilicom Limited",
+            "marketCap": "$18,143,392",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "9"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "$40",
+            "time": "time-not-supplied",
+            "symbol": "GDC",
+            "name": "GD Culture Group Limited",
+            "marketCap": "$2,904,176",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "9"
+          },
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "$1",
+            "time": "time-not-supplied",
+            "symbol": "IPST",
+            "name": "IP Strategy Holdings, Inc.",
+            "marketCap": "$1,464,022",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "9"
+          }
+        ],
+        "tomorrow": [
+          {
+            "lastYearRptDt": "N/A",
+            "lastYearEPS": "N/A",
+            "time": "time-not-supplied",
+            "symbol": "BHP",
+            "name": "BHP Group Limited",
+            "marketCap": "$186,154,795,000",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "",
+            "noOfEsts": "3"
+          },
+          {
+            "lastYearRptDt": "12/02/2025",
+            "lastYearEPS": "$0.62",
+            "time": "time-after-hours",
+            "symbol": "MRVL",
+            "name": "Marvell Technology, Inc.",
+            "marketCap": "$123,239,522,000",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.79",
+            "noOfEsts": "12"
+          },
+          {
+            "lastYearRptDt": "12/02/2025",
+            "lastYearEPS": "$0.31",
+            "time": "time-after-hours",
+            "symbol": "OKTA",
+            "name": "Okta, Inc.",
+            "marketCap": "$36,268,351,000",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.43",
+            "noOfEsts": "10"
+          },
+          {
+            "lastYearRptDt": "11/25/2025",
+            "lastYearEPS": "$1.63",
+            "time": "time-after-hours",
+            "symbol": "NTAP",
+            "name": "NetApp, Inc.",
+            "marketCap": "$33,915,670,500",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$2.14",
+            "noOfEsts": "8"
+          },
+          {
+            "lastYearRptDt": "11/20/2025",
+            "lastYearEPS": "$0.41",
+            "time": "time-pre-market",
+            "symbol": "CPRT",
+            "name": "Copart, Inc.",
+            "marketCap": "$30,755,749,900",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.40",
+            "noOfEsts": "4"
+          },
+          {
+            "lastYearRptDt": "12/01/2025",
+            "lastYearEPS": "($0.08)",
+            "time": "time-after-hours",
+            "symbol": "MDB",
+            "name": "MongoDB, Inc.",
+            "marketCap": "$25,787,695,100",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.08",
+            "noOfEsts": "9"
+          },
+          {
+            "lastYearRptDt": "11/17/2025",
+            "lastYearEPS": "$3.76",
+            "time": "time-after-hours",
+            "symbol": "TCOM",
+            "name": "Trip.com Group Limited",
+            "marketCap": "$25,622,706,200",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "$1.07",
+            "noOfEsts": "2"
+          },
+          {
+            "lastYearRptDt": "12/01/2025",
+            "lastYearEPS": "$0.44",
+            "time": "time-after-hours",
+            "symbol": "CRDO",
+            "name": "Credo Technology Group Holding Ltd",
+            "marketCap": "$21,721,604,100",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$1.03",
+            "noOfEsts": "6"
+          },
+          {
+            "lastYearRptDt": "12/03/2025",
+            "lastYearEPS": "$0.82",
+            "time": "time-after-hours",
+            "symbol": "HQY",
+            "name": "HealthEquity, Inc.",
+            "marketCap": "$8,006,013,400",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.96",
+            "noOfEsts": "4"
+          },
+          {
+            "lastYearRptDt": "12/02/2025",
+            "lastYearEPS": "N/A",
+            "time": "time-after-hours",
+            "symbol": "GTLB",
+            "name": "GitLab Inc.",
+            "marketCap": "$7,591,962,100",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "($0.09)",
+            "noOfEsts": "7"
+          },
+          {
+            "lastYearRptDt": "11/25/2025",
+            "lastYearEPS": "($0.21)",
+            "time": "time-pre-market",
+            "symbol": "NIO",
+            "name": "NIO Inc.",
+            "marketCap": "$7,141,151,200",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "($0.03)",
+            "noOfEsts": "1"
+          },
+          {
+            "lastYearRptDt": "12/02/2025",
+            "lastYearEPS": "$0.02",
+            "time": "time-after-hours",
+            "symbol": "BOX",
+            "name": "Box, Inc.",
+            "marketCap": "$6,418,252,300",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.09",
+            "noOfEsts": "3"
+          },
+          {
+            "lastYearRptDt": "12/03/2025",
+            "lastYearEPS": "$0.17",
+            "time": "time-after-hours",
+            "symbol": "NCNO",
+            "name": "nCino, Inc.",
+            "marketCap": "$2,305,048,580",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "$0.16",
+            "noOfEsts": "6"
+          },
+          {
+            "lastYearRptDt": "12/02/2025",
+            "lastYearEPS": "($0.16)",
+            "time": "time-after-hours",
+            "symbol": "ASAN",
+            "name": "Asana, Inc.",
+            "marketCap": "$2,285,121,790",
+            "fiscalQuarterEnding": "Oct/2026",
+            "epsForecast": "($0.17)",
+            "noOfEsts": "3"
+          },
+          {
+            "lastYearRptDt": "12/01/2025",
+            "lastYearEPS": "$0.03",
+            "time": "time-pre-market",
+            "symbol": "VSTS",
+            "name": "Vestis Corporation",
+            "marketCap": "$1,986,366,340",
+            "fiscalQuarterEnding": "Sep/2026",
+            "epsForecast": "$0.17",
+            "noOfEsts": "2"
+          }
+        ]
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-11-30",
+          "status": "open",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Nasdaq market movers",
+          "status": "ok",
+          "detail": "Data as of Nov 30, 2026 4:15 PM ET"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-11-30",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-01",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-11-30",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-01",
+          "status": "ok",
+          "detail": ""
+        }
+      ]
     }
   ]
 }
