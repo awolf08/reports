@@ -1,63 +1,62 @@
-# 2026-12-01 美股午盘报告
+# 2026-12-02 美股早盘报告
 
-> 更新时间：11:37 PT / 14:37 ET。尚未收盘。以下为公开报道的不同时点快照，不是实时同步行情。
+> 更新：07:40 PT / 10:40 ET。美股已开盘。以下为不同时间公开快照，非实时同步报价。
 
 ## 市场主线
-12月首个交易日，科技及AI芯片延续修复。Reuters今日报道SPX和纳指达到两周高位，半导体领涨。强劲就业需求与制造业数据也意味着Fed仍可能收紧政策。
+Reuters 09:45 ET报道道指上涨0.61%，SPX下跌0.08%，纳指下跌0.72%，SOX下跌2.5%，NVDA下跌3.5%。科技反弹暂停，医疗与能源相对强势。10Y收益率超过5%，市场关注下周Fed决议。判断：板块轮动不等于全面下跌，需观察科技回调能否企稳。
 
-## 行情参考
-|指标|数值或涨跌|口径|
+## 行情
+|指标|数值|口径|
 |---|---:|---|
-|SPX|+0.76%|Reuters今日盘中|
-|Nasdaq Composite|+1.10%|同上|
-|Dow|+0.35%|同上|
-|半导体指数|+4.3%|同上|
-|NVDA|+2.8%|同上|
-|ES|7372.75|05:30 ET第三方转述Yahoo，低置信度盘前参考|
-|NQ|27204.50|同上|
-|YM|50898|同上|
-|VIX|21.18|同上|
-|DXY|104.14|同上|
-|黄金期货|3677.80|同上|
-|10Y|4.98%|约04:12 ET第三方市场简报|
-|WTI|83.41美元|同上，1月合约|
-|Brent|91.46美元|同上，2月合约|
-|2Y、Russell盘中、当前期货价格|未可靠核实|不填猜测|
+|SPX|7404.20 (+0.81%)|12/1收盘|
+|Nasdaq Composite|24800.05 (+1.31%)|12/1收盘|
+|Dow|50935.33 (+0.22%)|12/1收盘|
+|Russell 2000|2766.06 (+0.54%)|12/1收盘|
+|ES|7402.50 (-0.17%)|06:20 ET盘前|
+|NQ|27302 (-0.95%)|06:20 ET盘前|
+|YM|51067 (+0.17%)|第三方早间快照，具体分钟未核实|
+|VIX|19.85|早间第三方快照|
+|10Y|5.05%|早间|
+|2Y|未核实|不猜测|
+|30Y|5.415%|12/1 14:59 ET|
+|DXY|104.74|早间|
+|WTI|87.64美元|早间|
+|Brent|92.88美元|伦敦开盘|
+|黄金|3651.70美元|早间|
 
-盘前数字仅为低置信度历史参考，不能用于实时下单。
+不同来源、时间与合约口径存在差异。期货价格不代表当前可成交报价。
 
-## 昨日收盘及11月表现
-AP：SPX 7344.73（+0.65%），Nasdaq Composite 24479.21（+1.45%），Dow 50823.73（+0.10%），Russell 2000 2751.26（基本持平）。11月SPX约跌3.10%，Nasdaq跌3.77%，Dow跌1.83%，NVDA跌25.45%（第三方月度汇总）。
+## 宏观及财报
+- 昨日JOLTS职位空缺774万，高于预期约745万；ISM制造业55.4，高于预期55.0（Libella）。
+- 今日08:15 ET ADP私人就业，Reuters报道温和增长，未取得独立核实的实际数值。
+- 10:30 ET EIA原油库存，实际值未核实。
+- 今日盘后CRM、SNOW、FIVE、NTSK财报。关注软件增长、AI商业化、利润率。
+- 12/3初请失业金及NVDA相关听证安排；12/4非农；12/9 FOMC。Reuters早间报道称市场主要预期加息25bp，50bp仍有小概率；不是实时概率或已决定政策。
 
-## 宏观与财报日历
-- 今日09:45 ET制造业PMI，10:00 ET ISM和JOLTS。报道职位空缺强于预期；官方实际数值未独立核实。TD预期ISM 55.0、JOLTS 745万。
-- 12/1盘后MRVL业绩；观察数据中心与定制芯片需求。
-- 12/2 ADP就业（TD预期8万）、CRM财报。
-- 12/3 初请失业金、ISM服务业、NVDA国会听证。
-- 12/4 非农，FactSet预期新增9万、失业率4.1%。
-- 12/9 FOMC与AVGO财报。11/27期货市场隐含25bp加息概率98.9%（Kiplinger），不是今日实时概率，也不代表已决定。
+## 科技与板块
+- NVDA：国会审查及芯片出口政策风险压制股价，需跟踪正式公告和听证结果。
+- MRVL：利润超预期但盘前下跌约7%，未来财年收入指引约220亿美元。关注并购风险及估值。
+- AMD、AVGO、MU、SMH：观察相对QQQ表现，确认是否由个股风险扩散为板块调整。
+- MSFT、GOOGL、META、AMZN：关注云增长、AI资本开支及现金流。
+- CRM、SNOW：盘后财报是AI软件商业化的观察窗口。
+- Berkshire：多家媒体报道巴菲特去世，关注BRK.A/BRK.B及继任管理层安排；本报告未独立核验公司原始公告，不将传闻性细节写为事实。
 
-## 个股及板块
-- NVDA与半导体反弹，关注出口管制、国会听证和持续盈利能力。
-- AMD、AVGO、MU、SMH：观察相对QQQ强弱，避免把板块上涨视为每个个股均上涨。
-- GOOGL、MSFT、META、AMZN：继续关注云增长与AI资本开支回报。
-- MRVL财报可能影响定制ASIC和网络芯片情绪。
-- AI基础设施与能源板块仍受融资成本、估值及客户集中度影响。
+## ES/NQ/QQQ交易计划
+1. 偏多：回踩后重新站稳VWAP、EMA9/30与开盘区间，SMH同步改善，再考虑分批顺势。
+2. 偏空：NQ失守VWAP且芯片继续领跌、10Y上行，优先控制杠杆。
+3. 震荡：道指强、纳指弱时减少追单，观察市场广度。
+4. Nasdaq Composite 24000及日线MA13是趋势观察位。昨日收盘24800.05，但MA13具体数值尚未核实；若回踩站稳并出现半导体企稳，可视作潜在加仓窗口，不保证趋势反转。
+5. 无可靠同合约上一RTH H/L/C，不编造Pivot。P=(H+L+C)/3，R1=2P-L，S1=2P-H。结合实际行情与EMA9/30。
+6. 非农和FOMC前控制隔夜期权与杠杆风险。年底偏多观点仍须以价格确认。
 
-## ES/NQ/QQQ策略
-- 多头：站稳VWAP与开盘区间高点，回踩确认且SMH同步走强，才分批顺势。
-- 反弹失败：NQ失守VWAP且半导体转弱、收益率上行，降低杠杆。
-- Nasdaq Composite 24000和日线MA13为趋势观察指标。当前缺乏独立核实MA13数值，不声称确认反转；不要混用NQ与Nasdaq Composite点位。
-- 结合EMA9/30及实际RTH高低收；没有可靠同合约H/L/C，不编造Pivot。P=(H+L+C)/3，R1=2P-L，S1=2P-H。
-- 年底行情倾向偏多是条件判断，不是保证。非农和FOMC前保留风险预算，避免无确认追涨。
-
-## 来源
-- https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/
-- https://apnews.com/article/01d37d1c7da807972b4c6e288369340b
-- https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar
-- https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20261127.pdf
-- https://velocityfinancialbrokers.com/research/weekly/2026-11-28-weekly-market-report.pdf
-- 低置信度盘前参考：https://www.reddit.com/r/DayTradeFutures/comments/1ya03vh/premarket_prep_tue_dec_1_es_03_nq_04_ym_01_cl_18/
-- 第三方月度及盘前简报：https://www.youtube.com/watch?v=ugcJ8UJTrqM
+## 来源（12/2）
+- Reuters：https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/
+- Investopedia：https://www.investopedia.com/5-things-to-know-stock-market-december-02-2026-12291484
+- PrimerIQ：https://app.primeriq.com/market
+- 盘前期货：https://thecompanychronicle.com/story/before-the-bell-december-2-2026
+- 第三方早间快照：https://raspberrytrades.com/stock-market-today
+- YM参考：https://finance.lastguardbot.com/brief
+- 宏观：https://www.libella-group.com/morning/2026-12-02/
+- Reuters盘前利率预期：https://www.streetinsider.com/Reuters/Nasdaq%2Bfutures%2Bslip%2Bas%2BAI%2Brebound%2Bloses%2Bmomentum/27423884.html
 
 仅供研究参考。
