@@ -1,62 +1,58 @@
-# 2026-12-02 美股早盘报告
+# 2026-12-03 美股早盘报告
 
-> 更新：07:40 PT / 10:40 ET。美股已开盘。以下为不同时间公开快照，非实时同步报价。
+> 编制时间 08:15 PT / 11:15 ET。美股已开盘，但本次取得的主要行情为盘前快照，不是当前实时行情。
 
 ## 市场主线
-Reuters 09:45 ET报道道指上涨0.61%，SPX下跌0.08%，纳指下跌0.72%，SOX下跌2.5%，NVDA下跌3.5%。科技反弹暂停，医疗与能源相对强势。10Y收益率超过5%，市场关注下周Fed决议。判断：板块轮动不等于全面下跌，需观察科技回调能否企稳。
+NVDA出口监管、CRM指引与加密货币下跌增加风险。昨日市场广度较好，约三分之二SPX成分股上涨，科技弱势不等于全面下跌。Investopedia较新盘前报道SPX、Dow期货约跌1%，NQ约跌0.9%；与更早快照不同，不能混为同一时点。
 
 ## 行情
 |指标|数值|口径|
 |---|---:|---|
-|SPX|7404.20 (+0.81%)|12/1收盘|
-|Nasdaq Composite|24800.05 (+1.31%)|12/1收盘|
-|Dow|50935.33 (+0.22%)|12/1收盘|
-|Russell 2000|2766.06 (+0.54%)|12/1收盘|
-|ES|7402.50 (-0.17%)|06:20 ET盘前|
-|NQ|27302 (-0.95%)|06:20 ET盘前|
-|YM|51067 (+0.17%)|第三方早间快照，具体分钟未核实|
-|VIX|19.85|早间第三方快照|
-|10Y|5.05%|早间|
-|2Y|未核实|不猜测|
-|30Y|5.415%|12/1 14:59 ET|
-|DXY|104.74|早间|
-|WTI|87.64美元|早间|
-|Brent|92.88美元|伦敦开盘|
-|黄金|3651.70美元|早间|
+|SPX|7401.26|12/2收盘|
+|Nasdaq Composite|24689.01|12/2收盘|
+|Dow|51257.32|12/2收盘|
+|Russell 2000|2781.24|12/2收盘|
+|ES|7410.50|第三方早间快照，分钟未确认|
+|NQ|27539|同上|
+|YM|51066|同上|
+|VIX|18.38|同上|
+|10Y|5.08%|同上|
+|DXY|105.02|同上|
+|WTI|86.81美元|同上|
+|黄金|3711.40美元|同上|
+|2Y、Brent、当前指数与期货|未核实|不填猜测|
 
-不同来源、时间与合约口径存在差异。期货价格不代表当前可成交报价。
+较新盘前报道黄金接近3800美元、原油跌约2%，BTC约52000美元，24小时跌约14%。不同采样时点不可直接比较。
 
-## 宏观及财报
-- 昨日JOLTS职位空缺774万，高于预期约745万；ISM制造业55.4，高于预期55.0（Libella）。
-- 今日08:15 ET ADP私人就业，Reuters报道温和增长，未取得独立核实的实际数值。
-- 10:30 ET EIA原油库存，实际值未核实。
-- 今日盘后CRM、SNOW、FIVE、NTSK财报。关注软件增长、AI商业化、利润率。
-- 12/3初请失业金及NVDA相关听证安排；12/4非农；12/9 FOMC。Reuters早间报道称市场主要预期加息25bp，50bp仍有小概率；不是实时概率或已决定政策。
+## 宏观
+- 08:30 ET 初请失业金，预期18.8万、前值18.9万。
+- 10:00 ET ISM服务业PMI，预期54.5附近，前值54.5；关注就业、新订单和价格分项。
+- 上述实际公布值未独立核实，不将预测当作实际。
+- 12/4 非农，12/9 FOMC。第三方早间简报显示25bp加息隐含概率96%，50bp为4%；不是实时概率或政策决定。
+- 今日盘前RY、TD、CM、KR；盘后VEEV、ULTA、IOT、DOCU。
 
-## 科技与板块
-- NVDA：国会审查及芯片出口政策风险压制股价，需跟踪正式公告和听证结果。
-- MRVL：利润超预期但盘前下跌约7%，未来财年收入指引约220亿美元。关注并购风险及估值。
-- AMD、AVGO、MU、SMH：观察相对QQQ表现，确认是否由个股风险扩散为板块调整。
-- MSFT、GOOGL、META、AMZN：关注云增长、AI资本开支及现金流。
-- CRM、SNOW：盘后财报是AI软件商业化的观察窗口。
-- Berkshire：多家媒体报道巴菲特去世，关注BRK.A/BRK.B及继任管理层安排；本报告未独立核验公司原始公告，不将传闻性细节写为事实。
+## 科技与AI
+- NVDA：媒体报道芯片被转运至中国，今日关注国会听证及正式监管文件。盘前跌近3%。
+- CRM：业绩超过预期但指引引发担忧，盘前跌约9%。SNOW最新业绩具体数字未独立核实。
+- NET、PANW：后量子密码迁移相关消息推动盘前上涨；区分安全需求与实际收入兑现。
+- AMD、AVGO、MU、SMH：观察是否同步走弱。MSFT、GOOGL、META、AMZN继续关注AI资本开支回报。
+- BTC急跌可能影响风险偏好，不能据此直接推断科技股必跌。
 
-## ES/NQ/QQQ交易计划
-1. 偏多：回踩后重新站稳VWAP、EMA9/30与开盘区间，SMH同步改善，再考虑分批顺势。
-2. 偏空：NQ失守VWAP且芯片继续领跌、10Y上行，优先控制杠杆。
-3. 震荡：道指强、纳指弱时减少追单，观察市场广度。
-4. Nasdaq Composite 24000及日线MA13是趋势观察位。昨日收盘24800.05，但MA13具体数值尚未核实；若回踩站稳并出现半导体企稳，可视作潜在加仓窗口，不保证趋势反转。
-5. 无可靠同合约上一RTH H/L/C，不编造Pivot。P=(H+L+C)/3，R1=2P-L，S1=2P-H。结合实际行情与EMA9/30。
-6. 非农和FOMC前控制隔夜期权与杠杆风险。年底偏多观点仍须以价格确认。
+## ES/NQ/QQQ 条件计划
+- 多头：回踩后收复VWAP与EMA9/30，突破开盘区间并回踩确认，SMH同步改善。
+- 防守：NQ失守VWAP、半导体继续领跌或收益率上行时，控制杠杆与隔夜风险。
+- Nasdaq Composite昨日收于24689.01，24000仍是趋势观察区域。MA13实际数值未核实，不宣称已确认反转。
+- 第三方FuturesPrep昨晚列出NQ前日低点27236.50、EMA21约27433.06、周内高点27613.50。仅作第三方技术参考，须核对合约及图表；EMA21不是用户常用EMA9/30。
+- ES同合约RTH H/L/C未核实，不编造Pivot。P=(H+L+C)/3，R1=2P-L，S1=2P-H。
+- 明日非农前，避免过早耗尽风险预算；年底行情需要价格确认。
 
-## 来源（12/2）
-- Reuters：https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/
-- Investopedia：https://www.investopedia.com/5-things-to-know-stock-market-december-02-2026-12291484
-- PrimerIQ：https://app.primeriq.com/market
-- 盘前期货：https://thecompanychronicle.com/story/before-the-bell-december-2-2026
-- 第三方早间快照：https://raspberrytrades.com/stock-market-today
-- YM参考：https://finance.lastguardbot.com/brief
-- 宏观：https://www.libella-group.com/morning/2026-12-02/
-- Reuters盘前利率预期：https://www.streetinsider.com/Reuters/Nasdaq%2Bfutures%2Bslip%2Bas%2BAI%2Brebound%2Bloses%2Bmomentum/27423884.html
+## 来源
+- https://apnews.com/article/c1173ba9d2de1ad739902e9b68c62b5e
+- https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159
+- https://finance.lastguardbot.com/brief
+- https://raspberrytrades.com/stock-market-today
+- https://marketsquawk.ai/calendar/today
+- https://www.futuresprep.net/e/2026-12-03-pm/
+- https://tradingeconomics.com/united-states/stock-market/news/599687
 
 仅供研究参考。
