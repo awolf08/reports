@@ -1,0 +1,363 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-12",
+  "snapshots": [
+    {
+      "slot": "09:55",
+      "captured_at": "2026-12-12T00:45:55-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "closed",
+      "market_status": {
+        "is_open": "no",
+        "label": "US market closed",
+        "reason": "NYSE has no regular session for this date"
+      },
+      "active_stocks": {},
+      "active_stocks_as_of": "",
+      "active_stocks_source": "market_movers",
+      "news": [
+        {
+          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+          "description": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+          "published_sort": "2026-12-11T16:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "description": "Federal Reserve issues FOMC statement",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_sort": "2026-12-09T19:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+          "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+          "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+          "published_sort": "2026-12-09T19:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+          "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+          "description": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years \u2014 suggesting the rate peaked",
+          "published": "Fri, 11 Dec 2026 21:41:00 GMT",
+          "published_sort": "2026-12-11T21:41:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "7"
+        },
+        {
+          "title": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing - Foreign Policy Journal",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcHNUUUtsX0ZjeHRFNDJQNElSUUZJR1dfOWNFdGZhODdBYnJBZkNnOXlpdjJEd08zZlNaclJKMkVwSnhoei1DaG5YX0p1R3ppZXV2NUlVUWo4dUFmbTVNM1Qtd0pRZEFBZXNuMDFEcVJ4YjdWVWdLXzdXeXFCZkJrZ2NOSU9vSWpudm5fVEpVSEtTekhNMUt6eXRkd050RE1YTkRFQ000M1J1a192OXZ3cXpzN1FDQTNQQ3ZRWlRvQjBBMlBPSWxzZVNHVThfeTBWRVluRE51MHZ4WmpnZTJ3b2NiU3F2YUktR29KdjZFMjFFdjY0djhVMGpEUlJfSUk?oc=5",
+          "description": "Federal Reserve Rate Hike Squeezes Applied Digital (NASDAQ: APLD) As Company Races To Lock In $1.49 Billion In Debt Financing Foreign Policy Journal",
+          "published": "Sat, 12 Dec 2026 01:02:00 GMT",
+          "published_sort": "2026-12-12T01:02:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONVI3RGdUQ3Baa29adkhHcmFTRG5ZM0dLQkx6Zmc5bV9aZDRYX2NWcXdBbFktcHNua3NZUDd1MjRUbEp5YmlvSUI2dXhBLVctQmdRZndtRk9xRHlBNWU0MWMtWm9mSUlkVzZTUHpMNUg0UmxKX1MtRDFCZUd0TDRxTDBZS2t5c2dBdkpMaVFhTy1OalVvT1FiaFE2MWlJWUUydjhUQ2MxNXNMS2hFaXVpcERTQmxmc1BNWVN4Q083TmdJemRsNExEb1h3V1hSQUhFTTFNQ3pOXzNfV3JZQzNydVdudklsN3I3ZDU4WDM0bjVKQ1VxcEJKbVFrOGsyOVByQnJLTjdMcTFfdUh5OVU3SE5EZVNkbTNuVEtGbTlQN2JIdUtTa21FU0c2Yw?oc=5",
+          "description": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation The Globe and Mail",
+          "published": "Fri, 11 Dec 2026 09:26:19 GMT",
+          "published_sort": "2026-12-11T09:26:19+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDd3THFTOGRnUEhHVlctalVzalo1VmZ4a2gzSWlOajNyRU11QU0xckVmTm9OdXZBY2FicGlndEJ5bDhfYmFxVVFxb1NWVlJrTThkSjhJMGxBQnlTblVQMVV2eXNfZWVqX3dYTnJSdk9vYWZONC1oalYzUTlvTDNMS2JSWmU0Y3FkZDY2bHpQRFFyTEw2REw0ZmNDZnhGeG8?oc=5",
+          "description": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation Yahoo Finance",
+          "published": "Fri, 11 Dec 2026 09:25:02 GMT",
+          "published_sort": "2026-12-11T09:25:02+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMVJFUGZzSnE3c0VWZ3Q2ZFVBdkIweXFacnhXQVdFYmJZZTNOTTBPdjRIQ1V5dGpXR2JxbnNxbmk4WVJqZ3dtU1phS2JQdUNCdW1UU1g1UnkxeVMzYmhSRmJpTlI2UXhLdjVQMm1SNVZfMEFvTDlkeFluTk40QjdscWpuR3E3X05YTnFTSGJKdEEza1RtSFlISTYxTkFxVzM4TlI2Q3Zia19tZzcyZjMzTXlfUkhvMWVIZGNQal9wdmxmanVMMXBHXzFzT1VRbUpvLW1reFpB?oc=5",
+          "description": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation The Motley Fool",
+          "published": "Fri, 11 Dec 2026 09:05:02 GMT",
+          "published_sort": "2026-12-11T09:05:02+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGRDMzdvNU5VUWN3enh2RlNub1lwRXFubTk2emZJTi0ybXJZbGJlcGhOYUh1MUJTWFVWai14TkdRYW9UTkhjdnlJYVNUOFlhbzJPY1l4NzlTcEJ5LVpIaExlamhoNTVlVEZ2M2RfMjJkVWFnNWtwWnJUNTVwN0dxNkYwOU5fTTdpWFloNDYwdi01dUdpVU1yWWJtbERRNWJtSGVidnFwUjdONVFM?oc=5",
+          "description": "U.S. Federal Reserve Raises Interest Rates As Inflation Remains Elevated Seeking Alpha",
+          "published": "Fri, 11 Dec 2026 09:04:00 GMT",
+          "published_sort": "2026-12-11T09:04:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+          "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+          "description": "Stocks bucking the week\u2019s downward trend included Meta Platforms, Broadcom and Coinbase.",
+          "published": "Fri, 11 Dec 2026 22:33:00 GMT",
+          "published_sort": "2026-12-11T22:33:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "5"
+        },
+        {
+          "title": "Ichor Holdings: Cheap Because Of Its Peers, Not Its Earnings (NASDAQ:ICHR) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1libTEwWnNyR0I3UWtRZ2F6aE5iV09UeGVrU0c1R3hZWWpFVzVqZ3NpSVlsSEhKUzlROFNWanJCSkRCQjkxZlk3MU1pV3Q2T2ZJMUlYam5zU00xeTZKc1ZrcWtJS2hoLS0xSjczeUxnakdVbzFYN2VzUU1NdGpKQVRiWG5nS0F1dm1kSzdQYmNZaEU4dHFzd3lXSktfNG5y?oc=5",
+          "description": "Ichor Holdings: Cheap Because Of Its Peers, Not Its Earnings (NASDAQ:ICHR) Seeking Alpha",
+          "published": "Sat, 12 Dec 2026 05:30:07 GMT",
+          "published_sort": "2026-12-12T05:30:07+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs. - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUdDYUx3bXVldWNUQlpFOGllMUJMR3JpajVXVGJUT1A3Yk9IY2xFZDhWRXdrYl9FWGhVdUZ5eFpja1pmTUFPLXI5aWNvTEJHVTR3aXJBTG5UcFZEWjM2Z3BZcTBFbzlNeThybm9UQ2tabUxnM0x1VDhtQVFIakpDcmNUdW91RU1YclpBczVBVmtqSEpaRlluMFlzekNzaGl0cU5BUzlrNDg4YW5RMzFKdQ?oc=5",
+          "description": "The Federal Reserve's aggressive tightening has \"drained\" Wall Street liquidity! U.S. stocks face a dual challenge of AI returns and financing costs. Moomoo",
+          "published": "Fri, 11 Dec 2026 23:57:08 GMT",
+          "published_sort": "2026-12-11T23:57:08+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [
+          {
+            "time": "04:00",
+            "event": "IEA Monthly Report",
+            "actual": "",
+            "forecast": "",
+            "previous": "",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "09:40",
+            "event": "Fed Goolsbee Speaks",
+            "actual": "",
+            "forecast": "",
+            "previous": "",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "09:40",
+            "event": "FOMC Member Barkin Speaks",
+            "actual": "",
+            "forecast": "",
+            "previous": "",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "13:00",
+            "event": "U.S. Baker Hughes Oil Rig Count",
+            "actual": "472",
+            "forecast": "",
+            "previous": "470",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "13:00",
+            "event": "U.S. Baker Hughes Total Rig Count",
+            "actual": "608",
+            "forecast": "",
+            "previous": "607",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "14:00",
+            "event": "Fed Governor Cook Speaks",
+            "actual": "",
+            "forecast": "",
+            "previous": "",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "14:00",
+            "event": "Fed Waller Speaks",
+            "actual": "",
+            "forecast": "",
+            "previous": "",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Aluminium speculative net positions",
+            "actual": "-2.4K",
+            "forecast": "",
+            "previous": "-2.3K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Copper speculative net positions",
+            "actual": "11.8K",
+            "forecast": "",
+            "previous": "8.2K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Corn speculative net positions",
+            "actual": "-3.9K",
+            "forecast": "",
+            "previous": "22.0K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Crude Oil speculative net positions",
+            "actual": "41.9K",
+            "forecast": "",
+            "previous": "41.6K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Gold speculative net positions",
+            "actual": "160.3K",
+            "forecast": "",
+            "previous": "151.2K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Nasdaq 100 speculative net positions",
+            "actual": "27.9K",
+            "forecast": "",
+            "previous": "15.8K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Natural Gas speculative net positions",
+            "actual": "-254.5K",
+            "forecast": "",
+            "previous": "-257.3K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC S&P 500 speculative net positions",
+            "actual": "-68.5K",
+            "forecast": "",
+            "previous": "-41.4K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Silver speculative net positions",
+            "actual": "12.6K",
+            "forecast": "",
+            "previous": "14.5K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Soybeans speculative net positions",
+            "actual": "154.0K",
+            "forecast": "",
+            "previous": "168.0K",
+            "country": "United States",
+            "source": "Nasdaq"
+          },
+          {
+            "time": "15:30",
+            "event": "CFTC Wheat speculative net positions",
+            "actual": "-60.8K",
+            "forecast": "",
+            "previous": "-58.4K",
+            "country": "United States",
+            "source": "Nasdaq"
+          }
+        ],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-12",
+          "status": "closed",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Nasdaq market movers",
+          "status": "skipped",
+          "detail": "NYSE has no regular session for this date"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-12",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-13",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-12",
+          "status": "unavailable",
+          "detail": "Unexpected response shape"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-13",
+          "status": "unavailable",
+          "detail": "Unexpected response shape"
+        }
+      ]
+    }
+  ]
+}
