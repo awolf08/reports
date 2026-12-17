@@ -2060,6 +2060,546 @@
           "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
+    },
+    {
+      "slot": "07:59",
+      "captured_at": "2026-12-17T11:28:18-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "regular",
+      "market_status": {
+        "is_open": "yes",
+        "label": "US market open",
+        "open": "9:30 AM ET",
+        "close": "4:00 PM ET",
+        "reason": "Regular session 9:30 AM ET-4:00 PM ET"
+      },
+      "active_stocks": {
+        "Most Active Stocks": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "lastSalePrice": "$137.83",
+            "lastSaleChange": "+14.55",
+            "changePercent": "+11.80%",
+            "change": "263,302,338"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC",
+            "lastSalePrice": "$138.82",
+            "lastSaleChange": "+7.42",
+            "changePercent": "+5.65%",
+            "change": "91,991,561"
+          },
+          {
+            "symbol": "IREN",
+            "name": "IREN LIMITED",
+            "lastSalePrice": "$13.42",
+            "lastSaleChange": "+1.13",
+            "changePercent": "+9.19%",
+            "change": "75,706,219"
+          },
+          {
+            "symbol": "SPCX",
+            "name": "Space Exploration Technologies",
+            "lastSalePrice": "$151.30",
+            "lastSaleChange": "+4.09",
+            "changePercent": "+2.78%",
+            "change": "75,528,447"
+          },
+          {
+            "symbol": "SNDK",
+            "name": "Sandisk Corporation",
+            "lastSalePrice": "$96.56",
+            "lastSaleChange": "+4.55",
+            "changePercent": "+4.95%",
+            "change": "74,760,643"
+          },
+          {
+            "symbol": "CIFR",
+            "name": "Cipher Digital Inc.",
+            "lastSalePrice": "$7.36",
+            "lastSaleChange": "+0.77",
+            "changePercent": "+11.76%",
+            "change": "67,220,506"
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "lastSalePrice": "$57.85",
+            "lastSaleChange": "+4.19",
+            "changePercent": "+7.82%",
+            "change": "58,288,499"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave, Inc.",
+            "lastSalePrice": "$51.47",
+            "lastSaleChange": "+4.31",
+            "changePercent": "+9.15%",
+            "change": "46,396,036"
+          },
+          {
+            "symbol": "WULF",
+            "name": "TeraWulf Inc.",
+            "lastSalePrice": "$10.41",
+            "lastSaleChange": "+0.35",
+            "changePercent": "+3.52%",
+            "change": "44,430,947"
+          },
+          {
+            "symbol": "NOK",
+            "name": "Nokia Corporation Sponsored",
+            "lastSalePrice": "$8.09",
+            "lastSaleChange": "+0.40",
+            "changePercent": "+5.20%",
+            "change": "36,966,448"
+          }
+        ],
+        "Most Active ETFs": [
+          {
+            "symbol": "SOXL",
+            "name": "Direxion Daily Semiconductor Bu",
+            "lastSalePrice": "$44.01",
+            "lastSaleChange": "+8.06",
+            "changePercent": "+22.40%",
+            "change": "227,119,502"
+          },
+          {
+            "symbol": "SOXS",
+            "name": "Direxion Daily Semiconductor Be",
+            "lastSalePrice": "$34.14",
+            "lastSaleChange": "-9.81",
+            "changePercent": "-22.32%",
+            "change": "124,350,628"
+          },
+          {
+            "symbol": "NVDL",
+            "name": "GraniteShares 2x Long NVDA Dail",
+            "lastSalePrice": "$11.12",
+            "lastSaleChange": "+2.14",
+            "changePercent": "+23.75%",
+            "change": "86,293,256"
+          },
+          {
+            "symbol": "TQQQ",
+            "name": "ProShares UltraPro QQQ",
+            "lastSalePrice": "$50.80",
+            "lastSaleChange": "+5.35",
+            "changePercent": "+11.78%",
+            "change": "62,453,159"
+          },
+          {
+            "symbol": "IBIT",
+            "name": "iShares Bitcoin Trust ETF",
+            "lastSalePrice": "$26.01",
+            "lastSaleChange": "+1.25",
+            "changePercent": "+5.07%",
+            "change": "51,705,949"
+          },
+          {
+            "symbol": "KORU",
+            "name": "Direxion Daily South Korea Bull",
+            "lastSalePrice": "$6.86",
+            "lastSaleChange": "+0.61",
+            "changePercent": "+9.74%",
+            "change": "50,401,069"
+          },
+          {
+            "symbol": "SQQQ",
+            "name": "ProShares UltraPro Short QQQ",
+            "lastSalePrice": "$42.08",
+            "lastSaleChange": "-5.58",
+            "changePercent": "-11.71%",
+            "change": "48,430,956"
+          },
+          {
+            "symbol": "SPDN",
+            "name": "Direxion Daily S&P 500 Bear 1X",
+            "lastSalePrice": "$9.07",
+            "lastSaleChange": "-0.27",
+            "changePercent": "-2.84%",
+            "change": "46,629,578"
+          },
+          {
+            "symbol": "SPY",
+            "name": "State Street SPDR S&P 500 ETF T",
+            "lastSalePrice": "$716.70",
+            "lastSaleChange": "+20.55",
+            "changePercent": "+2.95%",
+            "change": "45,746,833"
+          },
+          {
+            "symbol": "MUU",
+            "name": "Direxion Daily MU Bull 2X ETF",
+            "lastSalePrice": "$16.51",
+            "lastSaleChange": "+1.29",
+            "changePercent": "+8.44%",
+            "change": "43,152,182"
+          }
+        ],
+        "Top Gaining Stocks": [
+          {
+            "symbol": "AGLT",
+            "name": "Agility Robotics, Inc.",
+            "lastSalePrice": "$12.52",
+            "lastSaleChange": "+2.24",
+            "changePercent": "+21.79%",
+            "change": "6,227,840"
+          },
+          {
+            "symbol": "BMNR",
+            "name": "BitMine Immersion Technologies,",
+            "lastSalePrice": "$12.30",
+            "lastSaleChange": "+1.64",
+            "changePercent": "+15.39%",
+            "change": "28,400,738"
+          },
+          {
+            "symbol": "MRNA",
+            "name": "Moderna, Inc.",
+            "lastSalePrice": "$253.92",
+            "lastSaleChange": "+33.09",
+            "changePercent": "+14.98%",
+            "change": "28,744,495"
+          },
+          {
+            "symbol": "GLXY",
+            "name": "Galaxy Digital Inc.",
+            "lastSalePrice": "$10.29",
+            "lastSaleChange": "+1.27",
+            "changePercent": "+14.08%",
+            "change": "9,178,139"
+          },
+          {
+            "symbol": "ALAB",
+            "name": "Astera Labs, Inc.",
+            "lastSalePrice": "$236.67",
+            "lastSaleChange": "+29.26",
+            "changePercent": "+14.11%",
+            "change": "3,138,847"
+          },
+          {
+            "symbol": "SITM",
+            "name": "SiTime Corporation",
+            "lastSalePrice": "$177.10",
+            "lastSaleChange": "+21.86",
+            "changePercent": "+14.08%",
+            "change": "1,307,103"
+          },
+          {
+            "symbol": "KMX",
+            "name": "CarMax Inc",
+            "lastSalePrice": "$56.21",
+            "lastSaleChange": "+6.79",
+            "changePercent": "+13.74%",
+            "change": "4,730,230"
+          },
+          {
+            "symbol": "CRDO",
+            "name": "Credo Technology Group Holding",
+            "lastSalePrice": "$105.13",
+            "lastSaleChange": "+12.50",
+            "changePercent": "+13.49%",
+            "change": "7,152,691"
+          },
+          {
+            "symbol": "BRVE",
+            "name": "Braveheart Bio, Inc.",
+            "lastSalePrice": "$39.72",
+            "lastSaleChange": "+4.48",
+            "changePercent": "+12.71%",
+            "change": "438,961"
+          },
+          {
+            "symbol": "PENG",
+            "name": "Penguin Solutions, Inc.",
+            "lastSalePrice": "$42.75",
+            "lastSaleChange": "+4.80",
+            "changePercent": "+12.65%",
+            "change": "1,170,114"
+          }
+        ],
+        "Top Declining Stocks": [
+          {
+            "symbol": "GRAL",
+            "name": "GRAIL, Inc.",
+            "lastSalePrice": "$90.90",
+            "lastSaleChange": "-8.43",
+            "changePercent": "-8.49%",
+            "change": "2,786,238"
+          },
+          {
+            "symbol": "PPC",
+            "name": "Pilgrim's Pride Corporation",
+            "lastSalePrice": "$28.08",
+            "lastSaleChange": "-1.77",
+            "changePercent": "-5.91%",
+            "change": "476,607"
+          },
+          {
+            "symbol": "JBS",
+            "name": "JBS N.V.",
+            "lastSalePrice": "$12.98",
+            "lastSaleChange": "-0.76",
+            "changePercent": "-5.57%",
+            "change": "5,189,411"
+          },
+          {
+            "symbol": "WIX",
+            "name": "Wix.com Ltd.",
+            "lastSalePrice": "$55.40",
+            "lastSaleChange": "-3.25",
+            "changePercent": "-5.53%",
+            "change": "419,298"
+          },
+          {
+            "symbol": "FA",
+            "name": "First Advantage Corporation",
+            "lastSalePrice": "$20.17",
+            "lastSaleChange": "-1.11",
+            "changePercent": "-5.21%",
+            "change": "2,297,980"
+          },
+          {
+            "symbol": "LEN-B",
+            "name": "Lennar Corporation",
+            "lastSalePrice": "$64.46",
+            "lastSaleChange": "-3.62",
+            "changePercent": "-5.32%",
+            "change": "146,893"
+          },
+          {
+            "symbol": "LEN",
+            "name": "Lennar Corporation",
+            "lastSalePrice": "$66.43",
+            "lastSaleChange": "-3.50",
+            "changePercent": "-5.01%",
+            "change": "11,207,216"
+          },
+          {
+            "symbol": "ORKA",
+            "name": "Oruka Therapeutics, Inc.",
+            "lastSalePrice": "$116.53",
+            "lastSaleChange": "-5.22",
+            "changePercent": "-4.29%",
+            "change": "743,298"
+          },
+          {
+            "symbol": "HTHT",
+            "name": "H World Group Limited",
+            "lastSalePrice": "$51.67",
+            "lastSaleChange": "-2.24",
+            "changePercent": "-4.16%",
+            "change": "1,258,544"
+          },
+          {
+            "symbol": "HNI",
+            "name": "HNI Corporation",
+            "lastSalePrice": "$47.19",
+            "lastSaleChange": "-1.86",
+            "changePercent": "-3.79%",
+            "change": "865,350"
+          }
+        ]
+      },
+      "active_stocks_as_of": "Yahoo Finance market lists as of 2:26 PM ET",
+      "active_stocks_source": "yahoo_regular_market_lists",
+      "news": [
+        {
+          "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+          "description": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+          "published_sort": "2026-12-17T16:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+          "description": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "published": "Thu, 17 Dec 2026 16:00:00 GMT",
+          "published_sort": "2026-12-17T16:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year - Foreign Policy Journal",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPV2M1aVFxTWl6clNoQmRqbTVGUldHVFBmNFhvRzZ3Q0x4ZXlYdS1RRTFibkdhQWtsMTJGbTJjTklNRXZHa24xVHlBZFVObUNaNENTUDVoVHctMTBmalE5NVRGOTJJSTZMcHF0YnlfNGdWSE85WlNBM1pXUDhvU2s2aWtDQUlXS2UtX3dPdkxQemU1TWowU2hJM01lVGhKUzlNLWo5bnNCYzdzU0RyMDRfZnNaYW9TNEZpME04UkdyYTRUdEczOVA4Z2JzbDRpd05YTUc1WlpmTVBMVG50ZzAxUUc1WGFqVVR0VjN1QVdKc1AtdUhHM1hwNQ?oc=5",
+          "description": "Federal Reserve Rate Hike Fears And Insider Filings Pile Pressure On SoFi Technologies (NASDAQ: SOFI), Down 54% This Year Foreign Policy Journal",
+          "published": "Thu, 17 Dec 2026 02:08:00 GMT",
+          "published_sort": "2026-12-17T02:08:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "8"
+        },
+        {
+          "title": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ?oc=5",
+          "description": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY) Seeking Alpha",
+          "published": "Thu, 17 Dec 2026 00:46:31 GMT",
+          "published_sort": "2026-12-17T00:46:31+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "The Dallas Federal Reserve Energy Survey Oil & Gas Outlook (NYSEARCA:SPY) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ2wzbGZUY1BfYXF5Ump2WGRHd28zNWhPcjg4ZEZRLUxzSW5kQlhmSENyR1IzQ2IzeXktN3dEWk1MTDBCeVBjSk8tMTRaVExySGlMS25ucGFyU3RLdlI0a0xQOUVXeDhkc2hjd3JJTFNtRWFPX1prSVFYSWxSVzFTbUZvTjJ5UU81U3JKOW1vX29rTWdIeWt1R3otLVJNRzNJY19kZ3Q3Q0ltWlM5SUJ0RVg1Rzhvek9YdXBJeUNMWWxtaDQ4anEwcg?oc=5",
+          "description": "The Dallas Federal Reserve Energy Survey Oil & Gas Outlook (NYSEARCA:SPY) Seeking Alpha",
+          "published": "Wed, 16 Dec 2026 23:14:06 GMT",
+          "published_sort": "2026-12-16T23:14:06+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run - Crowdfund Insider",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWW55ZmJUN3lzN3R5cHFBdUdTcTZlRG5lWW5SaklPS2ZmbzRqd2NCdW5OUThkOFRIdUtCeVk4YmJhVnZ4cktXNjlLcGxpUV9CamM3bnZLWHVnempWRVFmSDBJZTJIT1lBUFJEb0p6SVdVRGh1N2tOV0N2UTh1ZVcxYjI2QXdEbTkyaHdvQ3BxN1JXd0RTWUN3SUNreEl3U3RZS1JxNnlyWDVSUFQ4T3JpUEdmQUI5bUFvUWFObFpuTU5hUXUtam1iSExNWFBOVTFubUticTR5bFZIdnZpMDM1b0MwaGotZXVOWnc?oc=5",
+          "description": "Arthur Hayes Predicts Major Equity Market Pain Before a Federal Reserve Pivot and Bitcoin, Crypto Bull Run Crowdfund Insider",
+          "published": "Thu, 17 Dec 2026 17:39:43 GMT",
+          "published_sort": "2026-12-17T17:39:43+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Why Has the Options Market Priced an 8.2% Move in Micron (NASDAQ:MU) After a 7.9% Surge Before Earnings? - Kalkine",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRFF6bzhCRzd6b0pYbkR5RGdOejEtY0F4RThhTkhIQW9BVTlXV0NqWmdkM3pOMWI1cno3Mk0zWWJnUUs2RENJRlFYVk5sSE05aWU0Tzlpd0Z1ZXZma3RRdFdzN29BNDdoUE9HbVlENDJTOWRkMDZYWDc4M181VktyYmNuTG5hTlNIY3NkWmJoQ1dEZVltdG44cEgzZFpMN05UTEVwWUNpZERZakx2ZFM5V290ZEkxWmU1V0l5RnF0alJDenZqNmo3WkQ0R2RRc2w2?oc=5",
+          "description": "Why Has the Options Market Priced an 8.2% Move in Micron (NASDAQ:MU) After a 7.9% Surge Before Earnings? Kalkine",
+          "published": "Thu, 17 Dec 2026 16:08:00 GMT",
+          "published_sort": "2026-12-17T16:08:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Fed\u2019s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTktfbDg3M2tELUI3d0dUUF93S0pRcGY5amxFaUhJMjdScU5scEpRcVhRblRqNXVrWkpoYlBFRUJsSXgtU2NjZUphRm5yRTNqUG94aC1KQm96eXB0WHlMVFRNMTlGSHhaMlFoNGNxWk9JY3hVN3FDNzBYUDdISHNvSUVCWV9RWWxlR181V3JEQ2l2Y1k3ellNWjBXS0FQaE9qUGFKOGJ4MkNfUnZBSEkyZURLVQ?oc=5",
+          "description": "Fed\u2019s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace Bloomberg.com",
+          "published": "Thu, 17 Dec 2026 14:06:23 GMT",
+          "published_sort": "2026-12-17T14:06:23+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTE1HRnV6QTN4WTNRYjhHNmVZZU9nN0E1TUdYWGVScEgtcjJyT0xHYkNNVWpCLU5UVHpORE1FN1czNE9DdzdJZVFLalV2VXRwV0hjbTJQNFI1RHdjcHV0MThHMU5PRTF3clZDLWhnOEtnNTNRQWNYU3daQkViSVZ5aVRpZ0hRZGFFNl8yTldGWXFqN3J2clpFZ2ZUZjRkNVJuLTgtd0JEMG0yS1lnZG5GWTJncG8yZWU5VWtMWnVRMHRnd2plVWtpaXhYZUotRXBOa3hN?oc=5",
+          "description": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys Investor's Business Daily",
+          "published": "Thu, 17 Dec 2026 13:12:00 GMT",
+          "published_sort": "2026-12-17T13:12:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "U.S. Stocks Rise Ahead of Housing Starts, Jobless Claims, Philly Fed Data, and Micron Earnings Today - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMnJiTUJMX3pIWWduNC0zQzl3Z2d4ODJ4QlVSLXoyb0dTSHZpQllRakZLbHNVaXkyT2pDcjNuellyZnNkeTZndFZnNmJFMUs0VlNSYkxnWWFub2RQSGJvbFN3aTA0OVdfRUw1N1duWDVRMVJwcWRXWDZYcUw5eFRPb1ByRl9UTlZVSXVfVW1fX2xMUzRScllHVk5wTTR5TVA4OUkwaE5NZWZDU3JNMkFHOEVNN3YtY2p3azQ5N1poOFNNSF9h?oc=5",
+          "description": "U.S. Stocks Rise Ahead of Housing Starts, Jobless Claims, Philly Fed Data, and Micron Earnings Today TipRanks",
+          "published": "Thu, 17 Dec 2026 12:28:31 GMT",
+          "published_sort": "2026-12-17T12:28:31+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbTZDZkpENGkyMjNJazlNNHQ1bHdBLTZqcVpzcEtkYi1veUg3eHU5bXRETFFfcDRZQmZLelMyRmh3bjlRSmg4QlhrUl8yN1gteWVnUlJxU0o0VDQyRk01amtuemhpSTR0VXZqOTZIVFpPTnNnMW5XZmZMMEZwZ0dtODRaM1dEbGxkQWVxTUtNUFA1ODdaZTA0R3E1Z1dkcXNHOV9NOVRqMXdDcmgtZFBXdFlVS2hPY3NFWGFBWFBqMA?oc=5",
+          "description": "Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 TipRanks",
+          "published": "Thu, 17 Dec 2026 11:46:46 GMT",
+          "published_sort": "2026-12-17T11:46:46+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Accenture Earnings Today: Can ACN Hold $213.68 After the Breakdown? - TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPckZmNUU2cUF6dEpWek5nemtGb1psZ1l5ZENtNVg5QzlsSEFJSktmNzBfYTVuREZRUUdGWkk1U0NsSmpfYWdXQ3l3andvR0lBdnNpdkhQa09ScWJlcVkyQjFCdzRFNWRGS05rNDhWS3lrbU40NmQwUHd4bFZIakJ5TjRCY1ZSNEJYVkQ2NERjMm9yVnVjT09BRGhWNjFzbTV4bk5fU1NKcmtRa2p3dnhZOEFGbGxmM1NNaF9SdHhSS295ZEFFcldFdzd3VG9JeVhZV1otbVZqUk9ZM2hyZVkzSEhDUC1sUXZpOGN2bXZlOXpYdnpYYUFDOUp3?oc=5",
+          "description": "Accenture Earnings Today: Can ACN Hold $213.68 After the Breakdown? TradingKey",
+          "published": "Thu, 17 Dec 2026 11:31:18 GMT",
+          "published_sort": "2026-12-17T11:31:18+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-17",
+          "status": "open",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Yahoo Finance Most Active Stocks",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Most Active ETFs",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Stock Gainers",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Stock Losers",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-17",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-18",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-17",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-18",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
     }
   ]
 }
