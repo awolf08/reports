@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-21",
+  "snapshots": [
+    {
+      "slot": "06:12",
+      "captured_at": "2026-12-21T06:12:21-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "premarket",
+      "market_status": {
+        "is_open": "yes",
+        "label": "US market open",
+        "open": "9:30 AM ET",
+        "close": "4:00 PM ET",
+        "reason": "Regular session 9:30 AM ET-4:00 PM ET"
+      },
+      "active_stocks": {
+        "Most Active Stocks": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$142.68",
+            "lastSaleChange": "+1.46",
+            "changePercent": "+1.03%",
+            "change": "9,294,527",
+            "marketCap": "$3389.28B",
+            "premarketGap": "+1.84%"
+          },
+          {
+            "symbol": "NOK",
+            "name": "Nokia Corporation Sponsored",
+            "exchange": "NYSE",
+            "lastSalePrice": "$8.43",
+            "lastSaleChange": "+0.08",
+            "changePercent": "+0.96%",
+            "change": "6,622,695",
+            "marketCap": "$46.44B",
+            "premarketGap": "+0.48%"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC Class A",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$151.47",
+            "lastSaleChange": "-3.60",
+            "changePercent": "-2.32%",
+            "change": "4,889,141",
+            "marketCap": "$2072.77B",
+            "premarketGap": "-3.20%"
+          },
+          {
+            "symbol": "IREN",
+            "name": "IREN Limited",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$14.47",
+            "lastSaleChange": "+0.29",
+            "changePercent": "+2.05%",
+            "change": "3,839,021",
+            "marketCap": "$6.02B",
+            "premarketGap": "+4.65%"
+          },
+          {
+            "symbol": "ONDS",
+            "name": "Ondas Inc",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.07",
+            "lastSaleChange": "+0.39",
+            "changePercent": "+8.34%",
+            "change": "3,230,448",
+            "marketCap": "$2.77B",
+            "premarketGap": "+9.40%"
+          },
+          {
+            "symbol": "SNDK",
+            "name": "Sandisk Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$91.00",
+            "lastSaleChange": "-1.32",
+            "changePercent": "-1.43%",
+            "change": "3,047,877",
+            "marketCap": "$105.09B",
+            "premarketGap": "+1.34%"
+          },
+          {
+            "symbol": "XE",
+            "name": "X-Energy, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$11.22",
+            "lastSaleChange": "+1.71",
+            "changePercent": "+17.98%",
+            "change": "2,120,037",
+            "marketCap": "$3.86B",
+            "premarketGap": "+3.15%"
+          },
+          {
+            "symbol": "SPCX",
+            "name": "Space Exploration Technologies Corp",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$154.29",
+            "lastSaleChange": "+0.29",
+            "changePercent": "+0.19%",
+            "change": "1,400,634",
+            "marketCap": "$2091.48B",
+            "premarketGap": "+1.10%"
+          },
+          {
+            "symbol": "VKTX",
+            "name": "Viking Therapeutics, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$32.20",
+            "lastSaleChange": "-6.58",
+            "changePercent": "-16.97%",
+            "change": "1,173,524",
+            "marketCap": "$4.95B",
+            "premarketGap": "-0.10%"
+          },
+          {
+            "symbol": "QBTS",
+            "name": "D-Wave Quantum Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$10.65",
+            "lastSaleChange": "+0.23",
+            "changePercent": "+2.19%",
+            "change": "1,107,811",
+            "marketCap": "$3.96B",
+            "premarketGap": "+3.45%"
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$800.28",
+            "lastSaleChange": "-6.09",
+            "changePercent": "-0.76%",
+            "change": "1,063,256",
+            "marketCap": "$911.73B",
+            "premarketGap": "+0.95%"
+          },
+          {
+            "symbol": "IONQ",
+            "name": "IonQ, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$36.86",
+            "lastSaleChange": "+0.14",
+            "changePercent": "+0.38%",
+            "change": "1,053,694",
+            "marketCap": "$17.00B",
+            "premarketGap": "+1.39%"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$56.63",
+            "lastSaleChange": "+1.12",
+            "changePercent": "+2.01%",
+            "change": "1,032,604",
+            "marketCap": "$31.26B",
+            "premarketGap": "+3.42%"
+          },
+          {
+            "symbol": "NKE",
+            "name": "Nike, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$31.63",
+            "lastSaleChange": "-0.12",
+            "changePercent": "-0.38%",
+            "change": "996,288",
+            "marketCap": "$47.16B",
+            "premarketGap": "-0.66%"
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$58.24",
+            "lastSaleChange": "-0.56",
+            "changePercent": "-0.95%",
+            "change": "929,382",
+            "marketCap": "$312.52B",
+            "premarketGap": "+0.44%"
+          }
+        ],
+        "Top Gaining Stocks": [
+          {
+            "symbol": "CARS",
+            "name": "Cars.com Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$16.97",
+            "lastSaleChange": "+4.14",
+            "changePercent": "+32.27%",
+            "change": "651,123",
+            "marketCap": "$668.1M",
+            "premarketGap": "+1.48%"
+          },
+          {
+            "symbol": "XE",
+            "name": "X-Energy, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$11.22",
+            "lastSaleChange": "+1.71",
+            "changePercent": "+17.98%",
+            "change": "2,120,037",
+            "marketCap": "$3.86B",
+            "premarketGap": "+3.15%"
+          },
+          {
+            "symbol": "KNOP",
+            "name": "KNOT Offshore Partners LP",
+            "exchange": "NYSE",
+            "lastSalePrice": "$11.61",
+            "lastSaleChange": "+1.61",
+            "changePercent": "+16.10%",
+            "change": "65,723",
+            "marketCap": "$345.5M",
+            "premarketGap": "+3.00%"
+          },
+          {
+            "symbol": "PXED",
+            "name": "Phoenix Education Partners, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$23.00",
+            "lastSaleChange": "+2.92",
+            "changePercent": "+14.54%",
+            "change": "394",
+            "marketCap": "$736.5M",
+            "premarketGap": "-0.40%"
+          },
+          {
+            "symbol": "IVBXF",
+            "name": "Innovent Biologics Inc.",
+            "exchange": "OTC",
+            "lastSalePrice": "$12.38",
+            "lastSaleChange": "+1.23",
+            "changePercent": "+11.07%",
+            "change": "454",
+            "marketCap": "$19.49B",
+            "premarketGap": "+11.07%"
+          },
+          {
+            "symbol": "LIS",
+            "name": "LIS Technologies Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$15.50",
+            "lastSaleChange": "+1.52",
+            "changePercent": "+10.87%",
+            "change": "47,845",
+            "marketCap": "$1.05B",
+            "premarketGap": "+10.16%"
+          },
+          {
+            "symbol": "MLYS",
+            "name": "Mineralys Therapeutics, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$13.98",
+            "lastSaleChange": "+1.34",
+            "changePercent": "+10.59%",
+            "change": "721,111",
+            "marketCap": "$1.12B",
+            "premarketGap": "+13.92%"
+          },
+          {
+            "symbol": "AAIGF",
+            "name": "AIA Group, Ltd.",
+            "exchange": "OTC",
+            "lastSalePrice": "$9.73",
+            "lastSaleChange": "+0.91",
+            "changePercent": "+10.25%",
+            "change": "142",
+            "marketCap": "$91.31B",
+            "premarketGap": "+10.25%"
+          },
+          {
+            "symbol": "XPEV",
+            "name": "XPeng Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$10.19",
+            "lastSaleChange": "+0.84",
+            "changePercent": "+8.98%",
+            "change": "644,608",
+            "marketCap": "$8.58B",
+            "premarketGap": "+8.24%"
+          },
+          {
+            "symbol": "SZGPF",
+            "name": "Salzgitter AG",
+            "exchange": "OTC",
+            "lastSalePrice": "$52.56",
+            "lastSaleChange": "+4.30",
+            "changePercent": "+8.92%",
+            "change": "517",
+            "marketCap": "$2.90B",
+            "premarketGap": "+3.12%"
+          },
+          {
+            "symbol": "NNE",
+            "name": "Nano Nuclear Energy Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$8.75",
+            "lastSaleChange": "+0.71",
+            "changePercent": "+8.83%",
+            "change": "126,769",
+            "marketCap": "$434.0M",
+            "premarketGap": "+2.11%"
+          },
+          {
+            "symbol": "DNA",
+            "name": "Ginkgo Bioworks Holdings, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$7.90",
+            "lastSaleChange": "+0.63",
+            "changePercent": "+8.68%",
+            "change": "48,776",
+            "marketCap": "$471.3M",
+            "premarketGap": "+11.00%"
+          },
+          {
+            "symbol": "TWST",
+            "name": "Twist Bioscience Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$141.50",
+            "lastSaleChange": "+11.12",
+            "changePercent": "+8.53%",
+            "change": "32,404",
+            "marketCap": "$8.89B",
+            "premarketGap": "+8.92%"
+          },
+          {
+            "symbol": "ONDS",
+            "name": "Ondas Inc",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.07",
+            "lastSaleChange": "+0.39",
+            "changePercent": "+8.34%",
+            "change": "3,230,448",
+            "marketCap": "$2.77B",
+            "premarketGap": "+9.40%"
+          },
+          {
+            "symbol": "RVLV",
+            "name": "Revolve Group, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$21.95",
+            "lastSaleChange": "+1.48",
+            "changePercent": "+7.23%",
+            "change": "228",
+            "marketCap": "$1.46B",
+            "premarketGap": "+7.23%"
+          }
+        ],
+        "Top Declining Stocks": [
+          {
+            "symbol": "SORN",
+            "name": "Soren Acquisition Corp.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$10.26",
+            "lastSaleChange": "-2.73",
+            "changePercent": "-21.02%",
+            "change": "1,600",
+            "marketCap": "$451.2M",
+            "premarketGap": "-16.24%"
+          },
+          {
+            "symbol": "VKTX",
+            "name": "Viking Therapeutics, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$32.10",
+            "lastSaleChange": "-6.68",
+            "changePercent": "-17.23%",
+            "change": "1,168,424",
+            "marketCap": "$4.95B",
+            "premarketGap": "-0.10%"
+          },
+          {
+            "symbol": "ACEL",
+            "name": "Accel Entertainment, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$11.26",
+            "lastSaleChange": "-2.04",
+            "changePercent": "-15.34%",
+            "change": "400",
+            "marketCap": "$1.07B",
+            "premarketGap": "-15.34%"
+          },
+          {
+            "symbol": "GSHR",
+            "name": "Gesher Acquisition Corp. II",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$12.76",
+            "lastSaleChange": "-2.24",
+            "changePercent": "-14.93%",
+            "change": "200",
+            "marketCap": "$306.8M",
+            "premarketGap": "-14.93%"
+          },
+          {
+            "symbol": "REED",
+            "name": "Reed's, Inc.",
+            "exchange": "AMEX",
+            "lastSalePrice": "$5.21",
+            "lastSaleChange": "-0.52",
+            "changePercent": "-9.08%",
+            "change": "4,802",
+            "marketCap": "$167.8M",
+            "premarketGap": "-0.70%"
+          },
+          {
+            "symbol": "CLYM",
+            "name": "Climb Bio, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$11.25",
+            "lastSaleChange": "-0.85",
+            "changePercent": "-7.02%",
+            "change": "1,130",
+            "marketCap": "$710.7M",
+            "premarketGap": "-7.02%"
+          },
+          {
+            "symbol": "AMRO",
+            "name": "Amaero Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$6.51",
+            "lastSaleChange": "-0.48",
+            "changePercent": "-6.87%",
+            "change": "217",
+            "marketCap": "$203.0M",
+            "premarketGap": "-5.29%"
+          },
+          {
+            "symbol": "BGIN",
+            "name": "Bgin Blockchain Limited",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$6.47",
+            "lastSaleChange": "-0.46",
+            "changePercent": "-6.64%",
+            "change": "2,189",
+            "marketCap": "$784.0M",
+            "premarketGap": "-10.25%"
+          },
+          {
+            "symbol": "ATEC",
+            "name": "Alphatec Holdings, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$7.31",
+            "lastSaleChange": "-0.50",
+            "changePercent": "-6.42%",
+            "change": "138",
+            "marketCap": "$1.21B",
+            "premarketGap": "-6.42%"
+          },
+          {
+            "symbol": "IQMX",
+            "name": "IQM Quantum Computers Oyj",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$13.58",
+            "lastSaleChange": "-0.81",
+            "changePercent": "-5.66%",
+            "change": "26,109",
+            "marketCap": "$3.80B",
+            "premarketGap": "+2.36%"
+          },
+          {
+            "symbol": "TSAT",
+            "name": "Telesat Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$53.06",
+            "lastSaleChange": "-3.15",
+            "changePercent": "-5.60%",
+            "change": "6,036",
+            "marketCap": "$861.1M",
+            "premarketGap": "-0.36%"
+          },
+          {
+            "symbol": "SIM",
+            "name": "Grupo Simec, S.A.B. de C.V.",
+            "exchange": "AMEX",
+            "lastSalePrice": "$21.61",
+            "lastSaleChange": "-1.23",
+            "changePercent": "-5.41%",
+            "change": "321",
+            "marketCap": "$3.83B",
+            "premarketGap": "+1.38%"
+          },
+          {
+            "symbol": "TECK",
+            "name": "Teck Resources Ltd",
+            "exchange": "NYSE",
+            "lastSalePrice": "$49.89",
+            "lastSaleChange": "-2.85",
+            "changePercent": "-5.40%",
+            "change": "100,149",
+            "marketCap": "$25.90B",
+            "premarketGap": "-2.37%"
+          },
+          {
+            "symbol": "KXIAY",
+            "name": "KIOXIA HLDGS CORP",
+            "exchange": "OTC",
+            "lastSalePrice": "$5.70",
+            "lastSaleChange": "-0.31",
+            "changePercent": "-5.16%",
+            "change": "41,027",
+            "marketCap": "$97.94B",
+            "premarketGap": "-3.49%"
+          },
+          {
+            "symbol": "ISD",
+            "name": "PGIM High Yield Bond Fund, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$10.84",
+            "lastSaleChange": "-0.58",
+            "changePercent": "-5.08%",
+            "change": "700",
+            "marketCap": "$380.8M",
+            "premarketGap": "-5.08%"
+          }
+        ]
+      },
+      "active_stocks_as_of": "TradingView premarket scan as of 9:10 AM ET",
+      "active_stocks_source": "tradingview_premarket",
+      "news": [
+        {
+          "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here\u2019s where to put your money next.",
+          "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+          "description": "The bond market has worked out before the Federal Reserve that it\u2019s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
+          "published": "Mon, 21 Dec 2026 10:21:00 GMT",
+          "published_sort": "2026-12-21T10:21:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "7"
+        },
+        {
+          "title": "Indian Stock Market Outlook: Fed Decisions, Oil and US Inflation to Guide Markets - India News Network",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2hyVXE0dHZnZ21YYk5pTE16a0p2bDhmT1RGTmNTS0dRMHhVMTJIS2lSSEFXRzJnbTFyRDg5ZXBiUEg5WUFobVZNSWV3Ni1ZS3ZUSjNpMHRiSUNOQUJ5dlM0bjFnaHF1cEZtSm1pTTJJWnI2TUJDTDJyci1DTjYzSFdWdWJRVXBIdE1XTzRPeWxScGYtaVF2UmNuUUVlczBySklxSDd4cVA4d1p2eHEzS18ya0lCVzNr?oc=5",
+          "description": "Indian Stock Market Outlook: Fed Decisions, Oil and US Inflation to Guide Markets India News Network",
+          "published": "Mon, 21 Dec 2026 06:01:48 GMT",
+          "published_sort": "2026-12-21T06:01:48+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "AI earnings drive Dow and S&P 500 rebound as analysts raise targets - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUExYaE94UWdHQkVXYmhickxsMlVEZm1IM0UyeS02M2lab010WUk4YnREcF9sdVBiSnNYUnlzWGR6SXBiQTBUZ3U0d09rMjJWd1N3VXdTZXFfTzBpbWNGRjdyRlpJLUsyTEVMcGpVd292ekhpalVzRDlqS2tYXzZmN18zOWZaRjdrQm50bTg4bEhfVkNWSHd5UnpKRTZYX3puZnRaemZOSXRUZ0c1Y3BYQlBaUjQ?oc=5",
+          "description": "AI earnings drive Dow and S&P 500 rebound as analysts raise targets scanx.trade",
+          "published": "Mon, 21 Dec 2026 01:40:48 GMT",
+          "published_sort": "2026-12-21T01:40:48+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "January and March rate hikes expected from Federal Reserve - TD Securities - www.tmgm.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcHBrOTUwMlpnNGJJcmdhQWFhaVBoMGgxZm5pcmNIaDNWT2lSNkpIeUJvNHg4ZGFKQzN6VUxzNVBjWU0tQkhadDVaNjZET052Tlo3Q3dfZFRlSENhVGN4VFRzLTF1aXNOVDJFSVZheGFWT0piU05nOTlnUWhzNVk3ZzQ5QmR1QlJRX3FaeWxxMGdJdW1ud1BtR0tWRi1xQU9HQnBIOTNmYU5hWHBjZ0FRbTJEMzgxQk1KSDlPX2tVYWN6cjljYjRWcUkyYXZ5T1Rzbmpz?oc=5",
+          "description": "January and March rate hikes expected from Federal Reserve - TD Securities www.tmgm.com",
+          "published": "Mon, 21 Dec 2026 13:49:56 GMT",
+          "published_sort": "2026-12-21T13:49:56+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve: Rate hikes expected in January and March - TD Securities - FXStreet",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ2VwbHhWT2NSSnIydjZhRGRhUjlreWlWQ0RPLWx6dGpQbjdPZnZYVXhTUDkzbHlUZVFtU3llbmVtMFhEUF9qc1Y0cDdkbVpCLWcyMjRhU2lxN1pYdGdLeEZzc01MWk5VUTE0T3EzbHJRNFF0TUZJeXQ2YnZkWTBsRlRIZmU1SGxrLXlSdXpZWmNFS0pjZFB4LVVlTGZqMTB2X01jNGNVcVVNS1RkM0kzMmhORQ?oc=5",
+          "description": "Federal Reserve: Rate hikes expected in January and March - TD Securities FXStreet",
+          "published": "Mon, 21 Dec 2026 13:32:32 GMT",
+          "published_sort": "2026-12-21T13:32:32+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve completes review of bank exposure to private credit - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3NtVmJDZnAtUWVfcU01ekdGX1F2U0hDR182cVVTaUJnQ1I1RGhHMWs2Yk9nVHhLZlFGNnczQm9lT2JMMUpVOWprU3A3Rzc0Qk1aX1B0N0NQRE1MUE4zM3MtYU1kaXBEbGpVQlFsZm9OMmJDQWhXQVdLOUplT2xDeFA5cjQyYUZXcFltb3RWYWRSTWhjZjdZVGRZTGhDNzFaS0NvOVFB?oc=5",
+          "description": "Federal Reserve completes review of bank exposure to private credit Yahoo Finance",
+          "published": "Mon, 21 Dec 2026 12:55:20 GMT",
+          "published_sort": "2026-12-21T12:55:20+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWxUY2ZEbUdwYkJidEV0VDhuX3oydkd3VlFuM1otLWIyeHplNXpxV0tnSXdLeVhVcFVuaG5KbXE3UTFKUXY5NTU4RmVEX3lNZ0JCaE56S3dMWlUtT05aUXlSRjhvYURUSF9PdGM2MGdIUEtfcWpSZDBxM0ZKMk50djBKaks?oc=5",
+          "description": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year AOL.com",
+          "published": "Mon, 21 Dec 2026 12:30:00 GMT",
+          "published_sort": "2026-12-21T12:30:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year - MoneyWise.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDVRVF9KN0ZRWmdWeTZtZUJ5TFJXMTRuc0xjaDhPQmk1dDE1WFVUVm1QZXc3NkVZY2FHMmV4ajg2QlhVdDNaSU15Yy13VjZVVUlneUdHRE56ZUxPN2RsMVpRM3phRFFlRC1vcHN2bXlWU0pHNllrSzBuX2UxUDlHZHF6Q1h0SVRKZFpRRWF2akgxdw?oc=5",
+          "description": "Trump economic adviser is pre-blaming the Federal Reserve for a possible recession next year MoneyWise.com",
+          "published": "Mon, 21 Dec 2026 12:00:16 GMT",
+          "published_sort": "2026-12-21T12:00:16+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "S&P 500 headed for a fourth straight year of double-digit earnings growth (SP500) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0ZQODV1bklCOUZaZ2x6aWtta3FFREdMd1RwM2hRU2dXSFpYdjRDRDF6RXQwWlUyUWFKM3ZKN3ZHVnBYN3NEdEZzejVkSWItZ0gxRzZOVWVkOVR0eER6TnlqVHRjMlp2LWxjVGN2dzY1LS14clNpN19SVWE3cFRKWHJlaGx4RldDVFNYeFhkVWlBLTlOdTZpNkp4cnZoeW1rWjRuLVk5TGZMaVVVVHRJ?oc=5",
+          "description": "S&P 500 headed for a fourth straight year of double-digit earnings growth (SP500) Seeking Alpha",
+          "published": "Mon, 21 Dec 2026 10:21:17 GMT",
+          "published_sort": "2026-12-21T10:21:17+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy - Crowdfund Insider",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVF4WG5NNXQwLTBNMWNVVkZBNC1waFRMMXZzTUVMWnA3elZCUnEzd25URFhqSk03UERjTnloUXhkZ0E3QmVJZ0lGUkNKMzdzOEpyZm85VWM1LXNIemFIUzVqMkVNU3FZcHdpcU1xcnQtM1hqdkV5MUQzN3FsM1NRaVhXTFViTDlrb0NTc0xQYm5tLVJLUm1KeDNaSUl4dzZGMGI0dWFIbE5YOWttT2M3WklpSzN1NXIwdEM4NjBtM1ZZTXpJbzEwZFM4b0xBTElQOExLLUhidV9ITXlpSUFJ?oc=5",
+          "description": "Federal Reserve Signals More 2027 Interest Rate Hikes as Trump Criticizes Hawkish Monetary Policy Crowdfund Insider",
+          "published": "Mon, 21 Dec 2026 09:49:01 GMT",
+          "published_sort": "2026-12-21T09:49:01+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "CAPITAL IDEAS: How might the Federal Reserve\u2019s latest rate hike affect you? - The Berkshire Edge",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
+          "description": "CAPITAL IDEAS: How might the Federal Reserve\u2019s latest rate hike affect you? The Berkshire Edge",
+          "published": "Mon, 21 Dec 2026 05:05:19 GMT",
+          "published_sort": "2026-12-21T05:05:19+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound - FXEmpire",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
+          "description": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound FXEmpire",
+          "published": "Mon, 21 Dec 2026 02:02:00 GMT",
+          "published_sort": "2026-12-21T02:02:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-21",
+          "status": "open",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "TradingView Premarket Most Active",
+          "status": "ok",
+          "detail": "15 rows with market cap at or above $100M and price at or above $5"
+        },
+        {
+          "source": "TradingView Premarket Gainers",
+          "status": "ok",
+          "detail": "15 rows with market cap at or above $100M and price at or above $5"
+        },
+        {
+          "source": "TradingView Premarket Losers",
+          "status": "ok",
+          "detail": "15 rows with market cap at or above $100M and price at or above $5"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-21",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-22",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-21",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-22",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
+    }
+  ]
+}
