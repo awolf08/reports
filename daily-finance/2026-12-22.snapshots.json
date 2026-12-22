@@ -1249,6 +1249,546 @@
           "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
+    },
+    {
+      "slot": "07:59",
+      "captured_at": "2026-12-22T12:38:20-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "regular",
+      "market_status": {
+        "is_open": "yes",
+        "label": "US market open",
+        "open": "9:30 AM ET",
+        "close": "4:00 PM ET",
+        "reason": "Regular session 9:30 AM ET-4:00 PM ET"
+      },
+      "active_stocks": {
+        "Most Active Stocks": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "lastSalePrice": "$134.95",
+            "lastSaleChange": "-6.49",
+            "changePercent": "-4.59%",
+            "change": "160,026,628"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC",
+            "lastSalePrice": "$136.93",
+            "lastSaleChange": "-11.57",
+            "changePercent": "-7.79%",
+            "change": "126,473,509"
+          },
+          {
+            "symbol": "SNDK",
+            "name": "Sandisk Corporation",
+            "lastSalePrice": "$85.87",
+            "lastSaleChange": "-5.98",
+            "changePercent": "-6.51%",
+            "change": "67,598,323"
+          },
+          {
+            "symbol": "SPCX",
+            "name": "Space Exploration Technologies",
+            "lastSalePrice": "$150.07",
+            "lastSaleChange": "-1.70",
+            "changePercent": "-1.12%",
+            "change": "64,023,609"
+          },
+          {
+            "symbol": "IREN",
+            "name": "IREN LIMITED",
+            "lastSalePrice": "$12.23",
+            "lastSaleChange": "-1.27",
+            "changePercent": "-9.40%",
+            "change": "63,743,923"
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "lastSalePrice": "$56.47",
+            "lastSaleChange": "-2.73",
+            "changePercent": "-4.61%",
+            "change": "60,595,066"
+          },
+          {
+            "symbol": "USAR",
+            "name": "USA Rare Earth, Inc.",
+            "lastSalePrice": "$5.55",
+            "lastSaleChange": "+0.35",
+            "changePercent": "+6.73%",
+            "change": "54,493,468"
+          },
+          {
+            "symbol": "SOFI",
+            "name": "SoFi Technologies, Inc.",
+            "lastSalePrice": "$12.94",
+            "lastSaleChange": "-0.12",
+            "changePercent": "-0.96%",
+            "change": "34,767,413"
+          },
+          {
+            "symbol": "F",
+            "name": "Ford Motor Company",
+            "lastSalePrice": "$12.55",
+            "lastSaleChange": "+0.05",
+            "changePercent": "+0.40%",
+            "change": "31,546,993"
+          },
+          {
+            "symbol": "MP",
+            "name": "MP Materials Corp.",
+            "lastSalePrice": "$40.78",
+            "lastSaleChange": "+4.95",
+            "changePercent": "+13.82%",
+            "change": "30,218,355"
+          }
+        ],
+        "Most Active ETFs": [
+          {
+            "symbol": "SOXL",
+            "name": "Direxion Daily Semiconductor Bu",
+            "lastSalePrice": "$37.60",
+            "lastSaleChange": "-6.64",
+            "changePercent": "-15.00%",
+            "change": "205,242,300"
+          },
+          {
+            "symbol": "SOXS",
+            "name": "Direxion Daily Semiconductor Be",
+            "lastSalePrice": "$38.22",
+            "lastSaleChange": "+5.07",
+            "changePercent": "+15.29%",
+            "change": "106,218,703"
+          },
+          {
+            "symbol": "SPDN",
+            "name": "Direxion Daily S&P 500 Bear 1X",
+            "lastSalePrice": "$8.90",
+            "lastSaleChange": "+0.05",
+            "changePercent": "+0.51%",
+            "change": "69,580,696"
+          },
+          {
+            "symbol": "TQQQ",
+            "name": "ProShares UltraPro QQQ",
+            "lastSalePrice": "$51.71",
+            "lastSaleChange": "-2.48",
+            "changePercent": "-4.57%",
+            "change": "62,811,744"
+          },
+          {
+            "symbol": "IBIT",
+            "name": "iShares Bitcoin Trust ETF",
+            "lastSalePrice": "$26.19",
+            "lastSaleChange": "+0.92",
+            "changePercent": "+3.66%",
+            "change": "53,842,023"
+          },
+          {
+            "symbol": "NVDL",
+            "name": "GraniteShares 2x Long NVDA Dail",
+            "lastSalePrice": "$10.62",
+            "lastSaleChange": "-1.08",
+            "changePercent": "-9.23%",
+            "change": "43,409,660"
+          },
+          {
+            "symbol": "SQQQ",
+            "name": "ProShares UltraPro Short QQQ",
+            "lastSalePrice": "$41.03",
+            "lastSaleChange": "+1.80",
+            "changePercent": "+4.59%",
+            "change": "41,649,718"
+          },
+          {
+            "symbol": "NVD",
+            "name": "GraniteShares 2x Short NVDA Dai",
+            "lastSalePrice": "$5.17",
+            "lastSaleChange": "+0.44",
+            "changePercent": "+9.30%",
+            "change": "40,208,006"
+          },
+          {
+            "symbol": "SOXX",
+            "name": "iShares PHLX SOX Semiconductor",
+            "lastSalePrice": "$140.09",
+            "lastSaleChange": "-7.43",
+            "changePercent": "-5.04%",
+            "change": "40,009,457"
+          },
+          {
+            "symbol": "KORU",
+            "name": "Direxion Daily South Korea Bull",
+            "lastSalePrice": "$6.26",
+            "lastSaleChange": "-0.50",
+            "changePercent": "-7.40%",
+            "change": "36,788,761"
+          }
+        ],
+        "Top Gaining Stocks": [
+          {
+            "symbol": "MP",
+            "name": "MP Materials Corp.",
+            "lastSalePrice": "$40.78",
+            "lastSaleChange": "+4.95",
+            "changePercent": "+13.82%",
+            "change": "30,218,355"
+          },
+          {
+            "symbol": "DAO",
+            "name": "Youdao, Inc.",
+            "lastSalePrice": "$18.27",
+            "lastSaleChange": "+1.96",
+            "changePercent": "+12.02%",
+            "change": "139,361"
+          },
+          {
+            "symbol": "USAR",
+            "name": "USA Rare Earth, Inc.",
+            "lastSalePrice": "$5.55",
+            "lastSaleChange": "+0.35",
+            "changePercent": "+6.73%",
+            "change": "54,493,476"
+          },
+          {
+            "symbol": "IQMX",
+            "name": "IQM Quantum Computers Oyj",
+            "lastSalePrice": "$14.45",
+            "lastSaleChange": "+0.92",
+            "changePercent": "+6.80%",
+            "change": "892,225"
+          },
+          {
+            "symbol": "KBR",
+            "name": "KBR, Inc.",
+            "lastSalePrice": "$38.07",
+            "lastSaleChange": "+2.29",
+            "changePercent": "+6.40%",
+            "change": "2,370,598"
+          },
+          {
+            "symbol": "BEKE",
+            "name": "KE Holdings Inc",
+            "lastSalePrice": "$19.01",
+            "lastSaleChange": "+0.99",
+            "changePercent": "+5.52%",
+            "change": "4,031,085"
+          },
+          {
+            "symbol": "TREX",
+            "name": "Trex Company, Inc.",
+            "lastSalePrice": "$51.29",
+            "lastSaleChange": "+2.74",
+            "changePercent": "+5.64%",
+            "change": "1,462,149"
+          },
+          {
+            "symbol": "AMRX",
+            "name": "Amneal Pharmaceuticals, Inc.",
+            "lastSalePrice": "$22.97",
+            "lastSaleChange": "+1.13",
+            "changePercent": "+5.17%",
+            "change": "1,475,753"
+          },
+          {
+            "symbol": "EXE",
+            "name": "Expand Energy Corporation",
+            "lastSalePrice": "$86.06",
+            "lastSaleChange": "+4.23",
+            "changePercent": "+5.17%",
+            "change": "1,942,430"
+          },
+          {
+            "symbol": "GPOR",
+            "name": "Gulfport Energy Corporation",
+            "lastSalePrice": "$148.95",
+            "lastSaleChange": "+7.27",
+            "changePercent": "+5.13%",
+            "change": "124,104"
+          }
+        ],
+        "Top Declining Stocks": [
+          {
+            "symbol": "AXTI",
+            "name": "AXT Inc",
+            "lastSalePrice": "$34.51",
+            "lastSaleChange": "-6.19",
+            "changePercent": "-15.21%",
+            "change": "7,710,651"
+          },
+          {
+            "symbol": "LEGN",
+            "name": "Legend Biotech Corporation",
+            "lastSalePrice": "$16.89",
+            "lastSaleChange": "-2.64",
+            "changePercent": "-13.52%",
+            "change": "5,601,035"
+          },
+          {
+            "symbol": "CDNS",
+            "name": "Cadence Design Systems, Inc.",
+            "lastSalePrice": "$279.30",
+            "lastSaleChange": "-43.11",
+            "changePercent": "-13.37%",
+            "change": "2,497,450"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "lastSalePrice": "$247.21",
+            "lastSaleChange": "-37.33",
+            "changePercent": "-13.12%",
+            "change": "10,199,899"
+          },
+          {
+            "symbol": "SNPS",
+            "name": "Synopsys, Inc.",
+            "lastSalePrice": "$422.07",
+            "lastSaleChange": "-50.50",
+            "changePercent": "-10.69%",
+            "change": "2,114,918"
+          },
+          {
+            "symbol": "RGTI",
+            "name": "Rigetti Computing, Inc.",
+            "lastSalePrice": "$11.43",
+            "lastSaleChange": "-1.35",
+            "changePercent": "-10.60%",
+            "change": "12,457,599"
+          },
+          {
+            "symbol": "QBTS",
+            "name": "D-Wave Quantum Inc.",
+            "lastSalePrice": "$9.41",
+            "lastSaleChange": "-1.08",
+            "changePercent": "-10.30%",
+            "change": "14,410,184"
+          },
+          {
+            "symbol": "INFQ",
+            "name": "Infleqtion, Inc.",
+            "lastSalePrice": "$9.39",
+            "lastSaleChange": "-1.06",
+            "changePercent": "-10.19%",
+            "change": "4,317,282"
+          },
+          {
+            "symbol": "CAMT",
+            "name": "Camtek Ltd.",
+            "lastSalePrice": "$80.43",
+            "lastSaleChange": "-9.11",
+            "changePercent": "-10.18%",
+            "change": "625,714"
+          },
+          {
+            "symbol": "IONQ",
+            "name": "IonQ, Inc.",
+            "lastSalePrice": "$32.59",
+            "lastSaleChange": "-3.64",
+            "changePercent": "-10.05%",
+            "change": "19,710,074"
+          }
+        ]
+      },
+      "active_stocks_as_of": "Yahoo Finance market lists as of 3:36 PM ET",
+      "active_stocks_source": "yahoo_regular_market_lists",
+      "news": [
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+          "published_sort": "2026-12-21T21:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings - Benzinga",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYnhRaFByUWo2WGg0SEhhT1ZHcFgtcVU2TFUtbmdSdFI0QzJmelM4UkJKTU41S3VDUTNkM2hsUkJuMzVKQTZIdTZpZDRRT1NUTmNZcERRXzNBSVRyQjAxSlpIenV5S0xYcjBlQUtJUWNCZ041MDJfNFBTT19DTDJOc0FRZjVEZzZDUU1yOHV0ejZKSGpQVGpYWlJmX3oyU0FVUFpwQkkxUkRnbWJfRG1GbEU2ZzQ5QmRzVHVVaHdCZWRTVlpLWHc?oc=5",
+          "description": "Nasdaq Down 300 Points; Paychex Shares Gain After Upbeat Earnings Benzinga",
+          "published": "Tue, 22 Dec 2026 14:48:07 GMT",
+          "published_sort": "2026-12-22T14:48:07+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally - The Federal",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnc4YktlUWJHRUhxRFVIUWlXaml1clY2ejJIYWtCMEhPemNJeGJHZTdCTEFhSm5fNFdrSHJsMEEtbnZkOU96WElYdFFKckM2Vk91UFFlamFEU1VveDRwWXlPNTF4djBYUmE0ZGFvOXNwdzVUZWJfZkpqVkFOT2F6aGY2bXdubVVCRThPVld1TEpQUTBCM3JnVlpUWk5sVjJOZHVpUnRkNFlwSUcxblNUcA?oc=5",
+          "description": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally The Federal",
+          "published": "Tue, 22 Dec 2026 12:53:05 GMT",
+          "published_sort": "2026-12-22T12:53:05+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Petrolimex International Trading Joint Stock Company Provides Earnings Guidance for the Year 2027 - www.marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPcXRMRVk1M3dBMjZMUHpnVjlCS01LOXVVdU5EUHR2djBCa3NuV1pWUlpXV0J3X2pudGlwbk5OUjZ5TERvNS0xQTJhSXBNMk96S1dNZnY0WkJZRlB1UE90SzBrWFBmcUVsVWNPR283bGJyOTNzRl9yVG5uVy15enRRR0ZCT25kc2k1clg1WUdtVENsYWg0RkZfUzl2TUt1MVpJYklFdnVHbVQ0bVNJUzRPVms2Zzg5aERKR01tdjZWNjBuUzlZSExUTkZpLVY1RFNBTXFGRkdLb2V4QUlrc05fTzFXRUNMbUxRN1FFQnJEeGVHZUJfaW9ZUEwtaFYzY2dEUGtQQUhGZTNxNnlfczlXd1hsSlEyVGFzMjYwTExnNnFkOV9NX01VQUFidTY2Ymd2WnJBMXd4UUtRUGRkQXNObVNOVmFqak9yeUhaQWMtNTRuZFQwN25KRE5QUEFvRDh5eXlMWWRiZw?oc=5",
+          "description": "Petrolimex International Trading Joint Stock Company Provides Earnings Guidance for the Year 2027 www.marketscreener.com",
+          "published": "Tue, 22 Dec 2026 19:20:40 GMT",
+          "published_sort": "2026-12-22T19:20:40+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Petrolimex International Trading Joint Stock Company Revises Earnings Guidance for the Year 2026 - www.marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMUNfaEFkaTRtWnA5SDdZSEJubEd2U0szS0NUZEV3RGsyWHpVTW9qS3ZzZHJGYTRSejZRS3FpeDZhbmpPcGRoZXpMVks3dHV2cm92MWVzQmZ0U1NQT09OWHc3ZWdfaWVsNGdiSDUwNnlfT3I1M05fV1BwY0ZfY3NyZy1BMVJjclcxUFIySGVsaWk0emxoZ3BaS1V3UGd3NGhaZlk0UUU3ZjJ1cWNvNm9mWGVqRzY5X1BFWDREN0VBbzRPdnVCTFFhRVQ0OXRaZDJfRm9sY1VGeWwzdmRxSU1vVnJYaEtXRzZ1YkNkak9vbW8zajE0RExHS3NibjZuanFxN214RVhxb0IzZmdrVVcxNDR6bWRPZklKRWhOSjd6S25naHFldXdCVE4wbnlrUlJ3V1NLcXlVRTVYMi1SQXJaakp0UEtFU2oybTZnZjZZRGNmbk9rOGEwc2tsX01xUXlSTGhkUTFB?oc=5",
+          "description": "Petrolimex International Trading Joint Stock Company Revises Earnings Guidance for the Year 2026 www.marketscreener.com",
+          "published": "Tue, 22 Dec 2026 19:05:38 GMT",
+          "published_sort": "2026-12-22T19:05:38+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Board Announces That Its Additional Capital Requirement For The Largest And Most Complex Banks Will Be Maintained At 2026 Levels Through December 31, 2027, Until Its Final Rule Revising The Requirement Takes Effect - Mena FN",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPenE5WHAyeGd2V1ZsQXBhTklrRW9mbkFnX25WNUU2SE1LQTV6TG45MUVubzBVRmlkMkNlSkVxcVNrR0ZSSENJT1NGWVAtdFlWNURpek9wQ1pCNlk0dWR0WmtjTVBJUDdVcHRua2JtRDhyRkJmdEpTQV9SSWdISXJwaHRBUTZCNDVVWDJERUJRYUtpRTRiUzlHWVM5WXpha1BYUVliUnVTZmZ2NHNZM2Q4SjNNVlNTcUd2cW1KR2pFTWhjS2ptLXl3S2hNeEFLX3V6QzNvY3d4eHZWTjJZSkhFUGdEbi1IdVlBUTBZZDM2U0UxTkpaamxvNFRjQWRtbmlDSVdHMldhSVJvNFZKZnFGdHpucmtpODZEMkZRZ3VJcnZFcS1iZmNwM2hXYnhWU0NsUXp6a3pNbldFaXFCWXg0SThqNFQ3LThFb3lyVk9UOHpBZGVMYmpoQzlwR2g0cEY1S01zU2Nsbm9EdUdfc2lJM0RUcHk?oc=5",
+          "description": "Federal Reserve Board Announces That Its Additional Capital Requirement For The Largest And Most Complex Banks Will Be Maintained At 2026 Levels Through December 31, 2027, Until Its Final Rule Revising The Requirement Takes Effect Mena FN",
+          "published": "Tue, 22 Dec 2026 17:47:07 GMT",
+          "published_sort": "2026-12-22T17:47:07+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve to deliver more tightening in first half of 2027 - Financial Times",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
+          "description": "Federal Reserve to deliver more tightening in first half of 2027 Financial Times",
+          "published": "Tue, 22 Dec 2026 16:30:01 GMT",
+          "published_sort": "2026-12-22T16:30:01+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision - INDIA New England News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTAyUmhBWF9sckdHRDhaSF9iSHRfWDE2czNFSC1VVWxWdFJRdE41NEQ5ZTZfMy1pSkpFbGdENjh2LWtHbElwbW5QUjYyVHQwQmd6UnlpWlh1QTdrdEhDVEN4TVBVWUpNaVRFenlKYV9mMHBsbm1jZE1WaUVicWxuNWVoT2V6NGJBSHBkSDdoTDJlS0g3Z3hJYzFQdmdBdC03T2Uw?oc=5",
+          "description": "Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision INDIA New England News",
+          "published": "Tue, 22 Dec 2026 15:34:36 GMT",
+          "published_sort": "2026-12-22T15:34:36+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "US Market Outlook\uff5cChip export bill awaits signature; Gilead gains on approval; earnings and inflation tests approach - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGNZaHc3cjF6amlITVV4VjhKNmRuNkpZUFRNdkY4akhFWDBLSzJOZWlST1NUaTR6NHFKeW1kTE1zcHh4SFZibHV4R0RVd2lYaVJpXzRVU2J6eUowY1FKSnBwZFNXU1JscHdfSE0zcGJnQWVWNE5qSE1OMFcwa3FWdXY5Vmp6U3NIQUhZajk1RmhaWTJJeEdiNWZWRExEcjk5SnFhVkwyVU5XNWlEUXE3ZzZFSzhqRlYxLXc?oc=5",
+          "description": "US Market Outlook\uff5cChip export bill awaits signature; Gilead gains on approval; earnings and inflation tests approach Moomoo",
+          "published": "Tue, 22 Dec 2026 13:02:10 GMT",
+          "published_sort": "2026-12-22T13:02:10+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5",
+          "description": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists Yahoo Finance",
+          "published": "Tue, 22 Dec 2026 09:01:11 GMT",
+          "published_sort": "2026-12-22T09:01:11+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "The S&P 500 Is Flashing a Stock Market Warning. Here's Where I'd Put My Money in 2027. - Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkZJa1Q0ZlNSTnlEaUlXT0ZIbjhjNkpCeXNkd05lMEFJSEp1Nm5sMHZoMXJJbi1CNWtQMzdHQUNsSUhxTkVoMXFma0dpeXBuTlpGNUJMTjloRHBneHl6OHI5cDFiUlFOcndPcUFHYkhLcW1UcEdaOEI5R0Vnd2d1UlRySHRWaUdNMXFsbXVoX1luNDlOVm90WmJleVZRVEl4Rzdz?oc=5",
+          "description": "The S&P 500 Is Flashing a Stock Market Warning. Here's Where I'd Put My Money in 2027. Nasdaq",
+          "published": "Tue, 22 Dec 2026 07:05:00 GMT",
+          "published_sort": "2026-12-22T07:05:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - \u5bcc\u9014\u725b\u725b",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBrUFh1ZnU1S1hoLXcxVVZyeXVLam02Y0tFNjY5aVRnb2Flb1I1djgwT2V0eTNrbnU3eHJldVB5WUw2aHl0d2JXci1JOThZNlFjdWxnSG4zWm1mNzhPRmhpRENaWGI1dnduX1phaVZIaW02Sk9xSVUxUWNBM0Fjc0tRVW56czM4ekZ6MDU5WGdWeHpKb1J4V2k3MG15a3hLYWRJ?oc=5",
+          "description": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. \u5bcc\u9014\u725b\u725b",
+          "published": "Tue, 22 Dec 2026 00:40:22 GMT",
+          "published_sort": "2026-12-22T00:40:22+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-22",
+          "status": "open",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Yahoo Finance Most Active Stocks",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Most Active ETFs",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Stock Gainers",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Stock Losers",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-22",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-23",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-22",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-23",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
     }
   ]
 }
