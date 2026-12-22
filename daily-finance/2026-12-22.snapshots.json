@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-22",
+  "snapshots": [
+    {
+      "slot": "06:20",
+      "captured_at": "2026-12-22T06:20:46-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "premarket",
+      "market_status": {
+        "is_open": "yes",
+        "label": "US market open",
+        "open": "9:30 AM ET",
+        "close": "4:00 PM ET",
+        "reason": "Regular session 9:30 AM ET-4:00 PM ET"
+      },
+      "active_stocks": {
+        "Most Active Stocks": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$134.38",
+            "lastSaleChange": "-7.06",
+            "changePercent": "-4.99%",
+            "change": "9,244,881",
+            "marketCap": "$3394.56B",
+            "premarketGap": "-4.38%"
+          },
+          {
+            "symbol": "SNDK",
+            "name": "Sandisk Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$85.62",
+            "lastSaleChange": "-6.23",
+            "changePercent": "-6.78%",
+            "change": "4,336,060",
+            "marketCap": "$104.55B",
+            "premarketGap": "-4.86%"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC Class A",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$143.59",
+            "lastSaleChange": "-4.91",
+            "changePercent": "-3.31%",
+            "change": "3,250,775",
+            "marketCap": "$1984.95B",
+            "premarketGap": "-1.71%"
+          },
+          {
+            "symbol": "IREN",
+            "name": "IREN Limited",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$12.88",
+            "lastSaleChange": "-0.62",
+            "changePercent": "-4.63%",
+            "change": "2,402,640",
+            "marketCap": "$5.73B",
+            "premarketGap": "-4.67%"
+          },
+          {
+            "symbol": "USAR",
+            "name": "USA Rare Earth, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.35",
+            "lastSaleChange": "+0.15",
+            "changePercent": "+2.88%",
+            "change": "2,193,171",
+            "marketCap": "$1.95B",
+            "premarketGap": "-2.50%"
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$56.93",
+            "lastSaleChange": "-2.27",
+            "changePercent": "-3.83%",
+            "change": "2,051,114",
+            "marketCap": "$314.65B",
+            "premarketGap": "-2.40%"
+          },
+          {
+            "symbol": "TAC",
+            "name": "TransAlta Corporation",
+            "exchange": "NYSE",
+            "lastSalePrice": "$15.48",
+            "lastSaleChange": "+0.08",
+            "changePercent": "+0.52%",
+            "change": "1,609,137",
+            "marketCap": "$4.87B",
+            "premarketGap": "+0.00%"
+          },
+          {
+            "symbol": "ONDS",
+            "name": "Ondas Inc",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.02",
+            "lastSaleChange": "-0.13",
+            "changePercent": "-2.53%",
+            "change": "1,608,293",
+            "marketCap": "$3.05B",
+            "premarketGap": "-2.52%"
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$759.75",
+            "lastSaleChange": "-40.25",
+            "changePercent": "-5.03%",
+            "change": "1,530,053",
+            "marketCap": "$904.52B",
+            "premarketGap": "-3.27%"
+          },
+          {
+            "symbol": "AAL",
+            "name": "American Airlines Group, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$11.90",
+            "lastSaleChange": "-0.25",
+            "changePercent": "-2.06%",
+            "change": "1,233,998",
+            "marketCap": "$8.05B",
+            "premarketGap": "+0.08%"
+          },
+          {
+            "symbol": "SPCX",
+            "name": "Space Exploration Technologies Corp",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$151.44",
+            "lastSaleChange": "-0.33",
+            "changePercent": "-0.22%",
+            "change": "1,138,655",
+            "marketCap": "$2061.20B",
+            "premarketGap": "+0.68%"
+          },
+          {
+            "symbol": "SHMXY",
+            "name": "Shimadzu Corp.",
+            "exchange": "OTC",
+            "lastSalePrice": "$16.13",
+            "lastSaleChange": "-0.27",
+            "changePercent": "-1.62%",
+            "change": "758,400",
+            "marketCap": "$9.29B",
+            "premarketGap": "-1.62%"
+          },
+          {
+            "symbol": "NOK",
+            "name": "Nokia Corporation Sponsored",
+            "exchange": "NYSE",
+            "lastSalePrice": "$8.08",
+            "lastSaleChange": "-0.29",
+            "changePercent": "-3.49%",
+            "change": "740,906",
+            "marketCap": "$47.16B",
+            "premarketGap": "-2.87%"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$52.72",
+            "lastSaleChange": "-2.14",
+            "changePercent": "-3.90%",
+            "change": "677,092",
+            "marketCap": "$30.89B",
+            "premarketGap": "-4.78%"
+          },
+          {
+            "symbol": "BMNR",
+            "name": "BitMine Immersion Technologies, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$12.60",
+            "lastSaleChange": "-0.13",
+            "changePercent": "-1.01%",
+            "change": "662,651",
+            "marketCap": "$7.97B",
+            "premarketGap": "-0.39%"
+          }
+        ],
+        "Top Gaining Stocks": [
+          {
+            "symbol": "SIF",
+            "name": "SIFCO Industries, Inc.",
+            "exchange": "AMEX",
+            "lastSalePrice": "$31.80",
+            "lastSaleChange": "+10.13",
+            "changePercent": "+46.75%",
+            "change": "245,452",
+            "marketCap": "$135.5M",
+            "premarketGap": "+1.25%"
+          },
+          {
+            "symbol": "PEPG",
+            "name": "PepGen Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.12",
+            "lastSaleChange": "+0.75",
+            "changePercent": "+17.01%",
+            "change": "264,299",
+            "marketCap": "$303.4M",
+            "premarketGap": "+14.38%"
+          },
+          {
+            "symbol": "TWIN",
+            "name": "Twin Disc, Incorporated",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$25.60",
+            "lastSaleChange": "+3.04",
+            "changePercent": "+13.48%",
+            "change": "100",
+            "marketCap": "$328.0M",
+            "premarketGap": "+13.48%"
+          },
+          {
+            "symbol": "IHICF",
+            "name": "IHI Corp",
+            "exchange": "OTC",
+            "lastSalePrice": "$17.10",
+            "lastSaleChange": "+2.00",
+            "changePercent": "+13.25%",
+            "change": "24,914",
+            "marketCap": "$16.01B",
+            "premarketGap": "+13.25%"
+          },
+          {
+            "symbol": "RMBI",
+            "name": "Richmond Mutual Bancorporation, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$15.30",
+            "lastSaleChange": "+1.78",
+            "changePercent": "+13.17%",
+            "change": "100",
+            "marketCap": "$226.6M",
+            "premarketGap": "+13.17%"
+          },
+          {
+            "symbol": "HPP",
+            "name": "Hudson Pacific Properties, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$9.00",
+            "lastSaleChange": "+0.95",
+            "changePercent": "+11.80%",
+            "change": "1,242",
+            "marketCap": "$446.9M",
+            "premarketGap": "+11.80%"
+          },
+          {
+            "symbol": "RILYL",
+            "name": "BRC Group Holdings, Inc. - Depositary Shares, each representing a 1/1000th fractional interest in a share of Series B Cumulative Perpetual Preferred Stock",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.15",
+            "lastSaleChange": "+0.54",
+            "changePercent": "+11.71%",
+            "change": "100",
+            "marketCap": "$102.1M",
+            "premarketGap": "+11.71%"
+          },
+          {
+            "symbol": "CYRX",
+            "name": "CryoPort, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$21.07",
+            "lastSaleChange": "+1.99",
+            "changePercent": "+10.43%",
+            "change": "698",
+            "marketCap": "$967.4M",
+            "premarketGap": "+3.30%"
+          },
+          {
+            "symbol": "SZGPF",
+            "name": "Salzgitter AG",
+            "exchange": "OTC",
+            "lastSalePrice": "$53.21",
+            "lastSaleChange": "+4.95",
+            "changePercent": "+10.26%",
+            "change": "8",
+            "marketCap": "$2.90B",
+            "premarketGap": "+9.06%"
+          },
+          {
+            "symbol": "RNAC",
+            "name": "Cartesian Therapeutics, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$5.98",
+            "lastSaleChange": "+0.54",
+            "changePercent": "+9.91%",
+            "change": "333",
+            "marketCap": "$165.9M",
+            "premarketGap": "+9.91%"
+          },
+          {
+            "symbol": "FLO",
+            "name": "Flowers Foods, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$5.01",
+            "lastSaleChange": "+0.45",
+            "changePercent": "+9.90%",
+            "change": "233,875",
+            "marketCap": "$967.1M",
+            "premarketGap": "+0.88%"
+          },
+          {
+            "symbol": "IVBXF",
+            "name": "Innovent Biologics Inc.",
+            "exchange": "OTC",
+            "lastSalePrice": "$12.25",
+            "lastSaleChange": "+1.09",
+            "changePercent": "+9.75%",
+            "change": "344",
+            "marketCap": "$19.51B",
+            "premarketGap": "+9.75%"
+          },
+          {
+            "symbol": "WXIBF",
+            "name": "Wuxi Biologics (Cayman) Inc",
+            "exchange": "OTC",
+            "lastSalePrice": "$6.70",
+            "lastSaleChange": "+0.49",
+            "changePercent": "+7.89%",
+            "change": "304",
+            "marketCap": "$25.57B",
+            "premarketGap": "+7.89%"
+          },
+          {
+            "symbol": "ALRM",
+            "name": "Alarm.com Holdings, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$68.82",
+            "lastSaleChange": "+4.86",
+            "changePercent": "+7.60%",
+            "change": "7,092",
+            "marketCap": "$3.14B",
+            "premarketGap": "+1.39%"
+          },
+          {
+            "symbol": "OTLY",
+            "name": "Oatly Group AB",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$12.50",
+            "lastSaleChange": "+0.85",
+            "changePercent": "+7.30%",
+            "change": "814",
+            "marketCap": "$371.8M",
+            "premarketGap": "+2.62%"
+          }
+        ],
+        "Top Declining Stocks": [
+          {
+            "symbol": "CGEM",
+            "name": "Cullinan Therapeutics, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$7.49",
+            "lastSaleChange": "-1.37",
+            "changePercent": "-15.46%",
+            "change": "625,783",
+            "marketCap": "$575.2M",
+            "premarketGap": "+16.84%"
+          },
+          {
+            "symbol": "CSBR",
+            "name": "Champions Oncology, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$11.60",
+            "lastSaleChange": "-1.50",
+            "changePercent": "-11.45%",
+            "change": "161,014",
+            "marketCap": "$186.9M",
+            "premarketGap": "-2.92%"
+          },
+          {
+            "symbol": "RBGLY",
+            "name": "Reckitt Benckiser Group Plc.",
+            "exchange": "OTC",
+            "lastSalePrice": "$12.89",
+            "lastSaleChange": "-1.26",
+            "changePercent": "-8.90%",
+            "change": "37,844",
+            "marketCap": "$44.13B",
+            "premarketGap": "-8.13%"
+          },
+          {
+            "symbol": "AOSL",
+            "name": "Alpha and Omega Semiconductor Limited",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$24.50",
+            "lastSaleChange": "-2.30",
+            "changePercent": "-8.58%",
+            "change": "3,676",
+            "marketCap": "$812.4M",
+            "premarketGap": "-6.94%"
+          },
+          {
+            "symbol": "CAMT",
+            "name": "Camtek Ltd.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$82.02",
+            "lastSaleChange": "-7.52",
+            "changePercent": "-8.40%",
+            "change": "11,920",
+            "marketCap": "$4.18B",
+            "premarketGap": "-4.43%"
+          },
+          {
+            "symbol": "ALAB",
+            "name": "Astera Labs, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$205.75",
+            "lastSaleChange": "-18.74",
+            "changePercent": "-8.35%",
+            "change": "126,421",
+            "marketCap": "$39.24B",
+            "premarketGap": "-5.83%"
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent Corp.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$260.81",
+            "lastSaleChange": "-23.73",
+            "changePercent": "-8.34%",
+            "change": "233,907",
+            "marketCap": "$56.04B",
+            "premarketGap": "-5.81%"
+          },
+          {
+            "symbol": "AXTI",
+            "name": "AXT Inc",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$37.32",
+            "lastSaleChange": "-3.38",
+            "changePercent": "-8.30%",
+            "change": "198,105",
+            "marketCap": "$2.67B",
+            "premarketGap": "-8.16%"
+          },
+          {
+            "symbol": "LIS",
+            "name": "LIS Technologies Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$10.10",
+            "lastSaleChange": "-0.90",
+            "changePercent": "-8.18%",
+            "change": "3,839",
+            "marketCap": "$822.9M",
+            "premarketGap": "-6.36%"
+          },
+          {
+            "symbol": "MXL",
+            "name": "MaxLinear, Inc",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$48.55",
+            "lastSaleChange": "-4.29",
+            "changePercent": "-8.12%",
+            "change": "24,149",
+            "marketCap": "$4.81B",
+            "premarketGap": "-6.40%"
+          },
+          {
+            "symbol": "AEHR",
+            "name": "Aehr Test Systems",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$53.29",
+            "lastSaleChange": "-4.53",
+            "changePercent": "-7.83%",
+            "change": "45,258",
+            "marketCap": "$1.90B",
+            "premarketGap": "-7.11%"
+          },
+          {
+            "symbol": "VARRY",
+            "name": "Var Energi ASA",
+            "exchange": "OTC",
+            "lastSalePrice": "$8.30",
+            "lastSaleChange": "-0.70",
+            "changePercent": "-7.78%",
+            "change": "13,930",
+            "marketCap": "$12.14B",
+            "premarketGap": "-7.78%"
+          },
+          {
+            "symbol": "EROC",
+            "name": "ERock, Inc.",
+            "exchange": "NYSE",
+            "lastSalePrice": "$7.50",
+            "lastSaleChange": "-0.61",
+            "changePercent": "-7.52%",
+            "change": "8,706",
+            "marketCap": "$1.78B",
+            "premarketGap": "-2.34%"
+          },
+          {
+            "symbol": "UCTT",
+            "name": "Ultra Clean Holdings, Inc.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$36.23",
+            "lastSaleChange": "-2.93",
+            "changePercent": "-7.48%",
+            "change": "1,278",
+            "marketCap": "$1.88B",
+            "premarketGap": "-8.04%"
+          },
+          {
+            "symbol": "NVMI",
+            "name": "Nova Ltd.",
+            "exchange": "NASDAQ",
+            "lastSalePrice": "$290.47",
+            "lastSaleChange": "-23.24",
+            "changePercent": "-7.41%",
+            "change": "2,608",
+            "marketCap": "$9.98B",
+            "premarketGap": "-5.07%"
+          }
+        ]
+      },
+      "active_stocks_as_of": "TradingView premarket scan as of 9:18 AM ET",
+      "active_stocks_source": "tradingview_premarket",
+      "news": [
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+          "published_sort": "2026-12-21T21:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "US Treasury Market Watches Inflation, Issuance and the Federal Reserve - kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2RBV0pYRHAycTZJNmotc3E5eEhSMjctUS1GOWQ1UlNNdl9haHVkcW1fb1NkRHZONkNKTjBEZ1RXbTJOVkdsRzNaOXRENThPREJRenZJTzBYd0JVRWJTbnVFRjQ3UGkzbkhRVTJtZkJzQzdQRXM4aWsxbUVOdWlVdzI0c0tfN0ZxR2RJY1hfbW5IbkZKVmdkSkxrRzdINVZqcGl3dGx2amphQQ?oc=5",
+          "description": "US Treasury Market Watches Inflation, Issuance and the Federal Reserve kalkine.ca",
+          "published": "Mon, 21 Dec 2026 14:59:00 GMT",
+          "published_sort": "2026-12-21T14:59:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "8"
+        },
+        {
+          "title": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally - The Federal",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcnc4YktlUWJHRUhxRFVIUWlXaml1clY2ejJIYWtCMEhPemNJeGJHZTdCTEFhSm5fNFdrSHJsMEEtbnZkOU96WElYdFFKckM2Vk91UFFlamFEU1VveDRwWXlPNTF4djBYUmE0ZGFvOXNwdzVUZWJfZkpqVkFOT2F6aGY2bXdubVVCRThPVld1TEpQUTBCM3JnVlpUWk5sVjJOZHVpUnRkNFlwSUcxblNUcA?oc=5",
+          "description": "Stock market outlook 2027: Earnings growth, crude oil key to sustaining rally The Federal",
+          "published": "Tue, 22 Dec 2026 12:53:05 GMT",
+          "published_sort": "2026-12-22T12:53:05+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "US Market Outlook\uff5cChip export bill awaits signature; Gilead gains on approval; earnings and inflation tests approach - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGNZaHc3cjF6amlITVV4VjhKNmRuNkpZUFRNdkY4akhFWDBLSzJOZWlST1NUaTR6NHFKeW1kTE1zcHh4SFZibHV4R0RVd2lYaVJpXzRVU2J6eUowY1FKSnBwZFNXU1JscHdfSE0zcGJnQWVWNE5qSE1OMFcwa3FWdXY5Vmp6U3NIQUhZajk1RmhaWTJJeEdiNWZWRExEcjk5SnFhVkwyVU5XNWlEUXE3ZzZFSzhqRlYxLXc?oc=5",
+          "description": "US Market Outlook\uff5cChip export bill awaits signature; Gilead gains on approval; earnings and inflation tests approach Moomoo",
+          "published": "Tue, 22 Dec 2026 13:02:10 GMT",
+          "published_sort": "2026-12-22T13:02:10+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Board Announces That Its Additional Capital Requirement For The Largest And Most Complex Banks Will Be Maintained At 2026 Levels Through December 31, 2027, Until Its Final Rule Revising The Requirement Takes Effect - Mena FN",
+          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPenE5WHAyeGd2V1ZsQXBhTklrRW9mbkFnX25WNUU2SE1LQTV6TG45MUVubzBVRmlkMkNlSkVxcVNrR0ZSSENJT1NGWVAtdFlWNURpek9wQ1pCNlk0dWR0WmtjTVBJUDdVcHRua2JtRDhyRkJmdEpTQV9SSWdISXJwaHRBUTZCNDVVWDJERUJRYUtpRTRiUzlHWVM5WXpha1BYUVliUnVTZmZ2NHNZM2Q4SjNNVlNTcUd2cW1KR2pFTWhjS2ptLXl3S2hNeEFLX3V6QzNvY3d4eHZWTjJZSkhFUGdEbi1IdVlBUTBZZDM2U0UxTkpaamxvNFRjQWRtbmlDSVdHMldhSVJvNFZKZnFGdHpucmtpODZEMkZRZ3VJcnZFcS1iZmNwM2hXYnhWU0NsUXp6a3pNbldFaXFCWXg0SThqNFQ3LThFb3lyVk9UOHpBZGVMYmpoQzlwR2g0cEY1S01zU2Nsbm9EdUdfc2lJM0RUcHk?oc=5",
+          "description": "Federal Reserve Board Announces That Its Additional Capital Requirement For The Largest And Most Complex Banks Will Be Maintained At 2026 Levels Through December 31, 2027, Until Its Final Rule Revising The Requirement Takes Effect Mena FN",
+          "published": "Tue, 22 Dec 2026 12:04:07 GMT",
+          "published_sort": "2026-12-22T12:04:07+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - \u5bcc\u9014\u725b\u725b",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBrUFh1ZnU1S1hoLXcxVVZyeXVLam02Y0tFNjY5aVRnb2Flb1I1djgwT2V0eTNrbnU3eHJldVB5WUw2aHl0d2JXci1JOThZNlFjdWxnSG4zWm1mNzhPRmhpRENaWGI1dnduX1phaVZIaW02Sk9xSVUxUWNBM0Fjc0tRVW56czM4ekZ6MDU5WGdWeHpKb1J4V2k3MG15a3hLYWRJ?oc=5",
+          "description": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. \u5bcc\u9014\u725b\u725b",
+          "published": "Tue, 22 Dec 2026 00:40:22 GMT",
+          "published_sort": "2026-12-22T00:40:22+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "The Federal Reserve delivers a Christmas gift to Wall Street! JPMorgan (JPM.US) and Bank of America (BAC.US) are spared from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONHk4ZmVyU3VRNFNaUlJMczE0SFUzNU1oZmhDZDZ5dHljZVJCUTFWOXYzUEtGdlJsalVMa1pxcGRFWkpUZXdWSGxfSmgtNjY2MFdZMUJxZGlTTGtwMUNHMFN0YlNidjZCUk9vLVZyWjVYOVRSTS1rQnVnN1RFRFBFcW5YNVJjNGdBRl9ORm9ReUN3eGZ4YWthamJkcHhBN0VYT3Vwa3VPZw?oc=5",
+          "description": "The Federal Reserve delivers a Christmas gift to Wall Street! JPMorgan (JPM.US) and Bank of America (BAC.US) are spared from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. Moomoo",
+          "published": "Mon, 21 Dec 2026 23:56:27 GMT",
+          "published_sort": "2026-12-21T23:56:27+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information - www.marketscreener.com",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNSEZQampTU0lnM24zN0ZJVE8tV1pzdmZSLXB1QTZGUUVycko4Qlktb3ZKV0dENXAtcGNIUmt2ZV95RTN1MlZQU1hLcVZqWk8zcEFCbzI5aWp5cGtiS2lDMjZNRkN0Vm9GVFg1ZGdqSVRZQkVqeVBGd1dsQTNYWTgzcHk0QWFYY18wbEJyOEtxUDJzRG9ScXB1NFZzMkJRNndmZmozR2E3cThZMW4xNGxzdzVYLUJUVFY5QktSU25Rb1FYY3ZMWHc1Y01KbVR5b2VTbHpoanZ3ZHBwUTFieThibHBGdlYxWTlVUzdhWmd0NHBraTFMVlpudkNfWWNIc1lTb3JFaV9hODdhV2J0WUFjbGFRUFhmN1Q0MC1NSlFKejZiY0ItRFlGSUJnVVpMRXR4WEZxYXpFdGJaMnAtQnFBZENsYmNFZ3pxTlBqcER5THVyZmFUdFZ0MnZwR0VINDFTQXNZb19XWQ?oc=5",
+          "description": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information www.marketscreener.com",
+          "published": "Mon, 21 Dec 2026 21:05:09 GMT",
+          "published_sort": "2026-12-21T21:05:09+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNc29CMVN2ZWJLaERlN3Z5SzFiZW04Y1NvUzBQVHJBcXJLTkMtaUM2U2JiM1dPWDcwYU5ReU5JZXU5S1ZqVHYyaTdDdHRXM2ozWEgwdGlQZlJaVGZBRGNIZXl5b2F4dnZQMlJqaV9LY2Noem8ydjBYdzk3cUJIOXpSckhLMXZ0VjNjUUtQTlBHSHdiZ1lVSk15WnAyTE9HWUlHOEtEWHFPb1A2YW02eTdONmlFVUFBLVQwUDB3YjNSVzlrb3hoNloyWFVZNDNMVkltWjZUMl83ZlJqRGtuY3ltOVgwLW5ScW5ON19WcDc2dGFsUGRWajlydzZHczc3UDV6ZzNpYnFHNA?oc=5",
+          "description": "Federal Realty Investment Trust Announces Fourth Quarter 2026 Earnings Release Date and Conference Call Information Morningstar",
+          "published": "Mon, 21 Dec 2026 21:05:00 GMT",
+          "published_sort": "2026-12-21T21:05:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Realty Sets Q4 2026 Earnings for Feb. 12, 2027 - StockTitan",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREJtemp0LVp0ZEZvM2FOVWhCeUpkNEpBdDdGXzBqd0l0bkZKMDVHdzRBMHBaaVhKWk5FRUFmMGFFZEp0R1FGbXZaMjU1Ui1SdVVoZWNiaVBuSzVPZUJyQS1CT0NTdmxHWlVMenpiMTRzYzNZVHJaaWZXa3pza0VZWmt4OHJ0c1VOeFItSlphbllMUWFtQ2xLMXhWS2tCSkdvWFRzVE1vakdPdnB4ZnY4dVFTQUJIQQ?oc=5",
+          "description": "Federal Realty Sets Q4 2026 Earnings for Feb. 12, 2027 StockTitan",
+          "published": "Mon, 21 Dec 2026 21:05:00 GMT",
+          "published_sort": "2026-12-21T21:05:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Micron: Flat Margins Don't Mean Peak Earnings (NASDAQ:MU) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTnVsaFFWVzd2Z0tJdEJfZnk5SFZNcWRVN1ZOQnJtQzREOE9ONmdtd1Y2c3pSVUpHMl8yRVQ1bHhxdll1blNZenBGS3YtTDRidFVhNnZ3RTM4UWpEQkcwYTQ1MWVXczh5ZDI4R2x0RFdKM0VBR1lab0dzLUE1WlpGdzZKQjJRMDJUZ0ZvVg?oc=5",
+          "description": "Micron: Flat Margins Don't Mean Peak Earnings (NASDAQ:MU) Seeking Alpha",
+          "published": "Mon, 21 Dec 2026 20:32:36 GMT",
+          "published_sort": "2026-12-21T20:32:36+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Maintains GSIB Capital Surcharge at 2026 Levels Through 2027 - Blockchain News",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXQzQTBndlNtYzdRMnRaQkRoYzA1SDQ5ajZhYnBEWEsxU3pIMmoxT2l6ejF2VkNYVlJ4Z0pXYjlvNUZxVEp5Y0dMMEgtLXd5eWtkNDhPMUVacUZjMGhjNXVQMW5RRVNDbHpGaTk3VUQ4dlJCMWhsN2xQSzBTRlctdkg5X1htQkZtdjBxdzdLTkdKd00?oc=5",
+          "description": "Federal Reserve Maintains GSIB Capital Surcharge at 2026 Levels Through 2027 Blockchain News",
+          "published": "Mon, 21 Dec 2026 19:14:00 GMT",
+          "published_sort": "2026-12-21T19:14:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-22",
+          "status": "open",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "TradingView Premarket Most Active",
+          "status": "ok",
+          "detail": "15 rows with market cap at or above $100M and price at or above $5"
+        },
+        {
+          "source": "TradingView Premarket Gainers",
+          "status": "ok",
+          "detail": "15 rows with market cap at or above $100M and price at or above $5"
+        },
+        {
+          "source": "TradingView Premarket Losers",
+          "status": "ok",
+          "detail": "15 rows with market cap at or above $100M and price at or above $5"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-22",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-23",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-22",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-23",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
+    }
+  ]
+}
