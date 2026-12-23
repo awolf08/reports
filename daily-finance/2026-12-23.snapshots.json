@@ -1240,6 +1240,546 @@
           "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
+    },
+    {
+      "slot": "07:59",
+      "captured_at": "2026-12-23T12:18:25-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "regular",
+      "market_status": {
+        "is_open": "yes",
+        "label": "US market open",
+        "open": "9:30 AM ET",
+        "close": "4:00 PM ET",
+        "reason": "Regular session 9:30 AM ET-4:00 PM ET"
+      },
+      "active_stocks": {
+        "Most Active Stocks": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "lastSalePrice": "$139.98",
+            "lastSaleChange": "+5.05",
+            "changePercent": "+3.74%",
+            "change": "156,287,913"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC",
+            "lastSalePrice": "$152.40",
+            "lastSaleChange": "+14.55",
+            "changePercent": "+10.55%",
+            "change": "123,925,874"
+          },
+          {
+            "symbol": "USAR",
+            "name": "USA Rare Earth, Inc.",
+            "lastSalePrice": "$6.82",
+            "lastSaleChange": "+1.24",
+            "changePercent": "+22.13%",
+            "change": "120,932,156"
+          },
+          {
+            "symbol": "SPCX",
+            "name": "Space Exploration Technologies",
+            "lastSalePrice": "$155.29",
+            "lastSaleChange": "+4.94",
+            "changePercent": "+3.29%",
+            "change": "91,034,473"
+          },
+          {
+            "symbol": "SNDK",
+            "name": "Sandisk Corporation",
+            "lastSalePrice": "$87.08",
+            "lastSaleChange": "+0.75",
+            "changePercent": "+0.86%",
+            "change": "48,972,075"
+          },
+          {
+            "symbol": "IREN",
+            "name": "IREN LIMITED",
+            "lastSalePrice": "$12.45",
+            "lastSaleChange": "+0.11",
+            "changePercent": "+0.93%",
+            "change": "44,661,941"
+          },
+          {
+            "symbol": "INTC",
+            "name": "Intel Corporation",
+            "lastSalePrice": "$57.31",
+            "lastSaleChange": "+0.44",
+            "changePercent": "+0.78%",
+            "change": "41,322,799"
+          },
+          {
+            "symbol": "MP",
+            "name": "MP Materials Corp.",
+            "lastSalePrice": "$44.75",
+            "lastSaleChange": "+3.92",
+            "changePercent": "+9.59%",
+            "change": "33,765,445"
+          },
+          {
+            "symbol": "SOFI",
+            "name": "SoFi Technologies, Inc.",
+            "lastSalePrice": "$13.19",
+            "lastSaleChange": "+0.22",
+            "changePercent": "+1.66%",
+            "change": "33,497,096"
+          },
+          {
+            "symbol": "WULF",
+            "name": "TeraWulf Inc.",
+            "lastSalePrice": "$10.27",
+            "lastSaleChange": "+0.35",
+            "changePercent": "+3.48%",
+            "change": "31,192,180"
+          }
+        ],
+        "Most Active ETFs": [
+          {
+            "symbol": "SOXL",
+            "name": "Direxion Daily Semiconductor Bu",
+            "lastSalePrice": "$39.31",
+            "lastSaleChange": "+1.15",
+            "changePercent": "+3.03%",
+            "change": "146,533,340"
+          },
+          {
+            "symbol": "SOXS",
+            "name": "Direxion Daily Semiconductor Be",
+            "lastSalePrice": "$36.67",
+            "lastSaleChange": "-1.09",
+            "changePercent": "-2.90%",
+            "change": "83,640,694"
+          },
+          {
+            "symbol": "IBIT",
+            "name": "iShares Bitcoin Trust ETF",
+            "lastSalePrice": "$26.62",
+            "lastSaleChange": "+0.03",
+            "changePercent": "+0.11%",
+            "change": "48,746,080"
+          },
+          {
+            "symbol": "TQQQ",
+            "name": "ProShares UltraPro QQQ",
+            "lastSalePrice": "$53.38",
+            "lastSaleChange": "+1.50",
+            "changePercent": "+2.89%",
+            "change": "48,582,105"
+          },
+          {
+            "symbol": "SPDN",
+            "name": "Direxion Daily S&P 500 Bear 1X",
+            "lastSalePrice": "$8.85",
+            "lastSaleChange": "-0.04",
+            "changePercent": "-0.45%",
+            "change": "47,579,677"
+          },
+          {
+            "symbol": "VTEB",
+            "name": "Vanguard Tax-Exempt Bond ETF",
+            "lastSalePrice": "$47.44",
+            "lastSaleChange": "-0.01",
+            "changePercent": "-0.03%",
+            "change": "37,313,756"
+          },
+          {
+            "symbol": "NVDL",
+            "name": "GraniteShares 2x Long NVDA Dail",
+            "lastSalePrice": "$11.40",
+            "lastSaleChange": "+0.80",
+            "changePercent": "+7.60%",
+            "change": "34,619,996"
+          },
+          {
+            "symbol": "SQQQ",
+            "name": "ProShares UltraPro Short QQQ",
+            "lastSalePrice": "$38.90",
+            "lastSaleChange": "-1.15",
+            "changePercent": "-2.88%",
+            "change": "31,338,525"
+          },
+          {
+            "symbol": "KORU",
+            "name": "Direxion Daily South Korea Bull",
+            "lastSalePrice": "$6.70",
+            "lastSaleChange": "+0.36",
+            "changePercent": "+5.59%",
+            "change": "29,193,825"
+          },
+          {
+            "symbol": "SPCH",
+            "name": "Leverage Shares 2X Long SPCX Da",
+            "lastSalePrice": "$9.33",
+            "lastSaleChange": "+0.56",
+            "changePercent": "+6.38%",
+            "change": "24,062,667"
+          }
+        ],
+        "Top Gaining Stocks": [
+          {
+            "symbol": "USAR",
+            "name": "USA Rare Earth, Inc.",
+            "lastSalePrice": "$6.81",
+            "lastSaleChange": "+1.23",
+            "changePercent": "+22.12%",
+            "change": "120,934,035"
+          },
+          {
+            "symbol": "ALM",
+            "name": "Almonty Industries Inc.",
+            "lastSalePrice": "$9.48",
+            "lastSaleChange": "+1.13",
+            "changePercent": "+13.59%",
+            "change": "13,981,513"
+          },
+          {
+            "symbol": "SA",
+            "name": "Seabridge Gold, Inc.",
+            "lastSalePrice": "$24.49",
+            "lastSaleChange": "+2.97",
+            "changePercent": "+13.80%",
+            "change": "1,590,276"
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic, PBC",
+            "lastSalePrice": "$152.39",
+            "lastSaleChange": "+14.54",
+            "changePercent": "+10.55%",
+            "change": "123,927,508"
+          },
+          {
+            "symbol": "MP",
+            "name": "MP Materials Corp.",
+            "lastSalePrice": "$44.75",
+            "lastSaleChange": "+3.92",
+            "changePercent": "+9.59%",
+            "change": "33,765,476"
+          },
+          {
+            "symbol": "ABVX",
+            "name": "Abivax SA",
+            "lastSalePrice": "$81.85",
+            "lastSaleChange": "+5.89",
+            "changePercent": "+7.75%",
+            "change": "1,037,289"
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave, Inc.",
+            "lastSalePrice": "$56.22",
+            "lastSaleChange": "+3.95",
+            "changePercent": "+7.56%",
+            "change": "30,486,137"
+          },
+          {
+            "symbol": "ERAS",
+            "name": "Erasca, Inc.",
+            "lastSalePrice": "$19.53",
+            "lastSaleChange": "+1.31",
+            "changePercent": "+7.16%",
+            "change": "2,352,664"
+          },
+          {
+            "symbol": "APLD",
+            "name": "Applied Digital Corporation",
+            "lastSalePrice": "$11.38",
+            "lastSaleChange": "+0.69",
+            "changePercent": "+6.50%",
+            "change": "17,610,819"
+          },
+          {
+            "symbol": "FRVO",
+            "name": "Fervo Energy Company",
+            "lastSalePrice": "$17.74",
+            "lastSaleChange": "+1.00",
+            "changePercent": "+5.94%",
+            "change": "4,221,467"
+          }
+        ],
+        "Top Declining Stocks": [
+          {
+            "symbol": "AGLT",
+            "name": "Agility Robotics, Inc.",
+            "lastSalePrice": "$14.64",
+            "lastSaleChange": "-1.18",
+            "changePercent": "-7.46%",
+            "change": "8,596,990"
+          },
+          {
+            "symbol": "BRVE",
+            "name": "Braveheart Bio, Inc.",
+            "lastSalePrice": "$32.96",
+            "lastSaleChange": "-2.38",
+            "changePercent": "-6.73%",
+            "change": "214,656"
+          },
+          {
+            "symbol": "YOU",
+            "name": "Clear Secure, Inc.",
+            "lastSalePrice": "$52.94",
+            "lastSaleChange": "-3.34",
+            "changePercent": "-5.93%",
+            "change": "1,086,454"
+          },
+          {
+            "symbol": "LYCA",
+            "name": "Lycia Therapeutics, Inc.",
+            "lastSalePrice": "$42.24",
+            "lastSaleChange": "-2.67",
+            "changePercent": "-5.95%",
+            "change": "197,705"
+          },
+          {
+            "symbol": "WIX",
+            "name": "Wix.com Ltd.",
+            "lastSalePrice": "$57.28",
+            "lastSaleChange": "-3.26",
+            "changePercent": "-5.38%",
+            "change": "287,509"
+          },
+          {
+            "symbol": "DXC",
+            "name": "DXC Technology Company",
+            "lastSalePrice": "$14.09",
+            "lastSaleChange": "-0.81",
+            "changePercent": "-5.41%",
+            "change": "979,313"
+          },
+          {
+            "symbol": "RGTI",
+            "name": "Rigetti Computing, Inc.",
+            "lastSalePrice": "$10.77",
+            "lastSaleChange": "-0.62",
+            "changePercent": "-5.40%",
+            "change": "11,608,460"
+          },
+          {
+            "symbol": "KBR",
+            "name": "KBR, Inc.",
+            "lastSalePrice": "$35.90",
+            "lastSaleChange": "-1.99",
+            "changePercent": "-5.24%",
+            "change": "1,527,780"
+          },
+          {
+            "symbol": "ASTS",
+            "name": "AST SpaceMobile, Inc.",
+            "lastSalePrice": "$28.68",
+            "lastSaleChange": "-1.44",
+            "changePercent": "-4.78%",
+            "change": "13,318,461"
+          },
+          {
+            "symbol": "RHI",
+            "name": "Robert Half Inc.",
+            "lastSalePrice": "$33.42",
+            "lastSaleChange": "-1.65",
+            "changePercent": "-4.70%",
+            "change": "685,769"
+          }
+        ]
+      },
+      "active_stocks_as_of": "Yahoo Finance market lists as of 3:16 PM ET",
+      "active_stocks_source": "yahoo_regular_market_lists",
+      "news": [
+        {
+          "title": "US Treasury Yields Hold Firm as Oil Shock Complicates the Federal Reserve Outlook - kalkine.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHNIemEwWURwaUk5MnlKbVhXeDBzU1F3c1oxa3dOX3VhcklUbmhNTFE3ZGRQRTc4cUJWVkJRNEh5RUVpcDIzZTVwN2ZuWUp1Q216OHFRVS1mUGliMHQxWnhSemlXaFY1WERQRERlOEtSSlZDV2w4OHlPcnVpamc3a3BCajNDSmJja3ItVHhBVFF5VzlNSWRvTGtNdzZZWWlkTWpGOWRXYWRVV2sySEdjT2MzN2p0VGRGQlMwWGxB?oc=5",
+          "description": "US Treasury Yields Hold Firm as Oil Shock Complicates the Federal Reserve Outlook kalkine.co.uk",
+          "published": "Wed, 23 Dec 2026 05:19:00 GMT",
+          "published_sort": "2026-12-23T05:19:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "10"
+        },
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "description": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+          "published_sort": "2026-12-21T21:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "8"
+        },
+        {
+          "title": "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3RYTWROWkhkSHdnX2x3VjNHLWxhVlRKdlNwS2dHZmcySWlUY2ZWR0V0d0JMOHFVS0p2ZVpiZkNfT3JyUXM3WjhXQzg5TWJvcVIxXzltMjY1SXo1bWtpLUk1VURNTHh1Y0llYXBianRvQmFzQzRvWkZTZHN4eVZVcG9ybG9wRVRwMHU5Um11MzhHQjQ0ZkRySkZEQWh0YjMxSFE?oc=5",
+          "description": "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike CEO Economy",
+          "published": "Wed, 23 Dec 2026 17:26:40 GMT",
+          "published_sort": "2026-12-23T17:26:40+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "US Inflation Cools, but the Federal Reserve\u2019s Next Move Remains Uncertain - kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGY0WHR3em1xQXpLSnhBVDY4ZTc0YkVpUk5RQ0FiSkRLS0FpSnNJamNjbDhUNTJicDhmMUhnUkZGamctbHNMRmI2enJZcEZmdDNpXzhIaE1aN0NLOTlqaU81YUtYOWtFWHdjYnRKZ0MxdzFLQ01XdlU4OHRMTVBqdlhBcVZobVVpblF3YW11czZvSlNfTVFOT3N0Zk9OSndJR3lMcjRLcnRwR3l4M3c?oc=5",
+          "description": "US Inflation Cools, but the Federal Reserve\u2019s Next Move Remains Uncertain kalkine.ca",
+          "published": "Wed, 23 Dec 2026 14:43:00 GMT",
+          "published_sort": "2026-12-23T14:43:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Economists assess gold\u2019s 2027 outlook: limited upside and downside, with U.S. equities and the Federal Reserve serving as key variables! - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY0FUcEZzbFRzazlnUmdyYXFIbnFmc0JoNmhzUkNyX252dk9hV2kxWFhxTmR5STJCdWg5SGRaZ2k4Vkgtb09vRWJ0dFlSRVJRSnRqUnpMdEozcHF3bjFUSE1wbnowcVdDQW16VGEyM0xFWUUyTzg5b2ZZeWwzUmx1WjZESlAyTTFDTmtvOUhmaUtCS0JoTVBzd1p1MTl4UDZvejh0czM2V3dVcmVFOFE?oc=5",
+          "description": "Economists assess gold\u2019s 2027 outlook: limited upside and downside, with U.S. equities and the Federal Reserve serving as key variables! Moomoo",
+          "published": "Wed, 23 Dec 2026 07:04:33 GMT",
+          "published_sort": "2026-12-23T07:04:33+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors? - The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNWhERDdtcXNuNDVNdFdmNkM1UnozcVNkeS1PdnJpQlVkNVhacWE0NHg1Sms1REgtZVZCc1RHaEhXOF8yejc3UC1Vc09TMUVvUmpkalNtSnROOHhKV0tWa0ZNSUs5S0xuSlpsYTRzZE03aWc3Zkh6TUMzOGtQLVVYZ2V2M2RMY3ZmQlFoaW0yUHoxcVZZVHRJXzJkU1Y0Q29hYkFuYTBlVXNvaHNFSnpqXzB2RHEwYlVpX3RMdXI4VHVkOXJ4dzZaM3psdHN6OEJuSVZqaFRaV1d2NThrXzR2R3RJaXdnQjl3SnJIRWg2OWFxTFNDaUdjbXR3?oc=5",
+          "description": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors? The Globe and Mail",
+          "published": "Wed, 23 Dec 2026 11:30:58 GMT",
+          "published_sort": "2026-12-23T11:30:58+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Excluding Fed decision days, the S&P 500 would be 55% lower \u2014 and that\u2019s just one of Goldman Sachs\u2019s wildest market stats - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0V6U3JjaVFsNWdmLTc5dldUWWU5ZVdDSkNMODBYSmV0R1RYSmVTaG5qc1VhVjZxdzRKZFhWY1FGVzFidEl1LVFnOFhzNFd0MjdFRnU2UUY3RHVNcWhiYUdnTmp4TDg4cmlvLUFYTlVHX0swOXZqUEdlOGpTZ19OYjlMX3lpWndib1pHc2drNzQ5aklWSlJPWVBpNkoxXzVEVjhJSkFmYUxLbWlqY19zaTdnMVA3UFphVFE?oc=5",
+          "description": "Excluding Fed decision days, the S&P 500 would be 55% lower \u2014 and that\u2019s just one of Goldman Sachs\u2019s wildest market stats MarketWatch",
+          "published": "Wed, 23 Dec 2026 11:16:00 GMT",
+          "published_sort": "2026-12-23T11:16:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTRaSU1yWDRyVHZpdW45OExWZmRrWmoxdy16cWw2NUd2VWVrS0JLa3dLTENqRG50YV9WX1YtM2pnMVpWQ2pJR3QyYUxBdXpMY1FyMlFlcUJhZ3N2Q00tMkpOYWR4ZE0xdnVMQkVzamxua1JYbUdqVUpoa1Uwd1BtYzI5QlRVeFczN2pxMnBtV2lLRUxQR2FDdGFZWl9xLVlWa0k0cGZkYWV4YkY1?oc=5",
+          "description": "Federal Reserve gets set for a bumpy 2027 mpamag.com",
+          "published": "Wed, 23 Dec 2026 11:08:08 GMT",
+          "published_sort": "2026-12-23T11:08:08+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Allianz Chief Economic Advisor Warns: The \"Buy the Dip\" Strategy May Fail in 2027; Investors Should No Longer Rely on Trump or the Federal Reserve - Moomoo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazBsMHNHRTBVOGlHaWNyOHdrZzFtaVhzZHE3VnBXOTJBMzVxTU9TTXF4anBmMFYxWVpaamRpMXFQN1dHbHlqMElVcUUwb0MwbDBtd1ZvMHFIdUFaUzZwRnpRVWpSMzd2aXJHQWJrb1h2YTgxNmJpb1NIdGdzZWhqTzM2VzV5UndHdUNtUWNWS2U0LTZZMGJiZ3FDXzV4c3dJLUhDSGlfY2I?oc=5",
+          "description": "Allianz Chief Economic Advisor Warns: The \"Buy the Dip\" Strategy May Fail in 2027; Investors Should No Longer Rely on Trump or the Federal Reserve Moomoo",
+          "published": "Wed, 23 Dec 2026 11:05:52 GMT",
+          "published_sort": "2026-12-23T11:05:52+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors? - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHpLMFBveUpVVzFFUHBWTml3ZUF4aWNJeFB5aFNDVy1PdGZsdTBfOWdUZlByQTVkVHpVY2hoRm5ZQ2o2QnBKMWhEaFUwNHA2bk5RLWtiM0Q5X3dqV3B6ejI2Mzk4Rl9ZRWFUZnBaeFFsRkxOXzBScjc2TGE2Tm5ZTG80eU03UUJrMDVGbUN5amRHTXpud0ZOczU4cXpzaHEyeExNTTFYdFBEa2pkTFp5Qg?oc=5",
+          "description": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors? The Motley Fool",
+          "published": "Wed, 23 Dec 2026 11:00:02 GMT",
+          "published_sort": "2026-12-23T11:00:02+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Stock Market Today, Dec. 23: Markets Brace for November\u2019s PCE Inflation Report - TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVY1X3RDeGxGZ01pSDktTXQ5aXI3SEtNSHB2dVJwS2RJYWVaelpqdDh2RjN6MldaQlBKMlJ6X0VUcWFBSmR3SzJEUGtxU3pIZkVpN1FibXFCbHN5c3ZEOTJjZlhLU0EzQ0VHUmFIUDZZRWc0ek5WTWF0QU40RlpQNUg0U2QtaVZodnBpakRHYXYzelloY3k0anZoa1Y1cEVNTmxjM0UxNA?oc=5",
+          "description": "Stock Market Today, Dec. 23: Markets Brace for November\u2019s PCE Inflation Report TipRanks",
+          "published": "Wed, 23 Dec 2026 10:44:57 GMT",
+          "published_sort": "2026-12-23T10:44:57+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Bitcoin Falls Below $50,000: The Real Threat May Not Be Quantum Computing, But Rather Federal Reserve Interest Rate Hik\u2026 - \u6df1\u6f6eTechFlow",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYUhMS21YVFVpbnptNnByeEM0OFA3SUpBR01iVUFXTl9pUlpCVHZZbXlyWkZ0SlY0OVIwd2NFcnpDclktcjBDYl82NmY0LTV4WFJDcVVyaElUVHI3YnNqQjJrSXNkSThTcFBCdjBDMkJ3RU52Rm85ZzE4RE9URWs5VTdnRG9uSW5a?oc=5",
+          "description": "Bitcoin Falls Below $50,000: The Real Threat May Not Be Quantum Computing, But Rather Federal Reserve Interest Rate Hik\u2026 \u6df1\u6f6eTechFlow",
+          "published": "Wed, 23 Dec 2026 01:40:38 GMT",
+          "published_sort": "2026-12-23T01:40:38+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-23",
+          "status": "open",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Yahoo Finance Most Active Stocks",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Most Active ETFs",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Stock Gainers",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "Yahoo Finance Stock Losers",
+          "status": "ok",
+          "detail": "10 rows at or above $5"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-23",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-24",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-23",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-24",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
     }
   ]
 }
