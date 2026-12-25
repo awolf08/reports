@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-25",
+  "snapshots": [
+    {
+      "slot": "06:03",
+      "captured_at": "2026-12-25T06:03:56-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "closed",
+      "market_status": {
+        "is_open": "no",
+        "label": "US market closed",
+        "reason": "NYSE has no regular session for this date"
+      },
+      "active_stocks": {},
+      "active_stocks_as_of": "",
+      "active_stocks_source": "market_movers",
+      "news": [
+        {
+          "title": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases - kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckktNk1jdzBaUnBDaWpzeTJoeF9uTVQzd1dhd0ZpQ29wMVpMZl96ekhzSFBsdE9SeEJDb2hpTlZOcnMxU1ZWc1luVUJmaEl2XzdYRDMyd1RaaWtDVkN2UDhaclo4cW9UT0oyTFFMR3VQbVFSZ0EwcnJlbVVLdjZLaG1tZ3dhbFlqaDNpZjl5dEt5SVhiZm1QZzVmWVZXUURETDE2QXRYZThuU2N5cGh2VmREU1dLbmNJ?oc=5",
+          "description": "Sticky US Inflation Reignites Debate Over Further Federal Reserve Rate Increases kalkine.ca",
+          "published": "Thu, 24 Dec 2026 14:20:00 GMT",
+          "published_sort": "2026-12-24T14:20:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "What awaits Kevin Warsh and the Federal Reserve in 2027 - Invezz",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTBZbkNFdC13d09MazRvS0o1Zl9sdDJpWTd1QjV1dzNDNVB2QXlLcWNTWUdlaVk1aXhweHFXbG5fdFBJbFZCVWFaYU9OaV9aQnMzallOWW9ZdmhSRHlpRWw2ODAyeWNENWdBZTJmbjlvMDBYMi1aT1lJRjhsS0pKM25jLUdza041RTNnZlNB?oc=5",
+          "description": "What awaits Kevin Warsh and the Federal Reserve in 2027 Invezz",
+          "published": "Fri, 25 Dec 2026 05:23:45 GMT",
+          "published_sort": "2026-12-25T05:23:45+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years\u2026 Nasdaq Hits Record High - www.theconnectmoney.com",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONzk3WEU3eFVWakdudnNGZERWdEhlMUQ2MVZnX0pSX2dtYjExWWw2aHV5a2J5dU5Pc2lkYUpjWF9qLV80UWptU2xyOWM3NTg5SUhfNnFuTXNsMmNjNU9EQw?oc=5",
+          "description": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years\u2026 Nasdaq Hits Record High www.theconnectmoney.com",
+          "published": "Fri, 25 Dec 2026 05:16:00 GMT",
+          "published_sort": "2026-12-25T05:16:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Two More Federal Reserve Hikes Could Derail His Bullish Forecast - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNEo5bFhISy1wamdSV0NSQkI5SmJOcktEVjVJX3NFbDZnLUtfZGo1aHYyUnpyYmNCdE9RMWZKRXBuZWJabmFLclFZaG82REI1Q2JfcVViMEJFVUFrTklfVnlsazBxdVgxZUdZTnZZN001YzJqNk0zZHNiQXE0bGcxYQ?oc=5",
+          "description": "Two More Federal Reserve Hikes Could Derail His Bullish Forecast Yahoo Finance",
+          "published": "Thu, 24 Dec 2026 18:38:16 GMT",
+          "published_sort": "2026-12-24T18:38:16+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Micron Stock: The Market Is Pricing In An Earnings Collapse (NASDAQ:MU) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWjJMc2xlb2lhVW1kc0w0NVp3SGRXTlpJU3UxWHU1cF91T3g3QjJqNDF3bUxxMEkzMnpCRTBtN3FiS20yWmFfeGV4OC14cTZfbVM5aktfSTloRlVwYll5MWhfSlRFQXRnM1ZvMHBjZlR1M2E3SEpuMHU5VGc2S1d2dHJEWXNYYlNwNktSRExQY3ZCbDZfa25GWEJuMjNOVkk2?oc=5",
+          "description": "Micron Stock: The Market Is Pricing In An Earnings Collapse (NASDAQ:MU) Seeking Alpha",
+          "published": "Thu, 24 Dec 2026 14:09:33 GMT",
+          "published_sort": "2026-12-24T14:09:33+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Birchtech Q3 Earnings: 3 Takeaways - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTRzZ1BYUktQb0NqdjJHNi11VC1ZLU0zSzZGZkdnT3JxT2ZGYldieDlWS2NfeHFTZGMzcjMxTGtZVFBrYWtqZ3A5REMzMkpSR2JOb3FmM2dRLThmUFRycFVoMUV5WktSTnhoLTFTTV9xRnYxcmgzU2ZxeHVSTWRlZTlOLVJra2lNdk94TWo4Zk1iY1huMVlxNS1RZHdVSHBnX0FR?oc=5",
+          "description": "Birchtech Q3 Earnings: 3 Takeaways The Motley Fool",
+          "published": "Fri, 25 Dec 2026 12:37:27 GMT",
+          "published_sort": "2026-12-25T12:37:27+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "Unilever Stock Earnings Estimates Lifted by Erste Group Bank - MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObFUwZmxLSkFiNVlyYktJM09renFPYXkxSU9XWjRIZzZ1dVVzV2dBekF1VVpFWUx4Q1MtcDJVN1o3aDFQOHNaWlRUd091bjE0N2JqOE9fcG5HYjBqcmRjaWFKcXk4aGJFZi1YaEo3elhoR255bGd1UnBQNGJSRnJramJuc1k0M2plTExPRUJSV3VZa1dvZWZUV1B2R2J6SmowT3VRV01GQmh0amF6OTIzb2tkOUo3WWFwXzdDc1h0VEg0UQ?oc=5",
+          "description": "Unilever Stock Earnings Estimates Lifted by Erste Group Bank MarketBeat",
+          "published": "Fri, 25 Dec 2026 11:19:50 GMT",
+          "published_sort": "2026-12-25T11:19:50+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "CNA Financial (CNA) Stock Could Be Undervalued On Earnings Power - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSExGTDEtYWZ4alNkY3MwTFNIWFRfWkx1dWxOWHNRWmljSE9QdWZFSUJMUmNmYlJVeGozakFFc1d0TWZPY2FCSnJ4TDZaa0hZNm43WFVDZWw2djcyRWhBNzh1UWJ4VDNGODc2Y3Myay1OWmZ5eEFjbEo4R2dxbVg3bU1RY21oY2xjOXY3TEE4MFNvd0x5Q3BjX1hR?oc=5",
+          "description": "CNA Financial (CNA) Stock Could Be Undervalued On Earnings Power Yahoo Finance",
+          "published": "Fri, 25 Dec 2026 11:06:53 GMT",
+          "published_sort": "2026-12-25T11:06:53+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+          "description": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade Kotak Neo",
+          "published": "Fri, 25 Dec 2026 10:53:59 GMT",
+          "published_sort": "2026-12-25T10:53:59+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "Curbline Properties (CURB) Stock Looks Fully Valued On Current Earnings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3dBUGRSbU5hQkFEOVFBX0E5LXBkQWNWV1dHQVZHNUpMbERCUlh3a2IyOUFXRGRNZUJYdFhXZUZrRTF0elVoTUozbnpXSkVIV2F0dGlKelBQeWdpS2FmT0dBLV9fQXdJcC00djlQNS03Umw2MEFtdU9zWUpMU1l2UlpUNG4yM1dYRm82eGYtRmJ4MDBqcHAwdUNUc21hUkZtWWd3?oc=5",
+          "description": "Curbline Properties (CURB) Stock Looks Fully Valued On Current Earnings Yahoo Finance",
+          "published": "Fri, 25 Dec 2026 08:09:28 GMT",
+          "published_sort": "2026-12-25T08:09:28+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "WEX (WEX) Stock Looks Overvalued Based On Its Earnings Today - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeUJTZ2haaXVWSy13djR2cWFKQlVEZUxXU045RG4zNDN1dXVYbWNTSy1DVThxUm5rWWg4WTl6bS1Tc2VUbU1UaEdPZWpyWTZTbnpKLVltU2pJWU43VEhKTl91X001TGQ4WGFTRkpWQnRVVFpOWjU4Sk5BaW1VQlNfcmtBaFJUbk5BX2M1cGpjZmhZaGpTUUQ4M1NVaw?oc=5",
+          "description": "WEX (WEX) Stock Looks Overvalued Based On Its Earnings Today Yahoo Finance",
+          "published": "Fri, 25 Dec 2026 06:07:00 GMT",
+          "published_sort": "2026-12-25T06:07:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "Earnings Upgrade Could Be A Game Changer For Luckin Coffee Stock (LKNC.Y) - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcXFycF9TWkhERVBuV2puNUF2bEVFWkF1cWRpeE1mT3AzNjVUbndLRzlDakx4YWx3ckwtZjRLbDkzQWcwSWVPZ2l3NmNNMEJ2UFM3SldhQTFIaHRuN3ZTQzFtZmdNaU8xM1doUFRyRnhnYnhDZ2xNVDRRQnRqUGx2S21jMGdXZGo2NXI0S2Q1OGhjVjRUc0IyY3NLMlFJcGV1TVE?oc=5",
+          "description": "Earnings Upgrade Could Be A Game Changer For Luckin Coffee Stock (LKNC.Y) Yahoo Finance",
+          "published": "Fri, 25 Dec 2026 06:07:00 GMT",
+          "published_sort": "2026-12-25T06:07:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-25",
+          "status": "closed",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Nasdaq market movers",
+          "status": "skipped",
+          "detail": "NYSE has no regular session for this date"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-25",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-26",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-25",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-26",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
+    }
+  ]
+}
