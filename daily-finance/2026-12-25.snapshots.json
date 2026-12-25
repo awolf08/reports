@@ -389,6 +389,200 @@
           "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
+    },
+    {
+      "slot": "07:59",
+      "captured_at": "2026-12-25T12:19:41-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "closed",
+      "market_status": {
+        "is_open": "no",
+        "label": "US market closed",
+        "reason": "NYSE has no regular session for this date"
+      },
+      "active_stocks": {},
+      "active_stocks_as_of": "",
+      "active_stocks_source": "market_movers",
+      "news": [
+        {
+          "title": "Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision - INDIA New England News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTAyUmhBWF9sckdHRDhaSF9iSHRfWDE2czNFSC1VVWxWdFJRdE41NEQ5ZTZfMy1pSkpFbGdENjh2LWtHbElwbW5QUjYyVHQwQmd6UnlpWlh1QTdrdEhDVEN4TVBVWUpNaVRFenlKYV9mMHBsbm1jZE1WaUVicWxuNWVoT2V6NGJBSHBkSDdoTDJlS0g3Z3hJYzFQdmdBdC03T2Uw?oc=5",
+          "description": "Sensex, Nifty Close Higher as Investors Await US Federal Reserve Decision INDIA New England News",
+          "published": "Fri, 25 Dec 2026 16:01:00 GMT",
+          "published_sort": "2026-12-25T16:01:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Refining Stocks Emerge as Oil & Gas\u2019s Cheap Cash-Rich Momentum Leaders Ahead of Earnings - ChartMill",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUGJmdVByMWdGMVQtWmZwUGlQYWpzdGdIelAyaGtCSkZGZWZLQTVmX3B5MnZjdVVMbm8yZUNLaXNRYmtVc2wxV2wxN1EycTA4RldJUnRSaWVzUkdReE8teEFWNVZKNW5semp0MFFfMU1JUUFpR2tRR0JuWE9vX2ExeXdPSEJVUlluQnFLSDVhVVR0d2ZIS21mSXBYYXRZRXhKMzBaaElaeFZ0dGNYOV9rcUlyQUZlMlp3NWU3alVIa3VDVF9rZUZjN0w2TVZ0eWpKX3c?oc=5",
+          "description": "Refining Stocks Emerge as Oil & Gas\u2019s Cheap Cash-Rich Momentum Leaders Ahead of Earnings ChartMill",
+          "published": "Fri, 25 Dec 2026 13:35:53 GMT",
+          "published_sort": "2026-12-25T13:35:53+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years\u2026 Nasdaq Hits Record High - www.theconnectmoney.com",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONzk3WEU3eFVWakdudnNGZERWdEhlMUQ2MVZnX0pSX2dtYjExWWw2aHV5a2J5dU5Pc2lkYUpjWF9qLV80UWptU2xyOWM3NTg5SUhfNnFuTXNsMmNjNU9EQw?oc=5",
+          "description": "[2026 Stock Market Yearbook] September, International Edition | Fed Raises Rates for the First Time in 3 Years\u2026 Nasdaq Hits Record High www.theconnectmoney.com",
+          "published": "Fri, 25 Dec 2026 05:16:00 GMT",
+          "published_sort": "2026-12-25T05:16:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "What awaits Kevin Warsh and the Federal Reserve in 2027 - Invezz",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zT3pDVjEwNnd3SGV5ajU5OXkwbXp5Rlo3bFMtYUJINE1JQndGRHhDejd6bHhvUGFlLW9QSHhBdFN0bG03ZmoycFpvbldLM1VobWNaRUxiZUNWV2E0bExCLW1LYzUyRWlqRldwbEhR?oc=5",
+          "description": "What awaits Kevin Warsh and the Federal Reserve in 2027 Invezz",
+          "published": "Fri, 25 Dec 2026 04:25:00 GMT",
+          "published_sort": "2026-12-25T04:25:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeC1kT0xUeUl4UVlVZEhXOHY2SE5ya0hXMWYxWmJ6VjQ0RlZmWjJLQ2JNUkMtVFZ4elBtM2kwUy1welFzb19LN01Gd2VrbnJ2WTlaN3laRzhFdkM5dlJBa2R6MHdraHJmVTd1N1FBOE1wdjVHS0hZWEVqb0J3TmtZeFBHM3F3anBhSzJ4REF5R0tVVWRyMU5HRTMtUjBoRHdZM0JEOTRiQWtVRGN6RDR4MjJEaXBEUWpaZXFoS055STBhSmI5eUxuN204ZGNsR3BwaFc0OQ?oc=5",
+          "description": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History The Motley Fool",
+          "published": "Fri, 25 Dec 2026 20:08:02 GMT",
+          "published_sort": "2026-12-25T20:08:02+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain? - AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4UDJXekZMV3Z0T3ZDakxyVmM3akhZZEw0QmtSZ3JkQk1EM3BsdTdma19NY3JicHBfTU44WE4wRUNwZWxOYklGNlV3d2JuUEZGOFZLelA4a1lpOXNCeVA0ak90RXgxUkFSN2VxZ3pILTk5TkFESUJXdXBqWFlRUzQ?oc=5",
+          "description": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain? AOL.com",
+          "published": "Fri, 25 Dec 2026 19:02:05 GMT",
+          "published_sort": "2026-12-25T19:02:05+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain? - 24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU01UdWQyT05WcEZxMVQxRlZkWThybGdnN1M2NjExaTJ0cHNSMVlrQ3RqN3B3QnliTDF0ZEswTFQ3UUZqRlpsMFBvNHctbjFfcnprd0RHNGVSMnRzbXlKVnM1dlRDb09QOFVjOEJZUDl2Z0NsWU1yVjNzSWFmcHBpVXF1U0JpQWxPUVdyazlsM1BEdzVMWGgzbVF0MWFvZ1pHa3NQZ1VUTlZMVENRbW41eG5BcnhIZ0dTdVZQY0Jvdkw?oc=5",
+          "description": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain? 24/7 Wall St.",
+          "published": "Fri, 25 Dec 2026 19:02:00 GMT",
+          "published_sort": "2026-12-25T19:02:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "T1 Energy's Q3 Earnings: 3 Things to Know - The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcU1xa08zaUhMRmVCbG5kWTM1Mng4TjlZYlJUdmE1Z1NzR2g5YUxlUFR5WnZIeWV4YXZqNEI0a0FJSlFLb0RJX0drM1dlckc5THlydHhOVmZSeEpOX0h4QzVfa3BlT1J6ZHVLdnN3bEFQWEo1RVBzYjM0UDhXU3ZaY25yQ1QzMVJCTVlsV0QxaFpyUHNVRXFmREIwRWtNdGVJTzZv?oc=5",
+          "description": "T1 Energy's Q3 Earnings: 3 Things to Know The Motley Fool",
+          "published": "Fri, 25 Dec 2026 15:36:35 GMT",
+          "published_sort": "2026-12-25T15:36:35+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "AT&T (T) Stock Looks Like A Bargain On Earnings - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWRDME02ZUZNU280dGFNb21qMDVKYkE3ZVFUZ2tEdUEtQXhaWFdYSV85TEJ1d3hOSVhkZm5DNmlHSWJEaEJUX3Jpd1NPY1RkZ1B4TC1YaldVUDVRb1NVb3UyVjVRc1NuN0JvQjE2M1ZFVldJR0FiSWlmdHNydXhlbk5mdmF4NzE5a19UMHVyclZ5UQ?oc=5",
+          "description": "AT&T (T) Stock Looks Like A Bargain On Earnings Yahoo Finance",
+          "published": "Fri, 25 Dec 2026 15:08:27 GMT",
+          "published_sort": "2026-12-25T15:08:27+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "Strong Earnings Report Lifted Natera (NTRA) in Q3 - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcm1mZWV2ZG5ILXZRRzItUVBxY0QtazNwLTB2RnV4WXVtWTNIR0VtWUNtVi1LZDBDZTJYNmNTRFo2V2hVS2ZqdDEyQ1kxN19vWlZPRVc0NjJmR2g3dWd5a3ZiamNqTGk0YVlTb2RuLUM3VnFnSDNGZWFKQ2lhcDd6X19ESW40YS12RW1OMVNnNU84ajJsMVBjd3ZYY21LeUpodjR3?oc=5",
+          "description": "Strong Earnings Report Lifted Natera (NTRA) in Q3 Yahoo Finance",
+          "published": "Fri, 25 Dec 2026 15:06:32 GMT",
+          "published_sort": "2026-12-25T15:06:32+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "Nasdaq Stock Is Outperforming Its Namesake Index\u2014and Its Dividend Keeps Growing - MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkp1SUJIUUpEdW13YjRfa2liQTVHMDdfZjFrUjhzd21JOWhMOVo3YVlMdzVCOXNoM0M4eU1VMVlndWdyejNLZGMzMFJBV0ZmbjYwOGVLMG1NMGRMMzNMQnZoZ2FrNHZYM0JBMTFvMHdKM0s3d09fZzRaTjRyYUcwUzRTU1lmQXVPSHJ4aUJyOTNld3dnV0VTUmt6aV9tejlzV3draVFYZHpUMGNqa0UzVGY5RXBGQQ?oc=5",
+          "description": "Nasdaq Stock Is Outperforming Its Namesake Index\u2014and Its Dividend Keeps Growing MarketBeat",
+          "published": "Fri, 25 Dec 2026 14:32:43 GMT",
+          "published_sort": "2026-12-25T14:32:43+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        },
+        {
+          "title": "UnitedHealth Earnings 15 January 2027: EPS Seen Up 14% - Admirals",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGF1Nm91Z1hWME9BakFFUXpaYkJ2eVZxRzdFZWJnbE00anJCRzR2MUxrSjc2My03b0t6dVRGbmV5d2tJYWZVYTRVeWFKUDJGVW1XRVJRblBjdlJQbzRsQ0xfdU1TclZqd2prSjkzdk93MXliTVVWZ1dnX3psSFZ1bkh6SWlRbXNhcF9KdWlfZWY?oc=5",
+          "description": "UnitedHealth Earnings 15 January 2027: EPS Seen Up 14% Admirals",
+          "published": "Fri, 25 Dec 2026 14:01:42 GMT",
+          "published_sort": "2026-12-25T14:01:42+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2026-12-25",
+          "status": "closed",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Nasdaq market movers",
+          "status": "skipped",
+          "detail": "NYSE has no regular session for this date"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-25",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2026-12-26",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-25",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2026-12-26",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
     }
   ]
 }
