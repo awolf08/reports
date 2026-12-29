@@ -1,52 +1,49 @@
-# 2026-12-28 美股盘前报告
-> 编制时间 01:29 PT / 04:29 ET。尚未开盘，行情为隔夜公开快照，非实时同步报价。
+# 2026-12-29 美股午盘报告
+> 编制时间 10:58 PT / 13:58 ET。已开盘，以下为公开报道快照，非实时同步报价。
 
-## 市场主线
-年底最后四个交易日开始。芯片出口限制及地缘政治风险压制风险偏好，纳指期货相对较弱。Reuters报道中国可能采取反制措施；AP报道美国宣布对古巴实施军事打击，古巴方面尚未立即确认。关注后续官方消息。
-
-## 行情
+## 市场行情
 |指标|参考值|口径|
 |---|---:|---|
-|SPX|7430.93 (+0.71%)|12/24收盘|
-|Nasdaq Composite|25187.15 (+0.63%)|12/24收盘|
-|Dow|50539.15 (+0.86%)|12/24收盘|
-|Russell 2000|2701.40 (+0.5%)|12/24收盘|
-|ES|约7465|欧洲早间第三方参考|
-|NQ|约28060|同上|
-|YM|约50810|同上|
-|VIX|14.82|12/24收盘，第三方|
-|10Y|5.016%|IC早间|
-|WTI|81.06美元|IC早间|
-|Brent|88.29美元|IC早间|
-|黄金|3600.35美元|IC早间|
-|2Y、DXY|未核实|不填猜测|
+|SPX|-0.27%|11:45 ET Reuters|
+|Nasdaq Composite|-0.23%|同上|
+|Dow|-0.12%|同上|
+|Russell 2000|2692.19|12/28收盘|
+|ES|7472.00|05:23 ET 3月合约第三方转述|
+|NQ|28124.75|同上|
+|YM|50734|同上|
+|10Y|5.09%|eOption早间|
+|WTI|79.90美元|同上|
+|Brent|90.08美元|同上|
+|黄金|3605.30美元|同上|
+|VIX、2Y、DXY|未核实|不填猜测|
 
-AP报道另一盘前快照SPX期货跌0.6%、Dow期货跌0.3%。不同采样时间不能直接比较。上周SPX涨1.8%、纳指涨1.2%、Dow涨1.9%、Russell涨0.5%。
+12/28收盘：SPX 7418.97 (-0.2%)，Nasdaq 25090.63 (-0.4%)，Dow 50481.92 (-0.1%)，Russell 2692.19 (-0.3%)。AP报道年内累计分别上涨8.4%、8%、5%、8.5%。
 
-## 宏观及事件
-- 芯片出口限制可能影响NVDA、AMD及供应链，关注最终法律文本与执行细则。
-- 美元偏强，日元承压，Reuters报道美元兑日元触及162.39。
-- 12/28关注商品贸易差额及批发库存初值；12/29关注房价指数；12/30关注Fed会议纪要。具体发布时间以官方日历为准。
-- 12/31为年底最后交易日，1/1休市。假期流动性偏低，注意波动。
-- 近期PCE通胀偏高的报道增加利率风险；官方实际数值未独立核实。
-- 未核实本周主要公司财报安排，不列猜测日期。
+## 市场主线
+AI投资回报、对华芯片出口限制及美债收益率上升压制风险偏好。Reuters 11:45 ET报道能源板块上涨0.9%，GOOGL下跌约1.4%，IONQ上涨10.4%（将纳入标普中盘400指数）。古巴局势仍是外部风险。SOX年内涨逾38%，但不代表短线风险消失。
+
+## 宏观与事件
+- 今日房价指数、Dallas Fed服务业数据；实际值未独立核实。
+- 今日13:00 ET计划发行440亿美元7年期国债，拍卖结果尚未核实。
+- 12/30 09:45 ET Chicago PMI，14:00 ET FOMC会议纪要，关注2027年利率路径。
+- 12/31 08:30 ET初请失业金，年底最后交易日；1/1美股休市。
+- 未核实重大财报安排，不列猜测日期。
 
 ## AI及半导体
-NVDA、AMD关注出口限制与收入敞口；MU、AVGO、TSM及设备商关注供应链风险。MSFT、GOOGL、META、AMZN关注AI资本开支回报。亚洲芯片股下跌是风险信号，但不能直接当作美股个股实时涨跌。
+NVDA盘前基本持平，AMD、AVGO盘前各跌约0.6%，并非午盘报价。关注MU、TSM、SMH相对QQQ表现；MSFT、META、AMZN、GOOGL关注AI资本开支回报。Reuters报道GOOGL披露AI模型代码被盗，关注公司后续说明。出口政策以正式法律文本为准。
 
 ## ES/NQ/QQQ 条件计划
-- SPX 7430.93为上次收盘参考；7400为整数观察位，非已验证支撑。NQ 28000为第三方期货观察位，须核对合约。
-- 多头情景：开盘后收复VWAP、EMA9/30，半导体同步改善，观察回踩确认。
-- 防守情景：NQ持续弱于ES、芯片领跌且10Y上行，控制杠杆。
-- 震荡情景：年底再平衡及低流动性可能放大假突破。
-- Santa Rally窗口已开始，但季节性不保证收益。MA13及同合约RTH H/L/C未核实，不编造Pivot。
-- 以上为条件研究，不保证收益。
+- SPX昨日收盘7418.97，7400为整数观察位；TheStreet报道昨日MA50约7399、MA200约7395，关注死亡交叉风险，今日均线尚未独立核实。
+- 多头：收复VWAP，EMA9/30转强，半导体同步改善并回踩确认。
+- 防守：指数跌破开盘区间且10Y继续上行，控制杠杆。
+- 震荡：年底低流动性容易放大假突破。Santa Rally不保证收益。
+- MA13及同合约RTH H/L/C未核实，不编造Pivot。P=(H+L+C)/3，R1=2P-L，S1=2P-H。
+- 明日FOMC纪要前关注隔夜风险。仅供研究参考。
 
 ## 来源
-- https://apnews.com/article/dcbd87ad2f33878336d558458af1d023
-- https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/
-- https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe
-- https://www.ic.com/blog/u-s-stock-futures-edge-lower-ahead-of-year-end-trading-28th-december-2026-ic/
-- https://www.atfx.com/en/analysis/market-news/20261228-daily-market-highlight
-- https://www.samuelandcotrading.com/morning-market-brief-28-december-2026-chip-bill-hits-asian-chipmakers/
-- https://www.scetrader.nl/morning-call/28/12/2026/morning-call-enpodcast-maandag-28-december-wat-gaan-aandelen-doen/
+- https://www.reuters.com/business/us-stock-futures-slip-ai-trade-cuba-jitters-persist-yields-jump-2026-12-29/
+- https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be
+- https://www.eoption.com/morning-preview-december-29-2026/
+- https://stockinvest.us/digest/digest-us-premarket-2026-12-29
+- https://pro.thestreet.com/stock-market-today/2026-12-29
+- https://www.kitco.com/news/off-the-wire/2026-12-29/us-stock-futures-slip-ai-trade-and-cuba-jitters-persist-yields-jump
