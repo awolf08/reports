@@ -1,53 +1,54 @@
-2026-12-30
+2026-12-31
 
-# 美股收盘总结｜2026-12-30（周三）
+# 美股收盘总结｜2026-12-31（周四）
 
-标普 500 连跌第三天，收于 **7,331.52（−0.85%）**。道指跌破 50,000 点，纳指综合同步下跌；盘中小盘股和半导体的跌幅更大。纪要显示联储在基准情景下倾向继续加息，但尾盘 2 年期和 10 年期收益率反而略降，不能把股市下跌简单归因于当天利率上行。
+**美股以四连跌结束 2026 年。** 标普 500 初步收于 **7,266.93（−0.88%）**，纳指综合和道指也跌近 1%。与昨天不同，今天油价和美债收益率同步上升。小盘和半导体盘中跌幅更深；长周末后，优先看油价、10 年期收益率以及科技股能否稳住。
 
-## 已观察到的行情
+## 观察事实｜指数和板块
 
-| 标的 | 点位／价格 | 日变动 | 口径 |
+| 标的 | 点位或价格 | 日变动 | 数据口径 |
 |---|---:|---:|---|
-| S&P 500（SPX） | 7,331.52 | −0.85% | 路透初步收盘 |
-| Nasdaq 综合 | 24,727.47 | −0.84% | 路透初步收盘 |
-| 道琼斯工业平均 | 49,974.84 | −0.95% | 路透初步收盘 |
-| Russell 2000 | 2,646.03 | −1.50% | 美东 12:15 盘中；小盘 ETF IWM 临近收盘跌约 1.5%，非指数收盘值 |
-| Nasdaq-100（NDX） | 27,440.77 | −1.13% | 约美东 14:50 盘中 |
-| Invesco QQQ | $669.98 | −0.70% | 约美东 15:56 快照 |
-| 科技板块代理 XLK | $165.39 | −0.55% | 约美东 15:56 快照 |
-| 费城半导体指数（SOX） | 9,494.8 | −1.45% | 日表最新报价，未独立确认终值 |
-| 半导体 ETF（SMH） | $438.05 | −1.35% | 约美东 15:56 快照 |
+| S&P 500（SPX） | 7,266.93 | −0.88% | 路透初步收盘 |
+| Nasdaq 综合 | 24,499.64 | −0.93% | 路透初步收盘 |
+| 道琼斯工业平均 | 49,515.09 | −0.90% | 路透初步收盘 |
+| Russell 2000 | 2,612.24 | −1.24% | 美东约 14:29 延时报价，未确认终值 |
+| Nasdaq-100（NDX） | 27,127.25 | −1.55% | Investing.com 当日快照，未确认终值 |
+| QQQ | $659.92 | −1.45% | StatMuse 当日日线报价 |
+| 信息科技 ETF（XLK） | $161.87 | −2.05% | 美东约 12:52 快照 |
+| 费城半导体指数（SOX） | 9,370.36 | −1.27% | Yahoo 当日快照，未确认终值 |
+| 半导体 ETF（SMH） | $429.29 | −1.80% | StatMuse 当日日线报价；以前一日同源调整价计算 |
 
-盘中及延时报价不等同于正式收盘，跨标的比较以方向和大致幅度为主。[路透收盘](https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/) · [Russell 盘中](https://www.insiderfinance.io/stock-market-today) · [NDX](https://finance.yahoo.com/quote/%5ENDX/history/) · [QQQ](https://finance.yahoo.com/quote/QQQ/) · [XLK](https://finance.yahoo.com/quote/XLK/) · [SOX](https://www.investing.com/indices/phlx-semiconductor-historical-data) · [SMH](https://finance.yahoo.com/quote/SMH/) · [IWM](https://finance.yahoo.com/quote/IWM/)
+盘中快照不作为正式收盘，也不用于各板块精确排名。全年价格表现约为标普 **+6.1%**、纳指综合 **+5.4%**、道指 **+3.0%**；路透估计 SOX 全年约 **+31%**，但第四季度回撤约 **27%**，全年涨幅与近期疲弱并存。
 
-## 已观察到的驱动
+来源：[路透收盘](https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/) · [Barron's 年度表现](https://www.barrons.com/livecoverage/stock-market-news-today-123126/card/s-p-500-falls-for-fourth-straight-day-but-still-gains-6-1-in-2026-rvIT6ylMal4MCOQHCV4R) · [Russell 2000](https://ca.investing.com/indices/smallcap-2000-historical-data) · [NDX](https://ca.investing.com/indices/nq-100-historical-data) · [QQQ/SMH](https://www.statmuse.com/money/ask?q=what+is+the+best+return+between+smh%2C+qqq%2C+spy+and+soxl+since+april) · [XLK](https://ca.finance.yahoo.com/quote/XLK/history/) · [SOX](https://finance.yahoo.com/quote/%5ESOX/history/)
 
-- **联储与美债：** 12 月 8–9 日 FOMC 一致加息 25 个基点至 **4.00%–4.25%**。今天公布的纪要显示，几乎所有与会者认为，在各自基准情景下继续加息可能合适；能源、关税和数据中心投入仍是通胀风险。美东 15:42，2 年期 **4.839%（−2.5 bp）**、10 年期 **5.055%（−0.8 bp）**、30 年期 **5.470%（+1.1 bp）**。同期 CME FedWatch 隐含 1 月再加 25 个基点的概率约 **85%**，为可变的定价快照，不是政策承诺。[FOMC 纪要](https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf) · [WSJ 美债与期货定价](https://www.wsj.com/finance/jgb-yields-fall-as-chip-stocks-drop-072c0b98)
-- **宏观：** 12 月芝加哥商业景气指数 **53.9**，低于 11 月的 **57.4** 和 WSJ 调查预期 **56.4**；仍高于 50，意味着扩张放缓而非转为收缩。该调查反映地区情况，不能单独外推全国经济。[WSJ 数据](https://www.wsj.com/economy/central-banking/chicago-business-activity-rose-at-slower-pace-in-december-1e2b0a92)
-- **原油：** Brent 结算 **$87.03（−2.62%）**，WTI **$76.36（−3.26%）**。EIA 报告美国商业原油库存增加约 **500 万桶**至 **4.283 亿桶**，而路透调查原预期减少 **210 万桶**。中东供应风险仍在，但库存意外增加是当天更直接的下行催化。[路透油市](https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/)
-- **公司与行业：** 路透报道，在《纽约时报》披露 SpaceX 工程师曾用 Anthropic 模型训练 Grok 后，SpaceX 股价下跌、Anthropic 上涨。英伟达仍受先进芯片出口限制消息关注，临近收盘跌约 **2.4%**。CrowdStrike 和 Palo Alto Networks 逆市上涨，显示科技板块内部也有分化。[路透公司动态](https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/) · [NVDA](https://finance.yahoo.com/quote/NVDA/)
+## 观察事实｜当日催化
 
-## 分析：哪些因素更可能解释跌势
+- **油价和美债同步上行。** 路透报道美国政府考虑对伊朗采取进一步行动；这是相关报道，不等于新行动已经发生。路透报 Brent **$90.33（+7.1%）**、WTI **$80.87（+5.9%）**；Brent 百分比按报道所用合约口径，不与前一日到期月报价直接相除。美债盘中 2 年期约 **4.925%（+8.6 bp）**、10 年期约 **5.179%（+12 bp）**，后者触及 10 月中旬以来高位；收盘时段报道指 30 年期约 **5.58%**。这些为市场报道快照，并非财政部统一定盘。[路透油市](https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/) · [美债盘中](https://m.economictimes.com/world/business/us-bond-market-today-10-year-30-year-2-year-treasuries-yields-saw-historic-jump-ahead-of-new-year/articleshow/137206715.cms) · [Barron's 收盘](https://www.barrons.com/livecoverage/stock-market-news-today-123126/card/s-p-500-falls-for-fourth-straight-day-but-still-gains-6-1-in-2026-rvIT6ylMal4MCOQHCV4R)
+- **Fed 与宏观。** 前一日发布的 12 月 FOMC 纪要显示，几乎所有与会者认为，在各自基准情景下进一步加息可能合适；12 月会议已加息 25 bp 至 **4.00%–4.25%**。路透称周四期货交易员预计 2027 年上半年可能再加息三次，每次 25 bp；这是市场定价，不是 Fed 承诺。截至 12 月 26 日当周初请增加 **6,000** 至 **18.8 万**，仍略低于 StoneX 引用的 **19 万**预期；四周均值 **18.625 万**。[Fed 纪要](https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf) · [路透利率预期](https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/) · [AP 初请](https://apnews.com/article/c679c5d4a0e05f363c52f7557a4d3098) · [StoneX 预期](https://www.stonex.com/en-us/insights/perspective-morning-commentary-for-december-31-2026-12-31/)
+- **公司与板块。** 英伟达临近收盘约跌 **1.2%**，美光（MU）、AMD 也收低；路透指出，AI 基建的举债规模和投资回报仍受质疑。另一边，美国宣布自 1 月 1 日起对精炼铜征收 **15%** 进口关税后，Freeport-McMoRan（FCX）及 Southern Copper（SCCO）逆市收高。[路透公司动态](https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/) · [NVDA 行情](https://finance.yahoo.com/quote/NVDA/)
 
-半导体弱于广义科技，小盘也明显走弱，说明卖压不限于几只大型科技股。AI 投资回报、融资成本和芯片出口的不确定性可能压缩相关资产估值；偏鹰的联储预期则限制了较弱宏观数据给股票带来的利率利好。但当天 2 年期和 10 年期收益率尾盘回落、油价下跌，因此没有足够证据把跌势归为当天利率或油价上冲；年末调整仓位也可能放大波动，贡献无法从价格中单独分离。
+## 分析｜为什么油价反弹值得关注
 
-## 下一个交易日的技术观察位
+地缘消息推升油价、收益率同时跳升，使市场更难指望通胀迅速回落。高利率会抬高成长股估值所用的折现率，也可能增加小盘股的融资压力；AI 投资回报疑虑可能加重芯片股卖压。初请数据仍低，并未提供劳动力市场突然转弱的证据。假日前流动性偏薄可能放大波动，无法从价格变化中精确分离各因素的贡献。
 
-这些是基于当日和近期区间、前收及整数关口划分的参考带，不是预测。QQQ 用美元，其余用点数；ES 指 **2027 年 3 月合约 ESH27**，不要把期货与 SPX 现金点位互换。
+## 技术观察位｜下一交易日
 
-| 标的 | 第一支撑／次级支撑 | 第一压力／次级压力 | 依据 |
+以当日已见区间、前一交易日价位和整数关口划带；次级支撑含整数观察区，不代表一定存在买盘。QQQ 单位为美元，其余为点数。
+
+| 标的 | 第一支撑／次级支撑 | 第一压力／次级压力 | 参考依据 |
 |---|---|---|---|
-| SPX | **7,300–7,320**／**7,275–7,280** | **7,390–7,405**／**7,415–7,420** | 今日纪要后交易区、12/23 与 12/22 低点、前收和 12/28 收盘 |
-| QQQ | **665–666.5**／**663–663.5** | **674.5–675**／**677.5–679.5** | 今日盘中低位、近期日低与前两日价格区 |
-| NDX | **27,350–27,400**／**27,200–27,250** | **27,750–27,800**／**27,885–27,950** | 今日盘中低位、前收与近两日高位；次级支撑为整数区观察带 |
-| ES（ESH27） | **7,380–7,390**／**7,350–7,360** | **7,420–7,440**／**7,455–7,472** | 延迟行情低见 7,383.50，前一交易日区间与 CME 前结算；次级支撑为整数区观察带 |
+| SPX | **7,230–7,245**／**7,195–7,205** | **7,275–7,285**／**7,315–7,335** | 今日已见 7,238.5 附近，7,200 整数关；12/22 低位、今早高位和前收 |
+| QQQ | **658–660**／**650–653** | **665–666.5**／**669–670** | 今日盘中低区，12 月初前低附近；前一日低点和前收 |
+| NDX | **27,080–27,120**／**26,950–27,000** | **27,350–27,400**／**27,520–27,560** | 当日可见低区和 27,000 整数关；前一日低点以及今早高位、前收 |
+| ES（ESH27，2027 年 3 月） | **7,340–7,355**／**7,300–7,320** | **7,375–7,395**／**7,435–7,455** | 12/31 延时报价区间与 12/22、12/29 交易区；较低支撑含整数关 |
 
-ES 延迟报价约 **7,389.00**，不作为 CME 正式结算。若反弹未能收复第一压力、且半导体与小盘仍偏弱，反弹的持续性仍待确认；若跌破第一支撑，观察能否迅速收回，再看次级区域。[SPX 历史](https://finance.yahoo.com/quote/%5EGSPC/history/) · [QQQ 历史](https://stockanalysis.com/etf/qqq/history/) · [NDX 历史](https://finance.yahoo.com/quote/%5ENDX/history/) · [ES 延迟行情](https://uk.investing.com/indices/us-spx-500-futures-historical-data) · [CME ES](https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500/quotes.html)
+ES 位基于具体月份合约，12/31 可核延迟快照见约 **7,356.75**，不是 CME 正式结算，不能与 SPX 点位互换。若反弹只到第一压力就回落，且半导体与小盘没有跟上，暂不视为跌势扭转。[SPX 历史](https://finance.yahoo.com/quote/%5EGSPC/history/) · [QQQ 历史](https://finance.yahoo.com/quote/QQQ/history/) · [NDX 历史](https://finance.yahoo.com/quote/%5ENDX/history/) · [ES 分月行情](https://uk.investing.com/indices/us-spx-500-futures-historical-data) · [CME 结算页](https://www.cmegroup.com/markets/equities/sp/e-mini-sandp500/settlements.html)
 
-## 下一交易日｜2026-12-31（周四）
+## 下一交易日｜2027-01-04（周一）
 
-- **08:30 ET／05:30 PT：** 公布截至 12 月 26 日当周的初请失业金人数。重点看数据是否明显偏离预期，以及 2 年期收益率和 1 月加息定价是否同步变化。[经济日历](https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar)
-- **年末交易时段：** 美股预定正常交易至 **16:00 ET／13:00 PT**；SIFMA 建议美元固定收益市场 **14:00 ET／11:00 PT** 提前收市。**2027-01-01** 美股全天休市。债市提前收市和年末再平衡可能放大股市尾盘波动。[NYSE 日历](https://www.nyse.com/markets/hours-calendars) · [SIFMA 日历](https://www.sifma.org/resources/guidelines/holiday-schedule)
-- **风险观察：** 若前端收益率重新上行、芯片股和小盘同时走弱，留意支撑区是否被有效跌破；若收益率回落且两者相对表现修复，反弹的可信度更高。油价若因供应消息反弹，可能重新推高通胀担忧。
+- **1 月 1 日元旦全天休市**；下次美股正常开盘是周一 **09:30 ET／06:30 PT**。长周末期间若中东消息改变油价，周一可能跳空；开盘后重点观察 10 年期收益率是否仍在 **5.18%** 附近，以及芯片、小盘能否与大盘同步。[NYSE 日历](https://www.nyse.com/trade/hours-calendars)
+- **09:45 ET／06:45 PT：** S&P Global 发布 12 月美国制造业 PMI 终值，初值 **52.2**。留意价格与新订单分项；ISM 制造业 PMI 按官方日历延至 **1 月 5 日 10:00 ET／07:00 PT**，不是周一。[TD 经济日历](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20261224.pdf#page=4) · [ISM 官方日历](https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/)
+- **科技催化：** CES 媒体日 1 月 4–5 日举行，产品和 AI 投入相关消息可能增加个股波动；留意公司实际披露与市场传闻的区别。[CES 官方媒体日](https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule)
 
-*本报告用于市场复盘，技术位及情景不构成投资建议。*
+*技术位与情景仅用于复盘，不构成投资建议。*
