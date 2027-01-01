@@ -583,6 +583,200 @@
           "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
+    },
+    {
+      "slot": "09:55",
+      "captured_at": "2027-01-01T14:47:38-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "closed",
+      "market_status": {
+        "is_open": "no",
+        "label": "US market closed",
+        "reason": "NYSE has no regular session for this date"
+      },
+      "active_stocks": {},
+      "active_stocks_as_of": "",
+      "active_stocks_source": "market_movers",
+      "news": [
+        {
+          "title": "S&P 500, Nasdaq Futures Dip As Weaker-Than-Expected Alphabet Earnings Reignite AI Spending Worries \u2014 GOOGL, MSFT, ORCL, NVDA, MRVL In Focus - Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZkZxbTlaRlJuYVhsa0V4em5uNWJVMXJJSjNha0R3VlMwNzRrVFlQbVJyXzA2RUMxU1hkSDhEWFJiTV9ERjZKR0otd0lZZDF1SjVVUjlta1NweEJSVHp1UmZzX0RFcWVKQUNSUGMwVW1FM2p5dU4ta2RFNFI2c05nZWdlcFdiUlQ2VzZzZnh2YUhPeldlcndLTkJtQkpwNkNqWTZsdFNMYnBCRmlwVFhBZUxveVBZRGh5QWZRajJjRDZXNXB2S2NCQmREMlVHZmVrOGdxS1FvRExpbFAxcG1iRTB4cTYyTHd1TzFDZmxKNkhIUncwYllnVWdRVEJOZGtsWFRSWFczUHIzb2ItejA1Q0szSndLT2FuSHdkV1dncEFQU09zUWxj?oc=5",
+          "description": "S&P 500, Nasdaq Futures Dip As Weaker-Than-Expected Alphabet Earnings Reignite AI Spending Worries \u2014 GOOGL, MSFT, ORCL, NVDA, MRVL In Focus Stocktwits",
+          "published": "Fri, 01 Jan 2027 11:54:32 GMT",
+          "published_sort": "2027-01-01T11:54:32+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "description": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+          "published_sort": "2026-12-30T19:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "6"
+        },
+        {
+          "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOERnWFlPMnJUZHNHd1pCNm1ma3hiSGFpVlpWM3A1SjBLYzZ4bFNXWGVkYTB3LXZTYWJoQnBieU9wOUx2akVWc0QwcXFrQ1o5eHZmSVZueGc5bkFyenIwcmppOWdpWG1FS3I2cWNXSVdfbmM2aEFqXzQ3bjNGZVprR2FuMnRIeGJwcU41LUJKQ19xclR1TTNfSWM3YnA3NEVQajFsQVIyR180SlFZcjVhUUxrTEFzb3RkZHYtcDR0N3NoVEVnc29UdDl0RzNoa1d1d01qNHFkTzZVSHAwMWVfODR0UzF4OWlKZWRtU2xVdnNrYnJBbDhGSVlDcEtlcXVpbE1EX0lnTzhrUdIBjwJBVV95cUxOcHJjbmFKYnNSVVh0YldpUGVrN0hkcXZHclJFQ0E0MUdhN1dtb2o5V3dLZndudk8zeElMZW9sZVNnanRUUGZpa3hVVUYtX1lXbFFFeUhuN01GT0FZSWZnMlpidlhEVExhdUhkTWdldGpOaVk3a0R3SWFLRmVSMWFnYWJSb0luOVN3R0xKbl9CQ0dyQUJINmFaSmtERmNHRDl2eG9yN1UwX3NhMkpvdXppRDItbTBWWnZxWEhud3pGcVBBNHA1dkhHRW9rN3cyMkxmMk83WmczdExDcEpSbXFwcUJKMFpFR2QzT0R5UWVvY1pQNXVXNDVUMF80NXZJdllzTEQyUWhXbVZuNjBBcS1n?oc=5",
+          "description": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak Livemint",
+          "published": "Fri, 01 Jan 2027 15:52:24 GMT",
+          "published_sort": "2027-01-01T15:52:24+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Five Below (FIVE) Down 22.9% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOE5lRlJtNGlubFNuV25lNWVKTHdFMFZsWkN5aUJ4X1FLcXo3TmNPMlBfTDhpN2JWdDJSMVY2dDM3RmdNejcwcDJuQWRDcU1ubTNuc21GeFhQNkhrbjhpTDV6c0dtNURoR0JKeTRhZlRkblpJRVRqSFlfalVDZURSNllGdVIwS0lvMFlLUGlvc1VVUQ?oc=5",
+          "description": "Five Below (FIVE) Down 22.9% Since Last Earnings Report: Can It Rebound? Yahoo Finance",
+          "published": "Fri, 01 Jan 2027 15:30:04 GMT",
+          "published_sort": "2027-01-01T15:30:04+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+          "description": "2026 was eventful year for Federal Reserve; 2027 could be much of the same Baltimore Sun",
+          "published": "Fri, 01 Jan 2027 13:36:38 GMT",
+          "published_sort": "2027-01-01T13:36:38+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "S&P 500 Targets Keep Rising: Barclays Joins HSBC, Tom Lee In AI-Earnings Bullish Chorus - Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeVJTM1VKVjYwU3A1SjlJQUZuMDdFaTFJd3VoRS1kT2xzdnlteTFZRS1FbFFYMndNZmd3MFB6U19kdWw3OFUxTVhZdV9hWWJLb1VrMWJiQkxyTlNZbGpsc2hZdDlTMVpwTmVLUGhsSmFjdjRnaGdSNXBiYThuRXBCdDNVVFVqU1FBSDliZDJaQ1E1Vm05TUpOZlhrWWdQLVp3c2s5WjRCNUk0emhSSlg2U3lZTDlwVy1yeFp1N2hsYkN4SUQxbmRLdWl2VWI?oc=5",
+          "description": "S&P 500 Targets Keep Rising: Barclays Joins HSBC, Tom Lee In AI-Earnings Bullish Chorus Stocktwits",
+          "published": "Fri, 01 Jan 2027 09:56:05 GMT",
+          "published_sort": "2027-01-01T09:56:05+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Alliance Resource Partners: 10%+ Forward Yield, Solid Setup Ahead Of Earnings Volatility - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWJVNERNTmRwWnZpbzNCNGF2WWVydXF2OFBmR01lVUNxZUc4MUNHTm9jM2ktdS1tOHNFcmlCUFpvZHR3YVhzRTlHaEVGQjdsc21KNUxyM2F5Qzl4RllaNWdBY204U0xGWTkxbUtHN1dINVBpRDRUZDBRZlNNRElvTjV3dWkzbDlYUy1HLTlmNXZaQVRYYkJWT3NvdzNCbTdRTTNla2FrVEgwVzZvLUQyMjRvakxpTy1rVXBUZTNuTVFrTUJnQjhmYzdWb0lPRVpGTHItRA?oc=5",
+          "description": "Alliance Resource Partners: 10%+ Forward Yield, Solid Setup Ahead Of Earnings Volatility Seeking Alpha",
+          "published": "Fri, 01 Jan 2027 09:43:08 GMT",
+          "published_sort": "2027-01-01T09:43:08+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "S&P 500 Gains 7% as Earnings Keep Diversification Behind - JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQU4xV25OMjNfWEV3TERKMjF4UGhxbUFneUM2LTliRE9XVUl6elZhUzFzeEZURmZUd3hOM0Y1c2Nod2FJVzRZX1l5dXZhV3IxQlUzcUg2MGZyXy1OWlM1eTlBbDJPVEJNRUx0eUVVTl90ekp5b3lXSXp6NURpYVVvNTJTbGJGRXhEdXlkRnZzRURpN2JOQjhkQ0h1YUQtdWhsNkhDdHhIdkZPNXNp?oc=5",
+          "description": "S&P 500 Gains 7% as Earnings Keep Diversification Behind JournalArta",
+          "published": "Fri, 01 Jan 2027 05:14:59 GMT",
+          "published_sort": "2027-01-01T05:14:59+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 - \uc7ac\uacbd\uc77c\ubcf4",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5",
+          "description": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 \uc7ac\uacbd\uc77c\ubcf4",
+          "published": "Fri, 01 Jan 2027 00:05:04 GMT",
+          "published_sort": "2027-01-01T00:05:04+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "description": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "published": "Tue, 29 Dec 2026 19:00:00 GMT",
+          "published_sort": "2026-12-29T19:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "4"
+        },
+        {
+          "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+          "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+          "description": "January can be a good time for investors to get healthy discounts on quality stocks",
+          "published": "Fri, 01 Jan 2027 18:04:00 GMT",
+          "published_sort": "2027-01-01T18:04:00+00:00",
+          "source": "MarketWatch Top Stories",
+          "priority_score": "3"
+        },
+        {
+          "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There - TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSkdIdzJsdUFxbmloT0x1Nm9fczdSVEEzbk9vR2Vsdy13S09jZW92UkZpYnlpenhSU1RmZnhpcW1rUFM2VVJ1SnQwNFh6WVo1UzBFNUFEOUQ5ZG4yMVJwTGE3LUFhc2ZXdVhHd2R3bmM2dmNFZlhjT202azZTMEpmQlNWLVo3RG9yWHpaN0g2Vjd5eW5qa3hUZ2tQSEVyaDRXcFcyRzRFa1ZKdnMyVk1BLVRqQjZwRGpraHNiRDR1azZKcWF2Z3Jra0hFSXZ1Q2JseEljTng4TUQzRHJlNXZyOGdUcW1LbXhlakl0WkM1bW5BeHpuYWc?oc=5",
+          "description": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There TIKR.com",
+          "published": "Fri, 01 Jan 2027 20:15:00 GMT",
+          "published_sort": "2027-01-01T20:15:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "2"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2027-01-01",
+          "status": "closed",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Nasdaq market movers",
+          "status": "skipped",
+          "detail": "NYSE has no regular session for this date"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2027-01-01",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2027-01-02",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2027-01-01",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2027-01-02",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
     }
   ]
 }
