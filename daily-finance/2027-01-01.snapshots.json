@@ -195,6 +195,200 @@
           "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
         }
       ]
+    },
+    {
+      "slot": "11:59",
+      "captured_at": "2027-01-01T12:52:06-08:00",
+      "timezone": "America/Los_Angeles",
+      "market_phase": "closed",
+      "market_status": {
+        "is_open": "no",
+        "label": "US market closed",
+        "reason": "NYSE has no regular session for this date"
+      },
+      "active_stocks": {},
+      "active_stocks_as_of": "",
+      "active_stocks_source": "market_movers",
+      "news": [
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Key Tech Results, Fed Rate Decision: SKHY, HOOD, BA, ENPH In Focus - Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObFp1Y3UzVnRsZHplcmdJZGRQUzByY0JoZ29CVHJEdDdxMkp2YVpvaWNPTnNPZnBGd1ZlY2JBN2VKc3NrN3Z3MmJBTGxCUWxTWC1Zcnd5UHJJaXhtT3ZUSHFLVVlxNHkzVW5qZGRaSFA0aUVhQUJTSTVvamg0VExhMWdySzZTMlA4TjNTY3VfUmwybXdCYUVOeV83TTAwSmZicjQxSWVyVWlrZmF6YWQyUFoxTGpGRFNqSVRaa2NiTHBRNlI2LXdoMUdhM3pEWDA2MEZIN0xGUWJ1WkNDQ0tZbHpTRGdfRGFPV3NyVU1MQmZ2RUoyRDI0QW5LS3lIQzlr?oc=5",
+          "description": "Dow, S&P 500, Nasdaq Futures Mixed Ahead Of Key Tech Results, Fed Rate Decision: SKHY, HOOD, BA, ENPH In Focus Stocktwits",
+          "published": "Thu, 31 Dec 2026 21:51:45 GMT",
+          "published_sort": "2026-12-31T21:51:45+00:00",
+          "source": "Google News Markets",
+          "priority_score": "8"
+        },
+        {
+          "title": "S&P 500, Nasdaq Futures Dip As Weaker-Than-Expected Alphabet Earnings Reignite AI Spending Worries \u2014 GOOGL, MSFT, ORCL, NVDA, MRVL In Focus - Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZkZxbTlaRlJuYVhsa0V4em5uNWJVMXJJSjNha0R3VlMwNzRrVFlQbVJyXzA2RUMxU1hkSDhEWFJiTV9ERjZKR0otd0lZZDF1SjVVUjlta1NweEJSVHp1UmZzX0RFcWVKQUNSUGMwVW1FM2p5dU4ta2RFNFI2c05nZWdlcFdiUlQ2VzZzZnh2YUhPeldlcndLTkJtQkpwNkNqWTZsdFNMYnBCRmlwVFhBZUxveVBZRGh5QWZRajJjRDZXNXB2S2NCQmREMlVHZmVrOGdxS1FvRExpbFAxcG1iRTB4cTYyTHd1TzFDZmxKNkhIUncwYllnVWdRVEJOZGtsWFRSWFczUHIzb2ItejA1Q0szSndLT2FuSHdkV1dncEFQU09zUWxj?oc=5",
+          "description": "S&P 500, Nasdaq Futures Dip As Weaker-Than-Expected Alphabet Earnings Reignite AI Spending Worries \u2014 GOOGL, MSFT, ORCL, NVDA, MRVL In Focus Stocktwits",
+          "published": "Fri, 01 Jan 2027 11:54:32 GMT",
+          "published_sort": "2027-01-01T11:54:32+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
+          "description": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns The Economic Times",
+          "published": "Fri, 01 Jan 2027 06:05:36 GMT",
+          "published_sort": "2027-01-01T06:05:36+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation \u2014 And Of Course, The Fed - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
+          "description": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation \u2014 And Of Course, The Fed Investor's Business Daily",
+          "published": "Thu, 31 Dec 2026 21:22:00 GMT",
+          "published_sort": "2026-12-31T21:22:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "6"
+        },
+        {
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "description": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+          "published_sort": "2026-12-30T19:00:00+00:00",
+          "source": "Federal Reserve",
+          "priority_score": "6"
+        },
+        {
+          "title": "US Stocks Face January Test as Jobs Report Shapes Fed Outlook - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iMGkxaGlTZ1hMaVJqN3B5OVViMHBoVjlaSnRBSWcybm5vVG1sVUE0akUzc3R5QWUxU0ZnMnVvV1QwMW9tNnp0QzVfZTdEcUZhQjh5WXpCaFlJbF9PY19SN3JR?oc=5",
+          "description": "US Stocks Face January Test as Jobs Report Shapes Fed Outlook cwibc.co.id",
+          "published": "Fri, 01 Jan 2027 18:21:00 GMT",
+          "published_sort": "2027-01-01T18:21:00+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "2026 was eventful year for Federal Reserve; 2027 could be much of the same - Baltimore Sun",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhRbE1nZVdOdjdDRmVBdkZBS21FNmo1UDJzN0hzaDhLbjUwMG9yQ1ZhUTJDcER5NzNQcnRybE5aWTVaVENoLUlWenUyS2VYd0gwWlk0SVFCTWlkTl9ORG1BWEZJc2lTbzY5cWNWTkNzS0hlNFRwVFFrN3AyVU0wWk5fdEVLWGJhMm5fRndCSjdtQ041bERjeWRwMm5qd2htcy1UMEJXUHlyVnFCODVWWlJVOUE?oc=5",
+          "description": "2026 was eventful year for Federal Reserve; 2027 could be much of the same Baltimore Sun",
+          "published": "Fri, 01 Jan 2027 13:36:38 GMT",
+          "published_sort": "2027-01-01T13:36:38+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+          "description": "Indian shares end the week little changed; oil, Fed dent risk appetite Reuters",
+          "published": "Fri, 01 Jan 2027 10:28:34 GMT",
+          "published_sort": "2027-01-01T10:28:34+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Alliance Resource Partners: 10%+ Forward Yield, Solid Setup Ahead Of Earnings Volatility - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWJVNERNTmRwWnZpbzNCNGF2WWVydXF2OFBmR01lVUNxZUc4MUNHTm9jM2ktdS1tOHNFcmlCUFpvZHR3YVhzRTlHaEVGQjdsc21KNUxyM2F5Qzl4RllaNWdBY204U0xGWTkxbUtHN1dINVBpRDRUZDBRZlNNRElvTjV3dWkzbDlYUy1HLTlmNXZaQVRYYkJWT3NvdzNCbTdRTTNla2FrVEgwVzZvLUQyMjRvakxpTy1rVXBUZTNuTVFrTUJnQjhmYzdWb0lPRVpGTHItRA?oc=5",
+          "description": "Alliance Resource Partners: 10%+ Forward Yield, Solid Setup Ahead Of Earnings Volatility Seeking Alpha",
+          "published": "Fri, 01 Jan 2027 09:43:08 GMT",
+          "published_sort": "2027-01-01T09:43:08+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "INDIA STOCKS-Indian shares open flat as financials, metals offset oil, Fed worries - bfsi.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU2NPUlNnVGhXOU5aQXdCT0lHejV4d3BXSVd6bzBkcjg2SkZZUUJyS2lPWEFEdFVmeEd6TXU0YTZXMTRnTWVDdUF6TE5LZTJwaEJRTzJWUDc1UVR6WVlkd0FHX09rb1ZZemRFbWd2bWU0ZXNWaTM3bHBWS0JrM2FuTnAtV1BNbUprb1E5b091bmpzeVBNZnVGZ1U1aURDT0IxbHNmR29QYndCSFRVT01YTzNKRUpuc2lBMFlLZEpka0F4YjV5WlQ1S1kzUTZ6ekhkZjZZcktoa0fSAd4BQVVfeXFMTUsyQVJWNDV0dWdoNVl2TURCODluT0h2cUI4Tk5mTTNlV1JwQnV3MEFOV2VfVHBIWkxGUEN5UW1iV0h6ZWZxX3R2Z21nT0llQ2hRYjVJT3VuWi1XNlhKcjZaZV8zOTlmQm1DTTljR0tIdHJOU3czZHZtci13dXE0US05NjJTRWFzelBKQVY1Q1JWbkF1c2w2UHNDOHNGVl9Oc1RWdlBqNVgzZktrN1ZPVjVyaHM3U01zRlpnbnhrSzF6cnVMYW5CNXVHY3BQdThtd2Rob1k3dE02clZrR3FB?oc=5",
+          "description": "INDIA STOCKS-Indian shares open flat as financials, metals offset oil, Fed worries bfsi.economictimes.indiatimes.com",
+          "published": "Fri, 01 Jan 2027 08:51:24 GMT",
+          "published_sort": "2027-01-01T08:51:24+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Minutes Show Most Officials Expect More Rate Hikes - JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOal9ERVhUWXpCYWdDamhsZHJROFk4Y01KbjJwTWo0VW5PSjR6VmFDV3AyR2lsS21OUHJ6ZHF4ZnVUMXVQZG5SWVk0bjdxcmtNRWJtYXA1MmM2cGVqVnlXMXlDaUc1TkNFYUJHejdNMjRqVTVGN25VQmN6Z1JMeklNZGZiUE9QSGRXZlVVcjNXcDNIdDFOQTY2OUwwMEZEQQ?oc=5",
+          "description": "Federal Reserve Minutes Show Most Officials Expect More Rate Hikes JournalArta",
+          "published": "Fri, 01 Jan 2027 05:24:05 GMT",
+          "published_sort": "2027-01-01T05:24:05+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        },
+        {
+          "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 - \uc7ac\uacbd\uc77c\ubcf4",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5",
+          "description": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027 \uc7ac\uacbd\uc77c\ubcf4",
+          "published": "Fri, 01 Jan 2027 00:05:04 GMT",
+          "published_sort": "2027-01-01T00:05:04+00:00",
+          "source": "Google News Markets",
+          "priority_score": "4"
+        }
+      ],
+      "economic_events": {
+        "today": [],
+        "tomorrow": []
+      },
+      "earnings": {
+        "today": [],
+        "tomorrow": []
+      },
+      "notes": [
+        {
+          "source": "NYSE calendar 2027-01-01",
+          "status": "closed",
+          "detail": ""
+        },
+        {
+          "source": "Network readiness",
+          "status": "ok",
+          "detail": "connected to scanner.tradingview.com:443"
+        },
+        {
+          "source": "Nasdaq market movers",
+          "status": "skipped",
+          "detail": "NYSE has no regular session for this date"
+        },
+        {
+          "source": "MarketWatch Top Stories",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Google News Markets",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Federal Reserve",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2027-01-01",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq economic calendar 2027-01-02",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Census economic indicators",
+          "status": "ok",
+          "detail": ""
+        },
+        {
+          "source": "Nasdaq earnings 2027-01-01",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "source": "Nasdaq earnings 2027-01-02",
+          "status": "unavailable",
+          "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)"
+        }
+      ]
     }
   ]
 }
